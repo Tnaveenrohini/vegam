@@ -133,8 +133,10 @@ function vegam_pro_sites_page() {
 			<div class="notice notice-error"><p><?php esc_html_e( 'That design could not be imported. Please try again.', 'vegam-pro' ); ?></p></div>
 		<?php endif; ?>
 
-		<?php if ( ! $designs ) : ?>
+		<?php if ( ! $designs && ! function_exists( 'vegam_icon' ) ) : ?>
 			<div class="notice notice-warning"><p><?php esc_html_e( 'Activate the Vegam theme to use the Site Library.', 'vegam-pro' ); ?></p></div>
+		<?php elseif ( ! $designs ) : ?>
+			<div class="notice notice-info"><p><?php esc_html_e( 'No page designs yet. New Vegam designs will show here when they are added to the theme.', 'vegam-pro' ); ?></p></div>
 		<?php else : ?>
 			<div class="vp-sites__grid">
 				<?php foreach ( $designs as $slug => $d ) : ?>

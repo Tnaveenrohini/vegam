@@ -1,7 +1,7 @@
 === Vegam Pro ===
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPLv2 or later
 
 Pro add-ons for the Vegam theme.
