@@ -1,15 +1,25 @@
 <!-- wp:template-part {"slug":"header","area":"header","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group" id="main">
-	<!-- wp:heading {"level":1} -->
-	<h1 class="wp-block-heading">Page not found</h1>
-	<!-- /wp:heading -->
-	<!-- wp:paragraph -->
-	<p>This page doesn't exist. Try a search.</p>
-	<!-- /wp:paragraph -->
-	<!-- wp:search {"label":"Search","buttonText":"Search"} /-->
-</main>
+<!-- wp:group {"tagName":"main","anchor":"main","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<main id="main" class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"textColor":"primary","style":{"typography":{"fontWeight":"800"}},"fontSize":"xx-large"} -->
+<p class="has-primary-color has-text-color has-xx-large-font-size" style="font-weight:800">404</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Page not found</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"muted"} -->
+<p class="has-muted-color has-text-color">This page doesn't exist or was moved. Try a search, or go back to the home page.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:search {"label":"Search","showLabel":false,"buttonText":"Search"} /-->
+
+<!-- wp:heading {"level":2,"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Latest posts</h2>
+<!-- /wp:heading -->
+
+<!-- wp:latest-posts {"postsToShow":4} /--></main>
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer","area":"footer","tagName":"footer"} /-->

@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,12 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.2.0 =
+* Card grid layouts for blog, category, archive and search.
+* New post layout with author box and more posts.
+* Full page patterns for tiffin centre, kirana, coaching, clinic and salon.
+* Section patterns: features, timings, reviews, FAQ, call band, latest posts.
 
 = 0.1.0 =
 * First version.

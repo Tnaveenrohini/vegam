@@ -7,7 +7,7 @@ Description: Vegam is a fast, lightweight block theme built for small Indian bus
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Version: 0.1.0
+Version: 0.2.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: vegam
@@ -43,4 +43,82 @@ select:focus-visible {
 :lang(kn),
 :lang(ml) {
 	line-height: 1.8;
+}
+
+/* Sticky header on wide screens only, so phones keep their space. */
+@media (min-width: 782px) {
+	.vegam-header {
+		position: sticky;
+		top: 0;
+		z-index: 50;
+	}
+	.admin-bar .vegam-header {
+		top: 32px;
+	}
+}
+
+/* Category label above titles. */
+.vegam-badge a {
+	display: inline-block;
+	padding: 0.15rem 0.6rem;
+	border-radius: 999px;
+	background: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--primary);
+	font-weight: 700;
+	text-decoration: none;
+}
+
+/* Category list shown as chips on the blog page. */
+.vegam-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	padding: 0;
+	list-style: none;
+}
+.vegam-chips li a {
+	display: inline-block;
+	padding: 0.35rem 0.9rem;
+	border-radius: 999px;
+	background: var(--wp--preset--color--base);
+	text-decoration: none;
+}
+
+/* Post cards. */
+.vegam-card {
+	height: 100%;
+	overflow: hidden;
+	transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.vegam-card:hover {
+	box-shadow: 0 8px 24px rgba(22, 24, 29, 0.08);
+	transform: translateY(-2px);
+}
+.vegam-card .wp-block-post-featured-image {
+	margin-bottom: 0.5rem;
+}
+
+/* FAQ. */
+.vegam-faq {
+	padding: 1rem 1.25rem;
+	border-radius: 12px;
+	background: var(--wp--preset--color--surface);
+}
+.vegam-faq summary {
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.wp-block-quote {
+	border-left: 4px solid var(--wp--preset--color--primary);
+	padding-left: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vegam-card {
+		transition: none;
+	}
+	.vegam-card:hover {
+		transform: none;
+	}
 }

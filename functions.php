@@ -13,7 +13,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VEGAM_VERSION', '0.1.0' );
+define( 'VEGAM_VERSION', '0.2.0' );
+
+require_once get_template_directory() . '/inc/pattern-helpers.php';
 
 /**
  * Theme setup.
@@ -49,6 +51,13 @@ function vegam_pattern_categories() {
 		array(
 			'label'       => __( 'Vegam: Local business', 'vegam' ),
 			'description' => __( 'Sections for shops, tiffin centres, coaching centres and clinics.', 'vegam' ),
+		)
+	);
+	register_block_pattern_category(
+		'vegam-pages',
+		array(
+			'label'       => __( 'Vegam: Full pages', 'vegam' ),
+			'description' => __( 'Ready home pages for different kinds of business.', 'vegam' ),
 		)
 	);
 }
