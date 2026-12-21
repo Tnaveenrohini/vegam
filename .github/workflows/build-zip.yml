@@ -15,7 +15,7 @@ jobs:
       - name: Make clean zip (no hidden files, as the directory requires)
         run: |
           mkdir -p dist/vegam
-          cp -r $(ls -A | grep -v -e '^\.' -e '^dist$' -e '^blueprint.json$' -e '^demo$') dist/vegam/
+          cp -r $(ls -A | grep -v -e '^\.' -e '^dist$' -e '^blueprint.json$' -e '^demo$' -e '^pro$') dist/vegam/
           cd dist && zip -r vegam.zip vegam
       - uses: actions/upload-artifact@v4
         with:

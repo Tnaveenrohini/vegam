@@ -1,0 +1,81 @@
+/* Vegam Pro: floating WhatsApp button and phone contact bar. */
+.vp-float {
+	position: fixed;
+	bottom: 20px;
+	z-index: 9990;
+	display: grid;
+	place-items: center;
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background: #25d366;
+	color: #fff;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+	transition: transform 0.15s ease;
+}
+.vp-float svg {
+	width: 30px;
+	height: 30px;
+}
+.vp-float:hover,
+.vp-float:focus-visible {
+	transform: scale(1.06);
+	color: #fff;
+}
+.vp-float--right {
+	right: 20px;
+}
+.vp-float--left {
+	left: 20px;
+}
+
+.vp-bar {
+	display: none;
+}
+
+@media (max-width: 781px) {
+	.vp-bar {
+		position: fixed;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		z-index: 9989;
+		display: flex;
+		background: var(--wp--preset--color--base, #fff);
+		border-top: 1px solid rgba(0, 0, 0, 0.08);
+		box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);
+		padding-bottom: env(safe-area-inset-bottom);
+	}
+	.vp-bar a {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 2px;
+		padding: 8px 4px 10px;
+		font-size: 12px;
+		font-weight: 600;
+		text-decoration: none;
+		color: var(--wp--preset--color--contrast, #16181d);
+	}
+	.vp-bar a + a {
+		border-left: 1px solid rgba(0, 0, 0, 0.06);
+	}
+	.vp-bar .vp-bar__wa {
+		color: #128c4a;
+	}
+	/* Room so the bar never covers the footer. */
+	body {
+		padding-bottom: 64px;
+	}
+	/* The bar already has WhatsApp, so hide the round button on phones. */
+	.vp-float--with-bar {
+		display: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vp-float {
+		transition: none;
+	}
+}
