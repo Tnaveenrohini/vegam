@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,6 +21,10 @@ Vegam does not collect any user data.
 
 == Changelog ==
 
+= 0.3.0 =
+* Four colour styles: Neem (green), Peacock (blue), Gulabi (pink), Raatri (dark).
+* Theme screenshot.
+
 = 0.2.0 =
 * Card grid layouts for blog, category, archive and search.
 * New post layout with author box and more posts.
@@ -36,3 +40,5 @@ Vegam WordPress Theme, (C) 2026 Naveen Reddy
 Vegam is distributed under the terms of the GNU GPL v2 or later.
 
 This theme bundles no third-party images, fonts or scripts.
+
+screenshot.png: (C) 2026 Naveen Reddy, own work, GPLv2 or later.

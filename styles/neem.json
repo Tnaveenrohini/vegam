@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Neem (green)",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f1f7f3"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#14201a"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#5a6b62"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#1f7a5a"
+				},
+				{
+					"slug": "secondary",
+					"name": "Secondary",
+					"color": "#d98e04"
+				}
+			]
+		}
+	}
+}

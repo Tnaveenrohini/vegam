@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VEGAM_VERSION', '0.2.0' );
+define( 'VEGAM_VERSION', '0.3.0' );
 
 require_once get_template_directory() . '/inc/pattern-helpers.php';
 

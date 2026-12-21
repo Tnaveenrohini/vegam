@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Peacock (blue)",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f2f5fc"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#141a2b"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#5a6378"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#3a5bd9"
+				},
+				{
+					"slug": "secondary",
+					"name": "Secondary",
+					"color": "#138a8a"
+				}
+			]
+		}
+	}
+}

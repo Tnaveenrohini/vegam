@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Gulabi (pink)",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#fdf2f6"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#24141b"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#6e5862"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#c2185b"
+				},
+				{
+					"slug": "secondary",
+					"name": "Secondary",
+					"color": "#6a1b9a"
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Raatri (dark)",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#14161b"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#1e2128"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#f3f4f6"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#a3a9b5"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#ff8a5c"
+				},
+				{
+					"slug": "secondary",
+					"name": "Secondary",
+					"color": "#3ccf91"
+				}
+			]
+		}
+	}
+}
