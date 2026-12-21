@@ -1,0 +1,380 @@
+{
+	"dishes": [
+		{
+			"slug": "idli",
+			"title": "Idli",
+			"kind": "tiffins",
+			"excerpt": "Steamed in cloth, so they come out soft and slightly rough. Best in the first hour of the morning.",
+			"meta": {
+				"picture": "idli",
+				"name2": "ఇడ్లీ",
+				"unit": "2 pieces",
+				"price": 30,
+				"comes": "Coconut chutney, sambar",
+				"heat": "0"
+			}
+		},
+		{
+			"slug": "ghee-karam-idli",
+			"title": "Ghee karam idli",
+			"kind": "tiffins",
+			"excerpt": "Hot idlis with ghee and a red podi of roasted dal and chilli.",
+			"meta": {
+				"picture": "karam",
+				"name2": "నెయ్యి కారం ఇడ్లీ",
+				"unit": "3 pieces",
+				"price": 50,
+				"comes": "Ghee, karam podi",
+				"heat": "3"
+			}
+		},
+		{
+			"slug": "garelu",
+			"title": "Garelu",
+			"kind": "tiffins",
+			"excerpt": "Urad dal vada, ground thick and fried slowly until the edge is crisp.",
+			"meta": {
+				"picture": "vada",
+				"name2": "గారెలు",
+				"unit": "2 pieces",
+				"price": 40,
+				"comes": "Coconut chutney, sambar",
+				"heat": "1"
+			}
+		},
+		{
+			"slug": "plain-dosa",
+			"title": "Plain dosa",
+			"kind": "tiffins",
+			"excerpt": "Thin at the edge, soft in the middle, folded straight off the iron pan.",
+			"meta": {
+				"picture": "dosa",
+				"name2": "ప్లెయిన్ దోశ",
+				"unit": "",
+				"price": 45,
+				"comes": "Two chutneys, sambar",
+				"heat": "0"
+			}
+		},
+		{
+			"slug": "masala-dosa",
+			"title": "Masala dosa",
+			"kind": "tiffins",
+			"excerpt": "Red chutney inside, then potato and onion cooked with turmeric.",
+			"meta": {
+				"picture": "masala",
+				"name2": "మసాలా దోశ",
+				"unit": "",
+				"price": 65,
+				"comes": "Two chutneys, sambar",
+				"heat": "2"
+			}
+		},
+		{
+			"slug": "pesarattu-upma",
+			"title": "Pesarattu upma",
+			"kind": "tiffins",
+			"excerpt": "Whole green gram dosa with a spoon of upma, the way the coast eats it.",
+			"meta": {
+				"picture": "pesara",
+				"name2": "పెసరట్టు ఉప్మా",
+				"unit": "",
+				"price": 70,
+				"comes": "Ginger chutney",
+				"heat": "1"
+			}
+		},
+		{
+			"slug": "poori-curry",
+			"title": "Poori curry",
+			"kind": "tiffins",
+			"excerpt": "Puffed pooris with a soft potato and onion curry.",
+			"meta": {
+				"picture": "poori",
+				"name2": "పూరీ కూర",
+				"unit": "3 pieces",
+				"price": 55,
+				"comes": "Potato curry",
+				"heat": "1"
+			}
+		},
+		{
+			"slug": "upma",
+			"title": "Upma",
+			"kind": "tiffins",
+			"excerpt": "Roasted rava with carrot, chilli and curry leaves.",
+			"meta": {
+				"picture": "upma",
+				"name2": "ఉప్మా",
+				"unit": "",
+				"price": 35,
+				"comes": "Coconut chutney",
+				"heat": "1"
+			}
+		},
+		{
+			"slug": "ghee-pongal",
+			"title": "Ghee pongal",
+			"kind": "tiffins",
+			"excerpt": "Rice and moong dal cooked soft with pepper, cashew and ghee.",
+			"meta": {
+				"picture": "pongal",
+				"name2": "నెయ్యి పొంగల్",
+				"unit": "",
+				"price": 50,
+				"comes": "Coconut chutney, sambar",
+				"heat": "1"
+			}
+		},
+		{
+			"slug": "onion-uttapam",
+			"title": "Onion uttapam",
+			"kind": "tiffins",
+			"excerpt": "A thick dosa with onion, tomato and green chilli pressed on top.",
+			"meta": {
+				"picture": "uttapam",
+				"name2": "ఉల్లి ఊతప్పం",
+				"unit": "",
+				"price": 60,
+				"comes": "Two chutneys, sambar",
+				"heat": "2"
+			}
+		},
+		{
+			"slug": "andhra-meals",
+			"title": "Andhra meals",
+			"kind": "meals",
+			"excerpt": "Rice with dal, a fry, a curry, sambar, chutney and curd. More rice when you ask.",
+			"meta": {
+				"picture": "meals",
+				"name2": "ఆంధ్ర భోజనం",
+				"unit": "",
+				"price": 120,
+				"comes": "Seven items and papad",
+				"heat": "2"
+			}
+		},
+		{
+			"slug": "pulihora",
+			"title": "Pulihora",
+			"kind": "meals",
+			"excerpt": "Lemon rice with peanuts and curry leaves. It travels well.",
+			"meta": {
+				"picture": "lemon",
+				"name2": "పులిహోర",
+				"unit": "",
+				"price": 50,
+				"comes": "Peanuts inside",
+				"heat": "1"
+			}
+		},
+		{
+			"slug": "curd-rice",
+			"title": "Curd rice",
+			"kind": "meals",
+			"excerpt": "Cool curd rice with mustard, ginger and pomegranate.",
+			"meta": {
+				"picture": "curd",
+				"name2": "పెరుగన్నం",
+				"unit": "",
+				"price": 50,
+				"comes": "Pickle",
+				"heat": "0"
+			}
+		},
+		{
+			"slug": "sambar-rice",
+			"title": "Sambar rice",
+			"kind": "meals",
+			"excerpt": "Rice and dal cooked together with vegetables and sambar powder.",
+			"meta": {
+				"picture": "sambarrice",
+				"name2": "సాంబార్ అన్నం",
+				"unit": "",
+				"price": 60,
+				"comes": "Papad",
+				"heat": "2"
+			}
+		},
+		{
+			"slug": "punugulu",
+			"title": "Punugulu",
+			"kind": "snacks",
+			"excerpt": "Small round fritters from dosa batter. Crisp for ten minutes, so eat them here.",
+			"meta": {
+				"picture": "punugu",
+				"name2": "పునుగులు",
+				"unit": "12 pieces",
+				"price": 40,
+				"comes": "Groundnut chutney",
+				"heat": "1"
+			}
+		},
+		{
+			"slug": "mirchi-bajji",
+			"title": "Mirchi bajji",
+			"kind": "snacks",
+			"excerpt": "Long green chillies, slit and filled with ajwain and tamarind.",
+			"meta": {
+				"picture": "bajji",
+				"name2": "మిర్చి బజ్జీ",
+				"unit": "3 pieces",
+				"price": 40,
+				"comes": "Onion, lemon",
+				"heat": "3"
+			}
+		},
+		{
+			"slug": "mysore-bonda",
+			"title": "Mysore bonda",
+			"kind": "snacks",
+			"excerpt": "Curd and flour batter, fried round and light.",
+			"meta": {
+				"picture": "bonda",
+				"name2": "మైసూర్ బోండా",
+				"unit": "4 pieces",
+				"price": 40,
+				"comes": "Coconut chutney",
+				"heat": "0"
+			}
+		},
+		{
+			"slug": "filter-coffee",
+			"title": "Filter coffee",
+			"kind": "drinks",
+			"excerpt": "Strong decoction, hot milk, poured twice for the froth.",
+			"meta": {
+				"picture": "coffee",
+				"name2": "ఫిల్టర్ కాఫీ",
+				"unit": "",
+				"price": 20,
+				"comes": "Steel tumbler and dabara",
+				"heat": "0"
+			}
+		},
+		{
+			"slug": "ginger-tea",
+			"title": "Ginger tea",
+			"kind": "drinks",
+			"excerpt": "Boiled with crushed ginger until it is the right colour.",
+			"meta": {
+				"picture": "tea",
+				"name2": "అల్లం టీ",
+				"unit": "",
+				"price": 15,
+				"comes": "Glass or cup",
+				"heat": "0"
+			}
+		},
+		{
+			"slug": "buttermilk",
+			"title": "Buttermilk",
+			"kind": "drinks",
+			"excerpt": "Thin, salted, with curry leaves and green chilli.",
+			"meta": {
+				"picture": "majjiga",
+				"name2": "మజ్జిగ",
+				"unit": "",
+				"price": 15,
+				"comes": "Served cold",
+				"heat": "1"
+			}
+		},
+		{
+			"slug": "bobbatlu",
+			"title": "Bobbatlu",
+			"kind": "sweets",
+			"excerpt": "Soft flatbread filled with chana dal and jaggery, with ghee on top.",
+			"meta": {
+				"picture": "bobbatlu",
+				"name2": "బొబ్బట్లు",
+				"unit": "2 pieces",
+				"price": 50,
+				"comes": "Ghee",
+				"heat": "0"
+			}
+		}
+	],
+	"posts": [
+		{
+			"slug": "guests",
+			"title": "How much food do 100 guests eat?",
+			"excerpt": "A simple way to count, from people who carry the vessels.",
+			"body": [
+				"Start with the time of day. A morning function needs three tiffin items and coffee. A lunch needs rice, two curries, sambar and curd, and people stay longer.",
+				"Count children under ten as half. For tiffins, plan two idlis and one vada for each adult, then keep one item, such as pongal, that can stretch if more people come.",
+				"Tell the kitchen the number two days before, and the final number the evening before. That last call saves the most waste."
+			],
+			"picture": "meals"
+		},
+		{
+			"slug": "idli-telugu",
+			"title": "ఇడ్లీ మెత్తగా రావాలంటే ఏం చేయాలి?",
+			"excerpt": "పిండి, ఆవిరి, సమయం. ఈ మూడూ సరిగ్గా ఉంటే చాలు.",
+			"body": [
+				"మినప్పప్పును చల్లటి నీళ్లతో, నురగ వచ్చేవరకు రుబ్బండి. రవ్వను విడిగా కడిగి, నీళ్లు పిండి, ఆ తర్వాత కలపండి.",
+				"పిండి రాత్రంతా పులియనివ్వండి. ఉదయం గట్టిగా కలపకూడదు. పైన ఉన్న గాలి పోతే ఇడ్లీ గట్టిగా వస్తుంది.",
+				"నీళ్లు మరిగిన తర్వాతే ఇడ్లీ పాత్ర పెట్టండి. పది నిమిషాలు ఆవిరి మీద ఉంచి, రెండు నిమిషాలు ఆగి తీయండి."
+			],
+			"picture": "idli"
+		},
+		{
+			"slug": "coffee-froth",
+			"title": "Why filter coffee is poured from a height",
+			"excerpt": "It looks like a trick. It does two useful jobs.",
+			"body": [
+				"Pouring mixes the thick decoction with the milk without a spoon, so the first sip and the last sip taste the same.",
+				"It also cools the coffee a little and builds froth. Two long pours are enough. More than that and it goes cold.",
+				"At home, use a steel tumbler and a wide bowl, and start with your hands close together. Move apart only when you trust your aim."
+			],
+			"picture": "coffee"
+		}
+	],
+	"pages": {
+		"home": [
+			"Home",
+			"",
+			""
+		],
+		"board": [
+			"Price board",
+			"",
+			"Easy to read, easy to share."
+		],
+		"party": [
+			"Function orders",
+			"",
+			"Pick the dishes and the number of guests. We cook, bring and serve."
+		],
+		"order": [
+			"My order",
+			"",
+			"Check it, then send it to us on WhatsApp."
+		],
+		"kitchen": [
+			"From the kitchen",
+			"",
+			"Things we get asked at the counter."
+		],
+		"visit": [
+			"Visit us",
+			"",
+			"Main Road, Your Town"
+		],
+		"about": [
+			"About us",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Tell your own story here: who started the shop, who cooks, and what people come back for.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">How we cook</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The batter is ground every evening and used the next day. Chutney is made in small batches through the morning, because it does not wait.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Work with us</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Offices and hostels can ask for daily tiffin. Write to us with the number of people and the time.</p>\n<!-- /wp:paragraph -->",
+			"A small hotel with a big grinder."
+		],
+		"terms": [
+			"Order terms",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Replace it with your own rules before you take orders.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Orders</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>An order is confirmed when we reply. Prices on the site are the prices at the counter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Delivery</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Say here how far you deliver, what it costs and how long it takes.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Cancelling</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>You can cancel until we start cooking. Function orders need one day of notice.</p>\n<!-- /wp:paragraph -->",
+			""
+		],
+		"privacy": [
+			"Privacy policy",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Replace it with a policy that fits your site and local law.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Your order</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>What you pick is kept in your own browser until you send the message.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Your phone number</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Say here how you use the numbers people send and how long you keep them.</p>\n<!-- /wp:paragraph -->",
+			""
+		]
+	}
+}

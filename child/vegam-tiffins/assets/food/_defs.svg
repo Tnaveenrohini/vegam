@@ -1,0 +1,5 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="vf-st" cx=".35" cy=".3"><stop stop-color="#fdfeff"/><stop offset=".55" stop-color="#cfd8dd"/><stop offset="1" stop-color="#8e9ca4"/></radialGradient>
+<radialGradient id="vf-sh" cx=".35" cy=".3"><stop stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></radialGradient>
+<linearGradient id="vf-rib"><stop offset=".3" stop-color="#8fbf4d" stop-opacity="0"/><stop offset=".5" stop-color="#8fbf4d" stop-opacity=".6"/><stop offset="1" stop-color="#8fbf4d" stop-opacity=".6"/></linearGradient>
+</defs></svg>

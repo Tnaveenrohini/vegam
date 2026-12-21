@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.12.0
+Stable tag: 0.13.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,9 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.13.0 =
+* New Vegam Tiffins child theme (child/vegam-tiffins in the repository, not in this zip): a tiffin centre and restaurant site with food served on a banana leaf, a wall price board, function orders, WhatsApp orders, 21 sample dishes and three posts. Its demo opens with blueprint-tiffins.json.
 
 = 0.12.0 =
 * New Vegam Events child theme (child/vegam-events in the repository, not in this zip): event decoration in Telugu wedding style, with a mandapam that changes colour and price, 18 sample designs, a booking list for WhatsApp and three tips. Its demo opens with blueprint-events.json.
