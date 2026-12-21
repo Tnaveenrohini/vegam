@@ -93,7 +93,6 @@ img {
 .vegam-nav .wp-block-navigation__responsive-container-open {
 	width: 44px;
 	height: 44px;
-	display: inline-grid;
 	place-items: center;
 	border-radius: 12px;
 	background: var(--wp--preset--color--surface);
@@ -104,6 +103,11 @@ img {
 .vegam-nav .wp-block-navigation__responsive-container-open:focus-visible {
 	background: var(--wp--preset--color--primary);
 	color: var(--wp--preset--color--base);
+}
+@media (max-width: 599px) {
+	.vegam-nav .wp-block-navigation__responsive-container-open:not(.always-shown) {
+		display: inline-grid;
+	}
 }
 .vegam-nav .wp-block-navigation__responsive-container-open svg {
 	width: 26px;
