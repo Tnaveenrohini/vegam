@@ -1,0 +1,235 @@
+{
+	"courses": [
+		{
+			"slug": "class-8-9",
+			"title": "Class 8 and 9",
+			"excerpt": "All subjects, at school pace",
+			"text": "The years when small gaps become big ones. We follow the school syllabus, one week behind, so every class is also revision.",
+			"weeks": 2,
+			"meta": {
+				"short": "Class 8, 9",
+				"name2": "8, 9 తరగతులు",
+				"subjects": "maths, physics, biology, english, telugu, social",
+				"periods": 2,
+				"fee": 18000,
+				"months": 10,
+				"parts": 3,
+				"seats": 25,
+				"gets": "Six subjects\nHomework help on two days\nMonthly talk with parents\nPrinted notes"
+			}
+		},
+		{
+			"slug": "class-10",
+			"title": "Class 10",
+			"excerpt": "Full course with board practice",
+			"text": "The full syllabus is finished two months before the board exam. After that we only write papers, check them and fix what went wrong.",
+			"weeks": 2,
+			"meta": {
+				"short": "Class 10",
+				"name2": "10వ తరగతి",
+				"subjects": "maths, physics, biology, english, telugu, social",
+				"periods": 3,
+				"fee": 26000,
+				"months": 10,
+				"parts": 3,
+				"seats": 25,
+				"gets": "Six subjects\nTwelve full papers before the board exam\nChecked answer sheets with notes\nDoubt hour every Saturday\nPrinted notes"
+			}
+		},
+		{
+			"slug": "inter-mpc",
+			"title": "Inter MPC",
+			"excerpt": "Maths, physics and chemistry",
+			"text": "Board and entrance together. Theory in the first two periods, problems in the third.",
+			"weeks": 3,
+			"meta": {
+				"short": "Inter MPC",
+				"name2": "ఇంటర్ MPC",
+				"subjects": "maths, physics, chemistry",
+				"periods": 3,
+				"fee": 42000,
+				"months": 11,
+				"parts": 3,
+				"seats": 30,
+				"gets": "Three subjects\nChapter tests with rank list\nPractical record help\nProblem sheets\nDoubt hour every Saturday"
+			}
+		},
+		{
+			"slug": "inter-bipc",
+			"title": "Inter BiPC",
+			"excerpt": "Biology, physics and chemistry",
+			"text": "Biology is drawn, not read out. Physics gets extra time, because that is where most BiPC students lose marks.",
+			"weeks": 3,
+			"meta": {
+				"short": "Inter BiPC",
+				"name2": "ఇంటర్ BiPC",
+				"subjects": "biology, physics, chemistry",
+				"periods": 3,
+				"fee": 42000,
+				"months": 11,
+				"parts": 3,
+				"seats": 30,
+				"gets": "Three subjects\nDiagram practice book\nChapter tests with rank list\nPractical record help\nDoubt hour every Saturday"
+			}
+		},
+		{
+			"slug": "eapcet",
+			"title": "EAPCET engineering",
+			"excerpt": "Eight weeks of timed practice",
+			"text": "For students who have finished the syllabus. Every day has a timed set, and the next day starts with the mistakes.",
+			"weeks": 5,
+			"meta": {
+				"short": "EAPCET",
+				"name2": "ఎంసెట్",
+				"subjects": "maths, physics, chemistry",
+				"periods": 3,
+				"fee": 16000,
+				"months": 2,
+				"parts": 1,
+				"seats": 40,
+				"gets": "Forty timed sets\nTen full tests on a computer\nShort formula book\nOption entry guidance"
+			}
+		},
+		{
+			"slug": "neet",
+			"title": "NEET",
+			"excerpt": "Biology first, then speed",
+			"text": "Two passes through the syllabus. The first is slow and complete. The second is only questions.",
+			"weeks": 4,
+			"meta": {
+				"short": "NEET",
+				"name2": "నీట్",
+				"subjects": "biology, physics, chemistry",
+				"periods": 3,
+				"fee": 38000,
+				"months": 6,
+				"parts": 3,
+				"seats": 30,
+				"gets": "NCERT line by line\nTwenty full tests\nError notebook checked weekly\nDoubt hour every Saturday"
+			}
+		},
+		{
+			"slug": "spoken-english",
+			"title": "Spoken English",
+			"excerpt": "One hour of speaking a day",
+			"text": "No grammar lectures. You speak from the first day, in pairs, about ordinary things.",
+			"weeks": 1,
+			"meta": {
+				"short": "English",
+				"name2": "స్పోకెన్ ఇంగ్లీష్",
+				"subjects": "english",
+				"periods": 1,
+				"fee": 4500,
+				"months": 3,
+				"parts": 2,
+				"seats": 15,
+				"gets": "Fifteen people at most\nInterview practice\nRecordings of your own progress"
+			}
+		}
+	],
+	"tests": [
+		{
+			"slug": "maths",
+			"title": "Maths test",
+			"excerpt": "Five questions from classes 7 to 10",
+			"subjects": "maths",
+			"questions": "What is 15% of 200?\n25\n*30\n35\n20\n= 10% of 200 is 20 and 5% is 10. Together that is 30.\n\nIf 3x + 5 = 20, what is x?\n3\n4\n*5\n15\n= Take 5 from both sides to get 3x = 15. Then divide by 3.\n\nWhat do the three angles of a triangle add up to?\n90°\n*180°\n270°\n360°\n= Tear the corners off a paper triangle and put them together. They make a straight line, which is 180°.\n\nWhat is the square root of 144?\n11\n*12\n14\n72\n= 12 × 12 = 144.\n\nA train covers 60 km in 45 minutes. What is its speed?\n60 km/h\n75 km/h\n*80 km/h\n90 km/h\n= 45 minutes is three quarters of an hour. 60 ÷ 0.75 = 80."
+		},
+		{
+			"slug": "science",
+			"title": "Science test",
+			"excerpt": "Physics, chemistry and biology together",
+			"subjects": "chemistry, physics, biology",
+			"questions": "Which gas do plants take in to make food?\nOxygen\nNitrogen\nHydrogen\n*Carbon dioxide\n= In light, leaves use carbon dioxide and water to make sugar. Oxygen comes out.\n\nWhat is the unit of force?\n*Newton\nJoule\nWatt\nPascal\n= One newton gives a mass of 1 kg an acceleration of 1 m/s². Joule is for energy and watt is for power.\n\nWhat is the pH of pure water at 25 °C?\n0\n5\n*7\n14\n= Pure water is neutral. Below 7 is acidic and above 7 is basic.\n\nWhich part of a cell releases energy from food?\nNucleus\n*Mitochondria\nCell wall\nVacuole\n= Respiration that uses oxygen is completed in the mitochondria.\n\nA pencil in a glass of water looks bent. Why?\nReflection\n*Refraction\nDispersion\nEvaporation\n= Light changes speed as it passes from water to air, so it changes direction. That is refraction."
+		},
+		{
+			"slug": "english",
+			"title": "English test",
+			"excerpt": "Grammar you use every day",
+			"subjects": "english",
+			"questions": "She ___ to school every day.\ngo\n*goes\ngoing\ngone\n= With he, she or it in the simple present, the verb takes s or es.\n\nWhich word means the opposite of “ancient”?\nOld\n*Modern\nLarge\nQuiet\n= Ancient means very old. Modern means of the present time.\n\nWhich spelling is right?\nNeccessary\nNecesary\n*Necessary\nNeccesary\n= One c and two s. Think of a shirt: one collar, two sleeves.\n\nI have lived here ___ 2019.\nfor\n*since\nfrom\nby\n= Use since with a starting point, and for with a length of time.\n\nChange to passive: “Ravi wrote the letter.”\n*The letter was written by Ravi.\nThe letter is written by Ravi.\nThe letter wrote Ravi.\nThe letter has written by Ravi.\n= Wrote is past tense, so the passive is was + written."
+		}
+	],
+	"notes": [
+		{
+			"slug": "two-hour-plan",
+			"title": "A two-hour evening plan that students actually follow",
+			"excerpt": "Short blocks, one break and no phone on the table.",
+			"body": [
+				"Start with the subject you avoid. Give it forty minutes while your head is fresh. Write, do not only read, because writing shows you what you do not know.",
+				"Take a ten minute break away from the desk. Then do forty minutes of a subject you like, so that the evening does not feel like a punishment.",
+				"Use the last half hour for tomorrow: finish homework, pack the bag and write one line about what was hard. Bring that line to class."
+			],
+			"subjects": "maths, test"
+		},
+		{
+			"slug": "parikshalu",
+			"title": "పరీక్ష ముందు రోజు ఏం చేయాలి?",
+			"excerpt": "కొత్త పాఠాలు వద్దు. ఉన్నవే గట్టిగా చూసుకోండి.",
+			"body": [
+				"పరీక్ష ముందు రోజు కొత్త చాప్టర్ మొదలు పెట్టకండి. ఇప్పటికే చదివిన వాటిలో సూత్రాలు, బొమ్మలు, ముఖ్యమైన తేదీలు మాత్రమే చూసుకోండి.",
+				"ఒక పాత ప్రశ్నపత్రం తీసుకుని, ఏ ప్రశ్నకు ఎంత సమయం ఇవ్వాలో రాసుకోండి. జవాబులు మొత్తం రాయనవసరం లేదు.",
+				"హాల్ టికెట్, పెన్నులు, స్కేలు రాత్రే బ్యాగులో పెట్టుకోండి. కనీసం ఏడు గంటలు నిద్రపోండి. ఉదయం తేలికైన టిఫిన్ తినండి."
+			],
+			"subjects": "telugu, test"
+		},
+		{
+			"slug": "error-notebook",
+			"title": "The error notebook: your cheapest teacher",
+			"excerpt": "Every wrong answer is a lesson you have already paid for.",
+			"body": [
+				"Keep one thin notebook only for mistakes. Write the question, your wrong step and the right step. Leave out everything you got right.",
+				"Mark each mistake with a letter: C for a concept you did not know, S for a silly slip, T for no time. After two weeks, count the letters.",
+				"Many C marks mean you need to go back to the chapter. Many S marks mean you need to slow down. Many T marks mean you need timed sets."
+			],
+			"subjects": "physics, chemistry, maths"
+		}
+	],
+	"pages": {
+		"home": [
+			"Home",
+			"",
+			""
+		],
+		"timetable": [
+			"Timetable",
+			"",
+			"Saturday ends with a written test."
+		],
+		"results": [
+			"Results",
+			"",
+			"Sample figures for the demo. Put your own checked results here."
+		],
+		"notes": [
+			"Study notes",
+			"",
+			"Short reads on how to study."
+		],
+		"join": [
+			"Admission",
+			"",
+			"Fill this in and send it on WhatsApp. We call back the same day."
+		],
+		"contact": [
+			"Contact",
+			"",
+			"The office is open 9 AM to 8:30 PM, Monday to Saturday."
+		],
+		"about": [
+			"About us",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Tell your own story here: who started the centre, who teaches, and what makes a student stay.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">How we teach</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Every batch is small enough for the teacher to know each notebook. Lessons end with three questions, and nobody leaves before trying them.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">For parents</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Marks go out on Saturday. If a student misses two days, we call. You can sit at the back of any class.</p>\n<!-- /wp:paragraph -->",
+			"A classroom above a book shop."
+		],
+		"privacy": [
+			"Privacy policy",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Replace it with a policy that fits your centre and local law.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Students</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Say which details you keep about a student, who can see them and when you delete them. Ask a parent before you use a photo or marks.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Practice tests</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Answers stay on the page. They are not sent anywhere.</p>\n<!-- /wp:paragraph -->",
+			""
+		],
+		"fees": [
+			"Fees and refunds",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Replace it with your own rules before you take admissions.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:vegam-classes/fees /-->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Paying in parts</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Courses longer than five months can be paid in three parts, without extra cost.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Leaving early</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>In the first two weeks, the fee comes back after taking away the days attended. Say here what happens after that.</p>\n<!-- /wp:paragraph -->",
+			""
+		]
+	}
+}
