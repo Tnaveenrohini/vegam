@@ -1,0 +1,32 @@
+=== Vegam ===
+Contributors: (your-wordpress-org-username)
+Requires at least: 6.5
+Tested up to: 6.7
+Requires PHP: 7.4
+Stable tag: 0.1.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A fast, lightweight block theme for small Indian businesses and blogs.
+
+== Description ==
+
+Vegam loads no web fonts, no jQuery and almost no CSS, so pages open
+quickly on shared hosting and slow mobile data. It uses system fonts
+with Noto fallbacks, so Telugu, Hindi and Tamil text renders cleanly.
+It ships with patterns for local businesses: a hero with Call and
+WhatsApp buttons, and service or menu cards.
+
+Vegam does not collect any user data.
+
+== Changelog ==
+
+= 0.1.0 =
+* First version.
+
+== Copyright ==
+
+Vegam WordPress Theme, (C) 2026 Naveen Reddy
+Vegam is distributed under the terms of the GNU GPL v2 or later.
+
+This theme bundles no third-party images, fonts or scripts.

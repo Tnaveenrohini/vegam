@@ -1,0 +1,46 @@
+/*
+Theme Name: Vegam
+Theme URI: https://github.com/Tnaveenrohini/vegam
+Author: Naveen Reddy
+Author URI: https://github.com/Tnaveenrohini
+Description: Vegam is a fast, lightweight block theme built for small Indian businesses and blogs. It loads no web fonts, no jQuery and almost no CSS, so pages open quickly on cheap hosting and slow mobile data. Telugu, Hindi and Tamil text looks clean out of the box.
+Requires at least: 6.5
+Tested up to: 6.7
+Requires PHP: 7.4
+Version: 0.1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: vegam
+Tags: blog, one-column, two-columns, custom-colors, custom-menu, editor-style, full-site-editing, block-patterns, threaded-comments, translation-ready, wide-blocks
+*/
+
+/* Almost everything lives in theme.json. Keep this file tiny. */
+
+.skip-link:focus {
+	clip: auto;
+	clip-path: none;
+	height: auto;
+	width: auto;
+	z-index: 100000;
+	padding: 0.75rem 1rem;
+	background: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primary);
+	outline-offset: 2px;
+}
+
+/* Indic scripts need a little more line height so matras don't clash. */
+:lang(te),
+:lang(hi),
+:lang(ta),
+:lang(kn),
+:lang(ml) {
+	line-height: 1.8;
+}
