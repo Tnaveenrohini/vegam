@@ -115,6 +115,9 @@ function vegam_quote( $text, $cite ) {
 
 /* ---------- Categories and posts ---------- */
 $vegam_cats = array(
+	'Tech News'      => array( 'Phones, apps, AI and gadgets explained simply.', '#a5b4fc', '#3730a3' ),
+	'News'           => array( 'Local and state news, results and alerts.', '#fca5a5', '#b91c1c' ),
+	'Music'          => array( 'New songs, shows and studio stories.', '#c4b5fd', '#6d28d9' ),
 	'Tiffin Centre'  => array( 'Breakfast, tiffin and meals: menus, offers and kitchen stories.', '#ffb38a', '#e4572e' ),
 	'Kirana Store'   => array( 'Groceries, weekly offers and tips for monthly shopping.', '#9be3b8', '#1f7a5a' ),
 	'Coaching Centre' => array( 'Exam tips, batch timings and results for students and parents.', '#a7c4ff', '#3a5bd9' ),
@@ -124,6 +127,22 @@ $vegam_cats = array(
 );
 
 $vegam_posts = array(
+	'Tech News'       => array(
+		array( 'Best 5G phones under ₹15,000 this month', array( vegam_p( 'Sample tech news post. Budget 5G phones now come with big batteries and fast charging. Here is what to look for before you buy.' ), vegam_ul( array( 'At least 5,000 mAh battery', '6 GB RAM for smooth apps', 'Two years of updates' ) ) ) ),
+		array( 'UPI Lite: pay small amounts without a PIN', array( vegam_p( 'Sample post: UPI Lite lets you pay small amounts quickly from a wallet inside your UPI app.' ), vegam_h( 'How to turn it on' ), vegam_ul( array( 'Open your UPI app', 'Find UPI Lite in settings', 'Add money to the Lite balance' ) ) ) ),
+		array( '5 free AI tools for students', array( vegam_p( 'Sample post: these free tools help with notes, maths practice and English writing.' ), vegam_ul( array( 'Note summaries', 'Maths step-by-step help', 'Grammar check' ) ) ) ),
+		array( 'How to make your old phone faster', array( vegam_p( 'Sample post: a few settings can make an old phone feel new again.' ), vegam_ul( array( 'Clear app cache', 'Turn off animations', 'Remove apps you never open' ) ) ) ),
+	),
+	'News'            => array(
+		array( 'Heavy rain alert for coastal districts', array( vegam_p( 'Sample news post. This is how a news story looks in Vegam: a short first paragraph with the main fact, then the details.' ), vegam_h( 'What to do' ), vegam_ul( array( 'Stay indoors during heavy rain', 'Keep phones charged', 'Follow local alerts' ) ) ) ),
+		array( 'Inter results to be announced this week', array( vegam_p( 'Sample news post: students can check results on the official website and by SMS.' ) ) ),
+		array( 'New city bus routes start from Monday', array( vegam_p( 'Sample news post: five new routes connect colleges and the railway station.' ), vegam_ul( array( 'Route 5K: Station to university', 'Route 12: Bus stand to IT park' ) ) ) ),
+		array( 'Farmers market opens every Sunday', array( vegam_p( 'Sample news post: fresh vegetables direct from farmers, 6 AM to 11 AM.' ) ) ),
+	),
+	'Music'           => array(
+		array( 'Our new single is out now', array( vegam_p( 'Sample music post: tell fans about a new song, where to listen and the story behind it.' ) ) ),
+		array( 'Behind the scenes at the studio', array( vegam_p( 'Sample music post: photos and notes from a recording day.' ) ) ),
+	),
 	'Tiffin Centre'   => array(
 		array( 'Our new pesarattu upma is here', array( vegam_p( 'Every Andhra breakfast lover knows pesarattu. We now serve it the classic way: green gram dosa, hot upma inside, ginger chutney on the side.' ), vegam_h( 'Why green gram?' ), vegam_p( 'Green gram is light on the stomach and full of protein. It keeps you going until lunch.' ), vegam_ul( array( 'Batter ground fresh at 5 AM', 'Served with ginger and coconut chutney', 'Available every day till 11 AM' ) ) ) ),
 		array( '5 ways we keep our kitchen clean', array( vegam_p( 'Customers often ask how we keep food fresh. Here is what we do every single day.' ), vegam_ul( array( 'Fresh batter every morning', 'Filtered water for cooking and drinking', 'Floors and counters washed twice a day', 'Gloves and caps for every cook', 'Old oil never reused' ) ), vegam_quote( 'Clean kitchen, happy customers.', 'Our head cook' ) ) ),
@@ -236,6 +255,16 @@ $vegam_designs = array(
 	'page-gym'         => array( 'Gym design', '🏋️', 'Plans, classes and free trial.' ),
 	'page-real-estate' => array( 'Real Estate design', '🏡', 'Listings and site visit booking.' ),
 	'page-temple'      => array( 'Temple design', '🪔', 'Darshan timings, sevas and festivals.' ),
+	'page-tech-news'   => array( 'Tech News design', '📱', 'Top story, trending strip and reviews.' ),
+	'page-news'        => array( 'News Portal design', '📰', 'Breaking news, top stories and sections.' ),
+	'page-shop'        => array( 'Online Shop design', '🛍️', 'Categories, products and WhatsApp orders.' ),
+	'page-music'       => array( 'Music Artist design', '🎤', 'Releases, shows and event booking.' ),
+	'page-agency'      => array( 'Digital Agency design', '🚀', 'Services, plans and client results.' ),
+	'page-portfolio'   => array( 'Portfolio design', '📸', 'Work tiles, services and reviews.' ),
+	'page-blog'        => array( 'Personal Blog design', '✍️', 'Latest post, topics and more to read.' ),
+	'page-travel'      => array( 'Travel Agency design', '🧳', 'Tour packages and trip planning.' ),
+	'page-events'      => array( 'Event Planner design', '💐', 'Weddings, functions and packages.' ),
+	'page-home-services' => array( 'Home Services design', '🔧', 'Plumber, electrician and AC repair.' ),
 );
 $vegam_designs_parent = vegam_demo_page( 'Designs', vegam_p( 'Each page below is a ready home page design that ships with Vegam. Open one, then pick it for your own site from the pattern library.' ), '' );
 $vegam_design_ids     = array();
@@ -278,7 +307,7 @@ $vegam_home = vegam_block_hero(
 	array(
 		'eyebrow'   => 'Vegam · వేగం',
 		'title'     => 'A fast WordPress theme for Indian small businesses',
-		'text'      => 'Loads quickly on cheap hosting and slow mobile data. Telugu, Hindi and Tamil look clean. Ready designs for shops, tiffin centres, coaching centres, clinics and salons.',
+		'text'      => 'Loads quickly on cheap hosting and slow mobile data. Telugu, Hindi and Tamil look clean. Ready designs for shops, news sites, blogs, tiffin centres, clinics and more.',
 		'primary'   => 'See the designs',
 		'secondary' => 'Read the blog',
 		'emoji'     => '⚡',
@@ -310,9 +339,16 @@ update_option( 'page_for_posts', $vegam_blog );
 function vegam_nav_link( $label, $url ) {
 	return '<!-- wp:navigation-link {"label":"' . esc_attr( $label ) . '","url":"' . esc_url( $url ) . '"} /-->';
 }
-$vegam_sub = '';
+$vegam_sub  = '';
+$vegam_sub2 = '';
+$vegam_n    = 0;
 foreach ( $vegam_designs as $vegam_file => $vegam_d ) {
-	$vegam_sub .= vegam_nav_link( str_replace( ' design', '', $vegam_d[0] ), get_permalink( $vegam_design_ids[ $vegam_file ] ) );
+	$vegam_link = vegam_nav_link( str_replace( ' design', '', $vegam_d[0] ), get_permalink( $vegam_design_ids[ $vegam_file ] ) );
+	if ( ++$vegam_n <= 9 ) {
+		$vegam_sub .= $vegam_link;
+	} else {
+		$vegam_sub2 .= $vegam_link;
+	}
 }
 $vegam_catsub = '';
 foreach ( array_keys( $vegam_cats ) as $vegam_cat_name ) {
@@ -321,6 +357,7 @@ foreach ( array_keys( $vegam_cats ) as $vegam_cat_name ) {
 }
 $vegam_nav = vegam_nav_link( 'Home', home_url( '/' ) )
 	. '<!-- wp:navigation-submenu {"label":"Designs","url":"' . esc_url( get_permalink( $vegam_designs_parent ) ) . '"} -->' . $vegam_sub . '<!-- /wp:navigation-submenu -->'
+	. '<!-- wp:navigation-submenu {"label":"Sites","url":"' . esc_url( get_permalink( $vegam_designs_parent ) ) . '"} -->' . $vegam_sub2 . '<!-- /wp:navigation-submenu -->'
 	. '<!-- wp:navigation-submenu {"label":"Blog","url":"' . esc_url( get_permalink( $vegam_blog ) ) . '"} -->' . $vegam_catsub . '<!-- /wp:navigation-submenu -->'
 	. vegam_nav_link( 'About', get_permalink( $vegam_about ) )
 	. vegam_nav_link( 'Contact', get_permalink( $vegam_contact ) );

@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.5.0
+Stable tag: 0.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,11 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.6.0 =
+* 10 new site designs: Tech News, News Portal, Online Shop, Music Artist, Digital Agency, Portfolio, Personal Blog, Travel Agency, Event Planner, Home Services.
+* New styles: Bazaar (market green) and Pastel (soft). Default look is Mamidi (orange).
+* New blocks for patterns: breaking news strip, top story with side list, product cards, picture tiles, numbers row.
 
 = 0.5.0 =
 * New phone menu button and a full-screen menu with big links.

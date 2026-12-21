@@ -17,7 +17,22 @@ msgstr ""
 msgid "2 BHK flat"
 msgstr ""
 
+msgid "2 to 5 days anywhere in India."
+msgstr ""
+
+msgid "20 photos on white background"
+msgstr ""
+
 msgid "200 sq yd plot"
+msgstr ""
+
+msgid "24 hours, extra charge"
+msgstr ""
+
+msgid "24-hour help"
+msgstr ""
+
+msgid "3 ideas, 2 rounds of changes"
 msgstr ""
 
 msgid "4 idli with chutney and sambar"
@@ -30,6 +45,12 @@ msgid "4:00 PM to 8:30 PM"
 msgstr ""
 
 msgid "4:30 PM to 9:00 PM"
+msgstr ""
+
+msgid "5 songs"
+msgstr ""
+
+msgid "5-page website, domain and hosting for a year"
 msgstr ""
 
 msgid "60 days, daily tests, rank analysis"
@@ -47,16 +68,37 @@ msgstr ""
 msgid "6:00 AM to 12:00 PM"
 msgstr ""
 
+msgid "7-day easy returns"
+msgstr ""
+
 msgid "7:00 AM to 1:00 PM"
 msgstr ""
 
 msgid "7:00 PM to 11:00 PM"
 msgstr ""
 
+msgid "8 folk songs, recorded live."
+msgstr ""
+
+msgid "8 songs"
+msgstr ""
+
+msgid "8:00 AM to 9:00 PM"
+msgstr ""
+
 msgid "9:00 AM to 1:00 PM, 5:00 PM to 9:00 PM"
 msgstr ""
 
+msgid "9:00 AM to 2:00 PM"
+msgstr ""
+
 msgid "9:00 AM to 9:00 PM"
+msgstr ""
+
+msgid "A fast website, a Google listing and Instagram posts that sell. One team, one monthly fee."
+msgstr ""
+
+msgid "A monsoon love song."
 msgstr ""
 
 msgid "A plan made for your body and your goal."
@@ -68,10 +110,19 @@ msgstr ""
 msgid "AC hall with space for big groups."
 msgstr ""
 
+msgid "AC service"
+msgstr ""
+
+msgid "AI tools"
+msgstr ""
+
 msgid "Abhishekam"
 msgstr ""
 
 msgid "About us"
+msgstr ""
+
+msgid "Acoustic covers every Friday."
 msgstr ""
 
 msgid "Add as many festivals as you need."
@@ -95,6 +146,12 @@ msgstr ""
 msgid "Approved layouts, clear documents and free site visits."
 msgstr ""
 
+msgid "Apps and UPI"
+msgstr ""
+
+msgid "Araku Valley 3 days"
+msgstr ""
+
 msgid "Archana"
 msgstr ""
 
@@ -104,10 +161,31 @@ msgstr ""
 msgid "Available now"
 msgstr ""
 
+msgid "Balloon decoration, cake table, photos"
+msgstr ""
+
+msgid "Band, singers and a DJ in one booking."
+msgstr ""
+
+msgid "Beach concert, 6:30 PM"
+msgstr ""
+
 msgid "Before your visit"
 msgstr ""
 
+msgid "Best sellers"
+msgstr ""
+
 msgid "Biology focus with full mock tests"
+msgstr ""
+
+msgid "Birthday"
+msgstr ""
+
+msgid "Birthday shoot"
+msgstr ""
+
+msgid "Birthdays"
 msgstr ""
 
 msgid "Birthdays and functions, 20 to 500 people."
@@ -125,6 +203,9 @@ msgstr ""
 msgid "Book a free trial"
 msgstr ""
 
+msgid "Book a show"
+msgstr ""
+
 msgid "Book a site visit"
 msgstr ""
 
@@ -137,23 +218,75 @@ msgstr ""
 msgid "Book an appointment"
 msgstr ""
 
+msgid "Book on WhatsApp"
+msgstr ""
+
+msgid "Book this trip"
+msgstr ""
+
+msgid "Book us for"
+msgstr ""
+
+#, php-format
+msgid "Book with 25% and pay the rest later."
+msgstr ""
+
 msgid "Book your slot today"
 msgstr ""
 
 msgid "Book your visit"
 msgstr ""
 
+msgid "Books"
+msgstr ""
+
+msgid "Breaking"
+msgstr ""
+
 msgid "Bridal makeup"
+msgstr ""
+
+msgid "Bride's family, Kakinada"
+msgstr ""
+
+msgid "Bright screen, basic fitness tracking."
+msgstr ""
+
+msgid "Browse by topic"
+msgstr ""
+
+msgid "Budget 5G phone"
 msgstr ""
 
 #, php-format
 msgid "Built with %s"
 msgstr ""
 
+msgid "Bus, hotel and special darshan."
+msgstr ""
+
+msgid "Business"
+msgstr ""
+
+msgid "Buy on WhatsApp"
+msgstr ""
+
 msgid "Buyer name"
 msgstr ""
 
+msgid "Cafe owner"
+msgstr ""
+
+msgid "Call a technician"
+msgstr ""
+
 msgid "Call now"
+msgstr ""
+
+msgid "Call now, a technician can come today."
+msgstr ""
+
+msgid "Call or WhatsApp"
 msgstr ""
 
 msgid "Call or WhatsApp to pick a time."
@@ -171,10 +304,16 @@ msgstr ""
 msgid "Call the temple office"
 msgstr ""
 
+msgid "Call us any time during the trip."
+msgstr ""
+
 msgid "Call us to book a seat for this Saturday."
 msgstr ""
 
 msgid "Call, WhatsApp, or visit us at the address below."
+msgstr ""
+
+msgid "Calls from Google doubled in two months."
 msgstr ""
 
 msgid "Can I order for a function?"
@@ -186,10 +325,19 @@ msgstr ""
 msgid "Can I pay later?"
 msgstr ""
 
+msgid "Can I use WooCommerce with this design?"
+msgstr ""
+
 msgid "Care"
 msgstr ""
 
 msgid "Caring doctors, close to home"
+msgstr ""
+
+msgid "Cash on delivery"
+msgstr ""
+
+msgid "Cash on delivery available"
 msgstr ""
 
 msgid "Categories"
@@ -199,6 +347,12 @@ msgid "Category"
 msgstr ""
 
 msgid "Certified trainers"
+msgstr ""
+
+msgid "Chat on WhatsApp"
+msgstr ""
+
+msgid "Check our dates"
 msgstr ""
 
 msgid "Checked and packed by our team."
@@ -213,6 +367,12 @@ msgstr ""
 msgid "Child care"
 msgstr ""
 
+msgid "Cinema"
+msgstr ""
+
+msgid "Cities"
+msgstr ""
+
 msgid "Clean and safe"
 msgstr ""
 
@@ -222,7 +382,13 @@ msgstr ""
 msgid "Clean kitchen, fresh stock, every single day."
 msgstr ""
 
+msgid "Clear calls, 30 hours with the case."
+msgstr ""
+
 msgid "Clear documents"
+msgstr ""
+
+msgid "Clients say"
 msgstr ""
 
 msgid "Clinic timings"
@@ -234,6 +400,15 @@ msgstr ""
 msgid "Coaching for Intermediate, EAMCET and NEET"
 msgstr ""
 
+msgid "College and corporate events"
+msgstr ""
+
+msgid "College fest, 6 PM"
+msgstr ""
+
+msgid "College fests"
+msgstr ""
+
 msgid "Common questions"
 msgstr ""
 
@@ -241,6 +416,9 @@ msgid "Contact"
 msgstr ""
 
 msgid "Contact us"
+msgstr ""
+
+msgid "Cotton saree"
 msgstr ""
 
 msgid "Courses"
@@ -276,7 +454,13 @@ msgstr ""
 msgid "Do I need an appointment?"
 msgstr ""
 
+msgid "Do you bring spare parts?"
+msgstr ""
+
 msgid "Do you deliver?"
+msgstr ""
+
+msgid "Do you ship outside India?"
 msgstr ""
 
 msgid "Doubt sessions"
@@ -288,16 +472,34 @@ msgstr ""
 msgid "East facing, gated layout, 40 ft road"
 msgstr ""
 
+msgid "Easy returns"
+msgstr ""
+
+msgid "Editor"
+msgstr ""
+
+msgid "Emergency"
+msgstr ""
+
 msgid "Evening"
 msgstr ""
 
 msgid "Evening snacks"
 msgstr ""
 
+msgid "Events done"
+msgstr ""
+
+msgid "Events we plan"
+msgstr ""
+
 msgid "Every Monday morning"
 msgstr ""
 
 msgid "Every Sunday after the noon pooja"
+msgstr ""
+
+msgid "Every photo from our wedding feels like a memory."
 msgstr ""
 
 msgid "Everything, plus 4 personal training sessions"
@@ -312,13 +514,34 @@ msgstr ""
 msgid "Fair prices and clear words."
 msgstr ""
 
+msgid "Families say"
+msgstr ""
+
 msgid "Family clinic"
+msgstr ""
+
+msgid "Family friendly"
 msgstr ""
 
 msgid "Family restaurant · Andhra meals"
 msgstr ""
 
 msgid "Family seating"
+msgstr ""
+
+msgid "Family trips planned for you, end to end"
+msgstr ""
+
+msgid "Fan and switch repair"
+msgstr ""
+
+msgid "Fans, switches, MCB and wiring"
+msgstr ""
+
+msgid "Farmers"
+msgstr ""
+
+msgid "Fast WordPress sites that work on every phone."
 msgstr ""
 
 msgid "Fast delivery"
@@ -330,6 +553,13 @@ msgstr ""
 msgid "Festival name and date"
 msgstr ""
 
+#, php-format
+msgid "Festival sale · Up to 40% off"
+msgstr ""
+
+msgid "Festival songs for the whole family."
+msgstr ""
+
 msgid "Fever, BP, sugar check-ups"
 msgstr ""
 
@@ -337,6 +567,42 @@ msgid "Find us"
 msgstr ""
 
 msgid "Find your home in the right location"
+msgstr ""
+
+msgid "Flight, beach resort, sightseeing."
+msgstr ""
+
+msgid "Flower decoration, catering, photos and music. You enjoy the day, we handle the rest."
+msgstr ""
+
+msgid "Flower decoration, seating, music"
+msgstr ""
+
+msgid "Follow on WhatsApp"
+msgstr ""
+
+msgid "Food"
+msgstr ""
+
+msgid "Food for 600 guests, and not one complaint."
+msgstr ""
+
+msgid "Food menu shoot"
+msgstr ""
+
+msgid "Footwear"
+msgstr ""
+
+msgid "Free 15-minute call. No pressure."
+msgstr ""
+
+msgid "Free AI tools every student should try"
+msgstr ""
+
+msgid "Free call"
+msgstr ""
+
+msgid "Free delivery above ₹499"
 msgstr ""
 
 msgid "Free delivery on orders above ₹500."
@@ -354,10 +620,31 @@ msgstr ""
 msgid "Fresh idli, dosa and meals every morning"
 msgstr ""
 
+msgid "Fri, 24 Jan · Vizag"
+msgstr ""
+
 msgid "From our blog"
 msgstr ""
 
+msgid "From the blog"
+msgstr ""
+
+msgid "From ₹149"
+msgstr ""
+
+msgid "From ₹199"
+msgstr ""
+
+msgid "From ₹3,50,000"
+msgstr ""
+
+msgid "From ₹35,000"
+msgstr ""
+
 msgid "Fruit facial"
+msgstr ""
+
+msgid "Full day, 300 edited photos, album"
 msgstr ""
 
 msgid "Full gym access, one fitness check"
@@ -366,13 +653,28 @@ msgstr ""
 msgid "Full meals"
 msgstr ""
 
+msgid "Full wedding"
+msgstr ""
+
 msgid "G+1, 3 BHK, near school"
+msgstr ""
+
+msgid "Gadget reviews"
+msgstr ""
+
+msgid "Gaming"
 msgstr ""
 
 msgid "General consultation"
 msgstr ""
 
 msgid "General consultation, child care and lab tests under one roof."
+msgstr ""
+
+msgid "Get a free plan"
+msgstr ""
+
+msgid "Get a quote"
 msgstr ""
 
 msgid "Get details on WhatsApp"
@@ -384,22 +686,61 @@ msgstr ""
 msgid "Get fit with trainers who know you by name"
 msgstr ""
 
+msgid "Get new posts on WhatsApp"
+msgstr ""
+
+msgid "Get tech news on WhatsApp"
+msgstr ""
+
 msgid "Get updates on WhatsApp"
 msgstr ""
 
 msgid "Ghee karam dosa"
 msgstr ""
 
+msgid "Gifts"
+msgstr ""
+
+msgid "Goa 4 days"
+msgstr ""
+
+msgid "Gold-plated, light weight."
+msgstr ""
+
 msgid "Gongura mutton"
 msgstr ""
 
+msgid "Google listing"
+msgstr ""
+
+msgid "Google rating"
+msgstr ""
+
+msgid "Got a project?"
+msgstr ""
+
+msgid "Great battery, average camera."
+msgstr ""
+
 msgid "Green gram dosa with upma inside"
+msgstr ""
+
+msgid "Groom's father, Ongole"
 msgstr ""
 
 msgid "Ground every morning, never stored overnight."
 msgstr ""
 
 msgid "Group classes every morning and evening."
+msgstr ""
+
+msgid "Growth"
+msgstr ""
+
+msgid "Gruhapravesam"
+msgstr ""
+
+msgid "Guest column"
 msgstr ""
 
 msgid "Gym and fitness studio"
@@ -414,13 +755,31 @@ msgstr ""
 msgid "Haircuts, facials and bridal makeup by trained stylists."
 msgstr ""
 
+msgid "Haldi and mehendi"
+msgstr ""
+
+msgid "Handbag"
+msgstr ""
+
 msgid "Happy buyers"
 msgstr ""
 
 msgid "Happy customers"
 msgstr ""
 
+msgid "Heavy rain alert for coastal districts tomorrow"
+msgstr ""
+
+msgid "Hi, I make photos and designs people remember"
+msgstr ""
+
+msgid "Hire me"
+msgstr ""
+
 msgid "Home delivery"
+msgstr ""
+
+msgid "Home repairs at your door within 2 hours"
 msgstr ""
 
 msgid "Honest rates, no hidden charges. Pay by UPI or cash."
@@ -438,19 +797,37 @@ msgstr ""
 msgid "Hot idli, dosa and pesarattu from 6 AM"
 msgstr ""
 
+msgid "Houseboat was the best night of our trip."
+msgstr ""
+
 msgid "How can I pay?"
+msgstr ""
+
+msgid "How it works"
 msgstr ""
 
 msgid "How we teach"
 msgstr ""
 
+msgid "How we work"
+msgstr ""
+
 msgid "Hungry? Order now"
+msgstr ""
+
+msgid "I write about food, travel and growing up in a small town. New post every Sunday."
 msgstr ""
 
 msgid "Idli (4)"
 msgstr ""
 
+msgid "In business"
+msgstr ""
+
 msgid "Independent house"
+msgstr ""
+
+msgid "Inter results to be announced this week"
 msgstr ""
 
 msgid "Intermediate MPC"
@@ -462,16 +839,76 @@ msgstr ""
 msgid "Is there a minimum order?"
 msgstr ""
 
+msgid "Jet wash, gas check, cooling test"
+msgstr ""
+
+msgid "Jewellery"
+msgstr ""
+
+msgid "Jhumka earrings"
+msgstr ""
+
+msgid "Jobs and education"
+msgstr ""
+
 msgid "Join a free demo class"
 msgstr ""
 
 msgid "Join us for darshan, annadanam and festival celebrations."
 msgstr ""
 
+msgid "Kerala 5 days"
+msgstr ""
+
+msgid "Kids"
+msgstr ""
+
+msgid "Kind words"
+msgstr ""
+
+msgid "Kitchen and bathroom taps, pipe leaks"
+msgstr ""
+
+msgid "Kurtas"
+msgstr ""
+
 msgid "Lab tests"
 msgstr ""
 
+msgid "Lakshmi, Guntur"
+msgstr ""
+
+msgid "Laptops"
+msgstr ""
+
+msgid "Latest news"
+msgstr ""
+
+msgid "Latest post"
+msgstr ""
+
 msgid "Latest posts"
+msgstr ""
+
+msgid "Launch and grow"
+msgstr ""
+
+msgid "Let us plan your website"
+msgstr ""
+
+msgid "Life"
+msgstr ""
+
+msgid "Light, fast enough for coding."
+msgstr ""
+
+msgid "Listen now"
+msgstr ""
+
+msgid "Listen on your favourite app."
+msgstr ""
+
+msgid "Live music for weddings, events and your playlist"
 msgstr ""
 
 msgid "Loan help"
@@ -480,7 +917,16 @@ msgstr ""
 msgid "Local"
 msgstr ""
 
+msgid "Local shops are going online faster than we expected."
+msgstr ""
+
 msgid "Lockers and showers for men and women."
+msgstr ""
+
+msgid "Logo design"
+msgstr ""
+
+msgid "Logo for a bakery"
 msgstr ""
 
 msgid "Look your best for every function"
@@ -510,6 +956,12 @@ msgstr ""
 msgid "Membership plans"
 msgstr ""
 
+msgid "Message us on WhatsApp for a shipping quote."
+msgstr ""
+
+msgid "Mobiles"
+msgstr ""
+
 msgid "Monday to Friday"
 msgstr ""
 
@@ -522,6 +974,9 @@ msgstr ""
 msgid "Monthly groceries at your door"
 msgstr ""
 
+msgid "More news"
+msgstr ""
+
 msgid "More to read"
 msgstr ""
 
@@ -531,10 +986,28 @@ msgstr ""
 msgid "Morning tiffin"
 msgstr ""
 
+msgid "Munnar, Alleppey houseboat."
+msgstr ""
+
 msgid "NEET long term"
 msgstr ""
 
+msgid "Naming ceremony"
+msgstr ""
+
+msgid "Need help choosing?"
+msgstr ""
+
+msgid "New 5G phones under ₹15,000 this month"
+msgstr ""
+
+msgid "New bus routes start from Monday"
+msgstr ""
+
 msgid "New crop, cleaned and sorted"
+msgstr ""
+
+msgid "New releases"
 msgstr ""
 
 msgid "News, offers and tips from our shop."
@@ -549,7 +1022,22 @@ msgstr ""
 msgid "Nothing here yet. Try a search."
 msgstr ""
 
+msgid "Offer"
+msgstr ""
+
+msgid "Office events"
+msgstr ""
+
 msgid "Old prescriptions and reports, if you have them."
+msgstr ""
+
+msgid "One message on Sunday. That is all."
+msgstr ""
+
+msgid "One short message every morning. Leave any time."
+msgstr ""
+
+msgid "Online store with UPI payments and 50 products"
 msgstr ""
 
 msgid "Open 6 AM to 11 AM. Home delivery within 3 km."
@@ -558,16 +1046,52 @@ msgstr ""
 msgid "Opening hours"
 msgstr ""
 
+msgid "Opinion"
+msgstr ""
+
+msgid "Or pay by UPI when you order."
+msgstr ""
+
 msgid "Order breakfast now"
 msgstr ""
 
 msgid "Order on WhatsApp"
 msgstr ""
 
+msgid "Order on WhatsApp in two minutes. Pay by UPI or cash on delivery."
+msgstr ""
+
+msgid "Ordered on WhatsApp, paid by UPI. Very easy."
+msgstr ""
+
+msgid "Our Tirupati trip with parents was so smooth."
+msgstr ""
+
+msgid "Our honest score out of 10. Sample reviews."
+msgstr ""
+
 msgid "Our menu"
 msgstr ""
 
+msgid "Our menu photos made people order more."
+msgstr ""
+
+msgid "Our town needs more bus stops near schools, not more flyovers."
+msgstr ""
+
+msgid "Owner, dental clinic"
+msgstr ""
+
+msgid "Owner, sweet shop"
+msgstr ""
+
+msgid "Packages"
+msgstr ""
+
 msgid "Page not found"
+msgstr ""
+
+msgid "Palle Paata (album)"
 msgstr ""
 
 msgid "Parent name"
@@ -582,13 +1106,37 @@ msgstr ""
 msgid "Party orders"
 msgstr ""
 
+msgid "Pay after work"
+msgstr ""
+
 msgid "Pay by any UPI app or cash."
+msgstr ""
+
+msgid "Pay in parts"
+msgstr ""
+
+msgid "Per person, sample prices."
+msgstr ""
+
+msgid "Personal blog"
 msgstr ""
 
 msgid "Pesarattu upma"
 msgstr ""
 
+msgid "Photographer · Designer · Freelancer"
+msgstr ""
+
+msgid "Plan and design"
+msgstr ""
+
+msgid "Plan my trip"
+msgstr ""
+
 msgid "Plan your site visit"
+msgstr ""
+
+msgid "Plans"
 msgstr ""
 
 msgid "Plate idli"
@@ -597,10 +1145,31 @@ msgstr ""
 msgid "Plots, flats and houses"
 msgstr ""
 
+msgid "Plumber · Electrician · AC repair"
+msgstr ""
+
+msgid "Politics"
+msgstr ""
+
+msgid "Popular packages"
+msgstr ""
+
 msgid "Popular services"
 msgstr ""
 
+msgid "Posts, reels and ads for Instagram and Facebook."
+msgstr ""
+
 msgid "Prices include chutney and sambar."
+msgstr ""
+
+msgid "Printed kurta set"
+msgstr ""
+
+msgid "Priya, Nellore"
+msgstr ""
+
+msgid "Product photos"
 msgstr ""
 
 msgid "Quarterly"
@@ -612,19 +1181,43 @@ msgstr ""
 msgid "Quick service"
 msgstr ""
 
+msgid "Rahul, Hyderabad"
+msgstr ""
+
+msgid "Read review"
+msgstr ""
+
+msgid "Read the latest"
+msgstr ""
+
 msgid "Ready home pages for different kinds of business."
+msgstr ""
+
+msgid "Recent work"
+msgstr ""
+
+msgid "Record your song or voice-over with us."
 msgstr ""
 
 msgid "Regular customers can pay monthly. Ask at the counter."
 msgstr ""
 
+msgid "Replace each tile with your own photo."
+msgstr ""
+
 msgid "Reserve a table"
+msgstr ""
+
+msgid "Return within 7 days if it does not fit."
 msgstr ""
 
 msgid "Rice, dal, curry, curd"
 msgstr ""
 
 msgid "Rice, pappu, two curries, rasam, curd, pickle"
+msgstr ""
+
+msgid "Safe hotels and good food on every trip."
 msgstr ""
 
 msgid "Same-day delivery"
@@ -646,6 +1239,9 @@ msgid "Sample prices."
 msgstr ""
 
 msgid "Sample prices. Change them anytime."
+msgstr ""
+
+msgid "Sample products and prices."
 msgstr ""
 
 msgid "Sample review: keep it short and true."
@@ -672,16 +1268,52 @@ msgstr ""
 msgid "Sample review: say what they liked, in their own words."
 msgstr ""
 
+msgid "Sankranti Special"
+msgstr ""
+
+msgid "Sankranti night, 7 PM"
+msgstr ""
+
+msgid "Saree quality was better than the photo. Came in 3 days."
+msgstr ""
+
+msgid "Sarees"
+msgstr ""
+
+msgid "Sarees, kurtas and gifts, delivered to your door"
+msgstr ""
+
+msgid "Sat, 4 Jan · Hyderabad"
+msgstr ""
+
 msgid "Saturday"
 msgstr ""
 
+msgid "Saw something in your area? Call or WhatsApp our news desk."
+msgstr ""
+
+msgid "Science"
+msgstr ""
+
 msgid "Search"
+msgstr ""
+
+msgid "Sections"
 msgstr ""
 
 msgid "Sections for shops, tiffin centres, coaching centres and clinics."
 msgstr ""
 
 msgid "See prices on WhatsApp"
+msgstr ""
+
+msgid "Send a photo of what you like and we will find it."
+msgstr ""
+
+msgid "Send me the date and what you need."
+msgstr ""
+
+msgid "Send us a news tip"
 msgstr ""
 
 msgid "Send your grocery list"
@@ -699,13 +1331,37 @@ msgstr ""
 msgid "Services"
 msgstr ""
 
+msgid "Services and prices"
+msgstr ""
+
 msgid "Sevas"
+msgstr ""
+
+msgid "Shop"
+msgstr ""
+
+msgid "Shop by category"
+msgstr ""
+
+msgid "Shop now"
 msgstr ""
 
 msgid "Shopping made easy"
 msgstr ""
 
+msgid "Show up on Maps when people search near you."
+msgstr ""
+
 msgid "Since 2010 · Home-style food"
+msgstr ""
+
+msgid "Singer · Band · Music studio"
+msgstr ""
+
+msgid "Sita and Ravi"
+msgstr ""
+
+msgid "Sizes S to XXL."
 msgstr ""
 
 msgid "Slow cooked, served with raita and salan"
@@ -717,7 +1373,19 @@ msgstr ""
 msgid "Small batches, weekly tests, and teachers who answer every doubt."
 msgstr ""
 
+msgid "Smart watch"
+msgstr ""
+
+msgid "Social media"
+msgstr ""
+
+msgid "Soft handloom, 6.3 m with blouse."
+msgstr ""
+
 msgid "Soft idli with two chutneys"
+msgstr ""
+
+msgid "Something broken at home?"
 msgstr ""
 
 msgid "Sona masoori rice, 25 kg"
@@ -726,16 +1394,43 @@ msgstr ""
 msgid "Spicy biryani and full meals, made fresh"
 msgstr ""
 
+msgid "Sports"
+msgstr ""
+
+msgid "Srinivas, Warangal"
+msgstr ""
+
+msgid "Stage, catering for 500, photos and video"
+msgstr ""
+
+msgid "Stage, sound and a two-hour show."
+msgstr ""
+
 msgid "Start your free week"
 msgstr ""
 
+msgid "Starter"
+msgstr ""
+
 msgid "Stay connected"
+msgstr ""
+
+msgid "Stories, recipes and small life lessons"
+msgstr ""
+
+msgid "Student laptop"
 msgstr ""
 
 msgid "Student name, batch"
 msgstr ""
 
 msgid "Students and parents"
+msgstr ""
+
+msgid "Studio recording"
+msgstr ""
+
+msgid "Sun, 12 Jan · Vijayawada"
 msgstr ""
 
 msgid "Sunday"
@@ -747,13 +1442,46 @@ msgstr ""
 msgid "Talk to us"
 msgstr ""
 
+msgid "Tap and leak repair"
+msgstr ""
+
+msgid "Team members"
+msgstr ""
+
+msgid "Technician visits"
+msgstr ""
+
+msgid "Tell us about your business and goals."
+msgstr ""
+
+msgid "Tell us dates and number of people."
+msgstr ""
+
+msgid "Tell us the problem and your area."
+msgstr ""
+
 msgid "Tell us your budget and area on WhatsApp."
+msgstr ""
+
+msgid "Tell us your date"
+msgstr ""
+
+msgid "Tell us your event date and city."
 msgstr ""
 
 msgid "Tell your story here: who you are, when you started, and what you care about."
 msgstr ""
 
+msgid "Telugu folk, film songs and our own albums. Book us or listen to the new single."
+msgstr ""
+
 msgid "Tender mutton in tangy gongura masala"
+msgstr ""
+
+msgid "The stage decoration was exactly what we imagined."
+msgstr ""
+
+msgid "They post for us every week, we just run the shop."
 msgstr ""
 
 msgid "This page doesn't exist or was moved. Try a search, or go back to the home page."
@@ -765,10 +1493,46 @@ msgstr ""
 msgid "Timings"
 msgstr ""
 
+msgid "Tirupati 2 days"
+msgstr ""
+
+msgid "Tirupati, Araku, Goa, Kerala and more. Bus, train, hotel and darshan in one booking."
+msgstr ""
+
 msgid "Today's menu"
 msgstr ""
 
 msgid "Toor dal, 1 kg"
+msgstr ""
+
+msgid "Top stories"
+msgstr ""
+
+msgid "Top tech stories"
+msgstr ""
+
+msgid "Topics"
+msgstr ""
+
+msgid "Train, coffee estate and caves."
+msgstr ""
+
+msgid "Trained, verified workers. Fixed prices before we start. 30-day service warranty."
+msgstr ""
+
+msgid "Travel"
+msgstr ""
+
+msgid "Travel series"
+msgstr ""
+
+msgid "Travellers say"
+msgstr ""
+
+msgid "Travels and tour packages"
+msgstr ""
+
+msgid "Trending"
 msgstr ""
 
 msgid "Trial session included"
@@ -783,13 +1547,22 @@ msgstr ""
 msgid "Type it or send a photo of your list."
 msgstr ""
 
+msgid "UPI Lite limit raised for small payments"
+msgstr ""
+
 msgid "UPI accepted"
+msgstr ""
+
+msgid "UPI or cash, with a bill and warranty."
 msgstr ""
 
 msgid "UPI, cash, or card at the counter."
 msgstr ""
 
 msgid "Unisex salon"
+msgstr ""
+
+msgid "Unplugged sessions"
 msgstr ""
 
 msgid "Unpolished, good quality"
@@ -801,6 +1574,12 @@ msgstr ""
 msgid "Upcoming festivals"
 msgstr ""
 
+msgid "Upcoming shows"
+msgstr ""
+
+msgid "Vaana Chinukulu (single)"
+msgstr ""
+
 msgid "Vaccination and growth check-ups"
 msgstr ""
 
@@ -808,6 +1587,12 @@ msgid "Vegam: Full pages"
 msgstr ""
 
 msgid "Vegam: Local business"
+msgstr ""
+
+msgid "Vegan leather, three pockets."
+msgstr ""
+
+msgid "Visiting charge is free if you book the repair."
 msgstr ""
 
 msgid "Walk in or WhatsApp us your name."
@@ -819,6 +1604,15 @@ msgstr ""
 msgid "Wash, cut and blow dry"
 msgstr ""
 
+msgid "We bring customers to small businesses online"
+msgstr ""
+
+msgid "We fix it free within 30 days."
+msgstr ""
+
+msgid "We go live and send a report every month."
+msgstr ""
+
 msgid "We help you talk to banks for a home loan."
 msgstr ""
 
@@ -828,10 +1622,49 @@ msgstr ""
 msgid "We pick you up and show every option."
 msgstr ""
 
+msgid "We tell you the price before any work."
+msgstr ""
+
 msgid "We treat every customer like family."
 msgstr ""
 
+msgid "We will send a quote the same day."
+msgstr ""
+
+msgid "Website, Google listing and 12 posts a month"
+msgstr ""
+
+msgid "Websites"
+msgstr ""
+
+msgid "Websites made"
+msgstr ""
+
+msgid "Websites · Social media · Ads"
+msgstr ""
+
+msgid "Wedding photography"
+msgstr ""
+
+msgid "Wedding shoots, product photos and logo design. Based in Hyderabad, working everywhere."
+msgstr ""
+
+msgid "Wedding · Ravi and Sita"
+msgstr ""
+
+msgid "Weddings"
+msgstr ""
+
+msgid "Weddings and sangeet"
+msgstr ""
+
+msgid "Weddings · Birthdays · Functions"
+msgstr ""
+
 msgid "Weekends fill up fast. WhatsApp us to book."
+msgstr ""
+
+msgid "Weekly"
 msgstr ""
 
 msgid "Weekly tests"
@@ -843,7 +1676,13 @@ msgstr ""
 msgid "What customers say"
 msgstr ""
 
+msgid "What if the problem comes back?"
+msgstr ""
+
 msgid "What should I bring?"
+msgstr ""
+
+msgid "What we do"
 msgstr ""
 
 msgid "What we stand for"
@@ -853,6 +1692,9 @@ msgid "What you get"
 msgstr ""
 
 msgid "WhatsApp"
+msgstr ""
+
+msgid "WhatsApp me"
 msgstr ""
 
 msgid "WhatsApp the clinic"
@@ -867,6 +1709,9 @@ msgstr ""
 msgid "When we are open"
 msgstr ""
 
+msgid "Where do you want to go?"
+msgstr ""
+
 msgid "Why buy with us"
 msgstr ""
 
@@ -879,6 +1724,18 @@ msgstr ""
 msgid "Why people choose us"
 msgstr ""
 
+msgid "Why shop with us"
+msgstr ""
+
+msgid "Why travel with us"
+msgstr ""
+
+msgid "Wireless earbuds"
+msgstr ""
+
+msgid "Working hours"
+msgstr ""
+
 msgid "Write the date, timings and special pooja details here."
 msgstr ""
 
@@ -888,10 +1745,16 @@ msgstr ""
 msgid "Yearly members can pause for up to 30 days."
 msgstr ""
 
+msgid "Yes, common parts. We show you the part price first."
+msgstr ""
+
 msgid "Yes, with a lady trainer from 10 AM to 12 PM."
 msgstr ""
 
 msgid "Yes, within 3 km. Message us on WhatsApp with your order and address."
+msgstr ""
+
+msgid "Yes. Install WooCommerce and swap these cards for its product blocks."
 msgstr ""
 
 msgid "Yes. Tell us the date and number of people two days ahead."
@@ -900,14 +1763,26 @@ msgstr ""
 msgid "Yoga and Zumba"
 msgstr ""
 
+msgid "You see the design before we build it."
+msgstr ""
+
+msgid "Your function, decorated and managed by us"
+msgstr ""
+
 msgid "Your neighbourhood store"
 msgstr ""
 
 msgid "Your order is ready in minutes, not hours."
 msgstr ""
 
+msgid "Your posts will show here once you publish them."
+msgstr ""
+
 msgid "అమ్మ చేతి వంట · Home-style tiffin"
 msgstr ""
 
 msgid "శ్రీ దేవాలయం · Temple"
+msgstr ""
+
+msgid "₹6,000 / month"
 msgstr ""

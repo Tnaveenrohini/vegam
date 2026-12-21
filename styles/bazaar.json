@@ -1,0 +1,63 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Bazaar (market green)",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#fffbea"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#fff3c4"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#0f2b1d"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#3f5a4b"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#0f5132"
+				},
+				{
+					"slug": "secondary",
+					"name": "Secondary",
+					"color": "#c0392b"
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "Impact, Haettenschweiler, \"Arial Narrow Bold\", \"Noto Sans Telugu\", sans-serif",
+					"fontWeight": "900",
+					"textTransform": "uppercase",
+					"letterSpacing": "0.01em",
+					"lineHeight": "1.05"
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "999px"
+				},
+				"typography": {
+					"fontWeight": "800"
+				}
+			}
+		},
+		"css": ".vegam-cards > .wp-block-column,.vegam-tile,.vegam-card{border:2px solid var(--wp--preset--color--contrast);box-shadow:5px 5px 0 var(--wp--preset--color--contrast)}.vegam-cards > .wp-block-column:hover,.vegam-card:hover{box-shadow:7px 7px 0 var(--wp--preset--color--contrast)}.vegam-hero{background:var(--wp--preset--color--primary)!important;color:var(--wp--preset--color--base)}.vegam-hero .has-muted-color,.vegam-hero .has-primary-color{color:#ffd23f!important}.vegam-hero .wp-block-button__link{background:#ffd23f!important;color:#0f2b1d!important}.vegam-hero .wp-block-button+.wp-block-button .wp-block-button__link{background:transparent!important;color:#fffbea!important;box-shadow:inset 0 0 0 2px #fffbea}.vegam-hero-art{background:#ffd23f!important;border:2px solid #0f2b1d;box-shadow:6px 6px 0 #0f2b1d}.vegam-badge a{background:#ffd23f;color:#0f2b1d}.vp-offer__count{background:#ffd23f!important;color:#0f2b1d!important}@media (max-width:599px){.vegam-cards-5 h3,.vegam-products h3{font-size:1.05rem!important}}"
+	}
+}

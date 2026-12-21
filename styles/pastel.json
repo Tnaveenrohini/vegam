@@ -1,0 +1,61 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Pastel (soft and friendly)",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#fffaf6"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#e6f6ee"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#2a2233"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#6b6275"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#2a2233"
+				},
+				{
+					"slug": "secondary",
+					"name": "Secondary",
+					"color": "#c2410c"
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "800",
+					"letterSpacing": "-0.03em",
+					"lineHeight": "1.08"
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "16px"
+				},
+				"typography": {
+					"fontWeight": "700"
+				}
+			}
+		},
+		"css": ".vegam-cards > .wp-block-column,.vegam-card{border-radius:26px!important}.vegam-cards > .wp-block-column:nth-child(3n+2){background:#fff0e3!important}.vegam-cards > .wp-block-column:nth-child(3n){background:#efe7fb!important}.vegam-hero{background:var(--wp--preset--color--base)!important}.vegam-hero .has-primary-color{color:#c2410c!important}.vegam-hero-art{border-radius:32px!important;background:#ffd9c2!important}.vegam-tile{border-radius:24px!important}.wp-block-post-featured-image img{border-radius:20px!important}.vegam-badge a{background:#efe7fb;color:#5b21b6}.vegam-ticker{background:#efe7fb!important;color:#2a2233!important}.vp-offer__count{background:#ffd9c2!important;color:#2a2233!important}"
+	}
+}

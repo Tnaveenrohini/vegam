@@ -273,3 +273,251 @@ function vegam_block_latest_posts( $title ) {
 	<?php
 	return ob_get_clean();
 }
+
+/**
+ * Term id for a category slug, or 0 when the site has no such category.
+ */
+function vegam_cat_id( $slug ) {
+	if ( ! $slug ) {
+		return 0;
+	}
+	$term = get_term_by( 'slug', $slug, 'category' );
+	return $term ? (int) $term->term_id : 0;
+}
+
+/**
+ * Query attributes as JSON. Filters by category when the site has it.
+ */
+function vegam_query_json( $qid, $count, $offset = 0, $cat_slug = '' ) {
+	$q = array(
+		'perPage'  => (int) $count,
+		'pages'    => 0,
+		'offset'   => (int) $offset,
+		'postType' => 'post',
+		'order'    => 'desc',
+		'orderBy'  => 'date',
+		'inherit'  => false,
+	);
+	$cat = vegam_cat_id( $cat_slug );
+	if ( $cat ) {
+		$q['taxQuery'] = array( 'category' => array( $cat ) );
+	}
+	return wp_json_encode(
+		array(
+			'queryId' => (int) $qid,
+			'query'   => $q,
+		)
+	);
+}
+
+/**
+ * Breaking news strip: a label and a moving line of headlines.
+ */
+function vegam_block_ticker( $label, $items ) {
+	ob_start();
+	?>
+<!-- wp:group {"align":"full","className":"vegam-ticker","style":{"spacing":{"padding":{"top":"0.6rem","bottom":"0.6rem"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull vegam-ticker has-base-color has-contrast-background-color has-text-color has-background" style="margin-top:0;margin-bottom:0;padding-top:0.6rem;padding-bottom:0.6rem"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"vegam-ticker-label","backgroundColor":"primary","textColor":"base","fontSize":"small"} -->
+<p class="vegam-ticker-label has-base-color has-primary-background-color has-text-color has-background has-small-font-size"><?php echo esc_html( $label ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"vegam-ticker-line","fontSize":"small"} -->
+<p class="vegam-ticker-line has-small-font-size"><span><?php echo esc_html( implode( '   •   ', $items ) ); ?></span></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}
+
+/**
+ * News top story with a side list of the next stories.
+ */
+function vegam_block_news_lead( $title, $cat_slug = '', $qid = 21 ) {
+	ob_start();
+	?>
+<!-- wp:group {"align":"full","className":"vegam-news-lead","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull vegam-news-lead" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"className":"vegam-rule-title","fontSize":"large"} -->
+<h2 class="wp-block-heading vegam-rule-title has-large-font-size"><?php echo esc_html( $title ); ?></h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"62%"} -->
+<div class="wp-block-column" style="flex-basis:62%"><!-- wp:query <?php echo vegam_query_json( $qid, 1, 0, $cat_slug ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON from integers. ?> -->
+<div class="wp-block-query"><!-- wp:post-template -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","style":{"border":{"radius":"14px"}}} /-->
+
+<!-- wp:post-terms {"term":"category","className":"vegam-badge","fontSize":"small"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true,"fontSize":"x-large"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":30,"textColor":"muted"} /-->
+
+<!-- wp:post-date {"textColor":"muted","fontSize":"small"} /-->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"38%"} -->
+<div class="wp-block-column" style="flex-basis:38%"><!-- wp:query <?php echo vegam_query_json( $qid + 1, 4, 1, $cat_slug ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON from integers. ?> -->
+<div class="wp-block-query"><!-- wp:post-template {"className":"vegam-news-list"} -->
+<!-- wp:columns {"isStackedOnMobile":false,"style":{"spacing":{"blockGap":{"left":"0.85rem"}}}} -->
+<div class="wp-block-columns is-not-stacked-on-mobile"><!-- wp:column {"width":"34%"} -->
+<div class="wp-block-column" style="flex-basis:34%"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1","style":{"border":{"radius":"10px"}}} /--></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"66%"} -->
+<div class="wp-block-column" style="flex-basis:66%"><!-- wp:post-title {"level":4,"isLink":true,"style":{"typography":{"fontSize":"1rem","lineHeight":"1.3"}}} /-->
+
+<!-- wp:post-date {"textColor":"muted","fontSize":"small"} /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}
+
+/**
+ * Post grid with a ruled heading.
+ */
+function vegam_block_post_grid( $title, $offset = 0, $count = 6, $cols = 3, $qid = 31, $cat_slug = '', $surface = false ) {
+	$bg_attr  = $surface ? ',"backgroundColor":"surface"' : '';
+	$bg_class = $surface ? ' has-surface-background-color has-background' : '';
+	ob_start();
+	?>
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}}<?php echo $bg_attr; // phpcs:ignore ?>,"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull<?php echo esc_attr( $bg_class ); ?>" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"className":"vegam-rule-title","fontSize":"large"} -->
+<h2 class="wp-block-heading vegam-rule-title has-large-font-size"><?php echo esc_html( $title ); ?></h2>
+<!-- /wp:heading -->
+
+<!-- wp:query <?php echo vegam_query_json( $qid, $count, $offset, $cat_slug ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> -->
+<div class="wp-block-query"><!-- wp:post-template {"className":"vegam-mini-cards","layout":{"type":"grid","columnCount":<?php echo (int) $cols; ?>}} -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","style":{"border":{"radius":"12px"}}} /-->
+
+<!-- wp:post-terms {"term":"category","className":"vegam-badge","fontSize":"small"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.3"}}} /-->
+
+<!-- wp:post-date {"textColor":"muted","fontSize":"small"} /-->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph {"textColor":"muted"} -->
+<p class="has-muted-color has-text-color"><?php esc_html_e( 'Your posts will show here once you publish them.', 'vegam' ); ?></p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}
+
+/**
+ * Product or package cards: items are array( emoji, name, text, price, old price ).
+ * $button is the label of each card's button.
+ */
+function vegam_block_products( $title, $intro, $items, $button, $from = '#ffe1cc', $to = '#ffb38a' ) {
+	$grad = sprintf( 'linear-gradient(135deg,%s 0%%,%s 100%%)', sanitize_hex_color( $from ), sanitize_hex_color( $to ) );
+	ob_start();
+	?>
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><?php echo vegam_block_section_title( $title, $intro ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+
+<!-- wp:columns {"className":"vegam-cards vegam-cards-5 vegam-products"} -->
+<div class="wp-block-columns vegam-cards vegam-cards-5 vegam-products">
+	<?php foreach ( $items as $item ) : ?>
+<!-- wp:column {"backgroundColor":"surface","style":{"border":{"radius":"14px"},"spacing":{"padding":{"top":"0.75rem","bottom":"1rem","left":"0.75rem","right":"0.75rem"}}}} -->
+<div class="wp-block-column has-surface-background-color has-background" style="border-radius:14px;padding-top:0.75rem;padding-right:0.75rem;padding-bottom:1rem;padding-left:0.75rem"><!-- wp:group {"className":"vegam-product-art","style":{"color":{"gradient":"<?php echo esc_attr( $grad ); ?>"},"border":{"radius":"10px"},"dimensions":{"minHeight":"150px"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center","verticalAlignment":"center"}} -->
+<div class="wp-block-group vegam-product-art has-background" style="border-radius:10px;background:<?php echo esc_attr( $grad ); ?>;min-height:150px"><!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"3.5rem","lineHeight":"1"}}} -->
+<p class="has-text-align-center" style="font-size:3.5rem;line-height:1"><?php echo esc_html( $item[0] ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"1.05rem","lineHeight":"1.3"}}} -->
+<h3 class="wp-block-heading" style="font-size:1.05rem;line-height:1.3"><?php echo esc_html( $item[1] ); ?></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
+<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html( $item[2] ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"vegam-price"} -->
+<p class="vegam-price"><strong><?php echo esc_html( $item[3] ); ?></strong><?php if ( ! empty( $item[4] ) ) : ?> <s><?php echo esc_html( $item[4] ); ?></s><?php endif; ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"width":100,"fontSize":"small"} -->
+<div class="wp-block-button has-custom-width wp-block-button__width-100 has-custom-font-size has-small-font-size"><a class="wp-block-button__link wp-element-button" href="#whatsapp"><?php echo esc_html( $button ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:column -->
+	<?php endforeach; ?></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}
+
+/**
+ * Picture tiles: items are array( emoji, label, from, to ). For categories, galleries and work.
+ */
+function vegam_block_tiles( $title, $intro, $items, $surface = false ) {
+	$bg_attr  = $surface ? ',"backgroundColor":"surface"' : '';
+	$bg_class = $surface ? ' has-surface-background-color has-background' : '';
+	ob_start();
+	?>
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"margin":{"top":"0","bottom":"0"}}}<?php echo $bg_attr; // phpcs:ignore ?>,"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull<?php echo esc_attr( $bg_class ); ?>" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><?php echo vegam_block_section_title( $title, $intro ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+
+<!-- wp:group {"className":"vegam-tiles","layout":{"type":"grid","minimumColumnWidth":"150px"}} -->
+<div class="wp-block-group vegam-tiles">
+	<?php
+	foreach ( $items as $item ) :
+		$g = sprintf( 'linear-gradient(135deg,%s 0%%,%s 100%%)', sanitize_hex_color( $item[2] ), sanitize_hex_color( $item[3] ) );
+		?>
+<!-- wp:group {"className":"vegam-tile","style":{"color":{"gradient":"<?php echo esc_attr( $g ); ?>"},"border":{"radius":"16px"},"dimensions":{"minHeight":"150px"},"spacing":{"padding":{"top":"1rem","bottom":"1rem","left":"1rem","right":"1rem"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"left","verticalAlignment":"space-between"}} -->
+<div class="wp-block-group vegam-tile has-background" style="border-radius:16px;background:<?php echo esc_attr( $g ); ?>;min-height:150px;padding-top:1rem;padding-right:1rem;padding-bottom:1rem;padding-left:1rem"><!-- wp:paragraph {"style":{"typography":{"fontSize":"2.5rem","lineHeight":"1"}}} -->
+<p style="font-size:2.5rem;line-height:1"><?php echo esc_html( $item[0] ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"700"}}} -->
+<p style="font-weight:700"><?php echo esc_html( $item[1] ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+	<?php endforeach; ?></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}
+
+/**
+ * Big numbers row: items are array( number, label ).
+ */
+function vegam_block_stats( $items ) {
+	ob_start();
+	?>
+<!-- wp:group {"align":"full","className":"vegam-stats","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull vegam-stats has-base-color has-contrast-background-color has-text-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:columns {"isStackedOnMobile":false} -->
+<div class="wp-block-columns is-not-stacked-on-mobile">
+	<?php foreach ( $items as $item ) : ?>
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"clamp(1.5rem, 5vw, 2.75rem)","fontWeight":"800","lineHeight":"1.1"}}} -->
+<p class="has-text-align-center" style="font-size:clamp(1.5rem, 5vw, 2.75rem);font-weight:800;line-height:1.1"><?php echo esc_html( $item[0] ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center","fontSize":"small"} -->
+<p class="has-text-align-center has-small-font-size"><?php echo esc_html( $item[1] ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+	<?php endforeach; ?></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}

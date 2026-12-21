@@ -7,7 +7,7 @@ Description: Vegam is a fast, lightweight block theme built for small Indian bus
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Version: 0.5.0
+Version: 0.6.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: vegam
@@ -446,6 +446,166 @@ footer a:hover {
 	}
 	.vegam-card:hover,
 	.vegam-cards > .wp-block-column:hover {
+		transform: none;
+	}
+}
+
+/* ---------- News, shop and portfolio designs (0.6.0) ---------- */
+
+/* Breaking news strip with a moving line. */
+.vegam-ticker > .wp-block-group {
+	gap: 0.75rem;
+	overflow: hidden;
+}
+.vegam-ticker-label {
+	flex: none;
+	margin: 0;
+	padding: 0.2rem 0.7rem !important;
+	border-radius: 6px;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+.vegam-ticker-line {
+	flex: 1;
+	min-width: 0;
+	margin: 0;
+	overflow: hidden;
+	white-space: nowrap;
+}
+.vegam-ticker-line span {
+	display: inline-block;
+	padding-left: 100%;
+	animation: vegam-ticker 28s linear infinite;
+}
+@keyframes vegam-ticker {
+	to { transform: translateX(-100%); }
+}
+
+/* Heading with a coloured rule, like a newspaper section. */
+.vegam-rule-title {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 1.25rem;
+}
+.vegam-rule-title::before {
+	content: "";
+	width: 6px;
+	height: 1.1em;
+	border-radius: 3px;
+	background: var(--wp--preset--color--primary);
+}
+.vegam-rule-title::after {
+	content: "";
+	flex: 1;
+	height: 1px;
+	background: color-mix(in srgb, var(--wp--preset--color--contrast) 14%, transparent);
+}
+
+/* Side list next to the top story. */
+.vegam-news-list > li {
+	padding-bottom: 0.85rem;
+	margin-bottom: 0.85rem !important;
+	border-bottom: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 10%, transparent);
+}
+.vegam-news-list > li:last-child {
+	border-bottom: 0;
+}
+.vegam-news-list .wp-block-columns {
+	margin: 0;
+	align-items: center;
+}
+.vegam-news-list .wp-block-post-title {
+	margin: 0 0 0.25rem;
+}
+.vegam-news-list .wp-block-post-title a,
+.vegam-news-lead .wp-block-post-title a,
+.vegam-mini-cards .wp-block-post-title a {
+	color: inherit;
+	text-decoration: none;
+}
+.vegam-news-lead .wp-block-post-title a:hover,
+.vegam-mini-cards .wp-block-post-title a:hover {
+	color: var(--wp--preset--color--primary);
+}
+
+/* Products and packages. */
+.vegam-products > .wp-block-column {
+	display: flex;
+	flex-direction: column;
+}
+.vegam-products .wp-block-buttons {
+	margin-top: auto;
+}
+.vegam-products h3 {
+	margin-top: 0.75rem;
+	margin-bottom: 0.25rem;
+}
+.vegam-products p {
+	margin-top: 0.25rem;
+	margin-bottom: 0.5rem;
+}
+.vegam-price strong {
+	font-size: 1.15rem;
+	color: var(--wp--preset--color--primary);
+}
+.vegam-price s {
+	margin-left: 0.35rem;
+	color: var(--wp--preset--color--muted);
+	font-size: 0.9rem;
+}
+
+/* Picture tiles. */
+.vegam-tiles {
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) !important;
+	gap: 1rem;
+}
+.vegam-products {
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+/* Footer lists top pages only; designs stay in the menu. */
+footer .wp-block-page-list ul {
+	display: none;
+}
+body.page-template-page-wide .wp-site-blocks > footer {
+	margin-block-start: 0;
+}
+.vegam-tile {
+	color: #16181d;
+	transition: transform 0.2s ease;
+}
+.vegam-tile:hover {
+	transform: translateY(-3px);
+}
+.vegam-tile p {
+	margin: 0;
+}
+@media (max-width: 599px) {
+	.vegam-tiles {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+		gap: 0.75rem;
+	}
+	.vegam-tile {
+		min-height: 120px !important;
+	}
+	.vegam-products {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.vegam-product-art {
+		min-height: 110px !important;
+	}
+	.vegam-stats .wp-block-columns {
+		gap: 0.5rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vegam-ticker-line span {
+		animation: none;
+		padding-left: 0;
+	}
+	.vegam-tile:hover {
 		transform: none;
 	}
 }
