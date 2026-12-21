@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.6.0
+Stable tag: 0.7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,11 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.7.0 =
+* 12 premium site designs: Sarkari Jobs, Exam Results, Sports, Affiliate Reviews, Finance Blog, Entertainment, Online Tools, Quotes and Shayari, Regional News, Marketing Blog, Digital Store, Software Downloads.
+* 84 two-tone SVG icons drawn for Vegam (vegam_icon()). Design cards use icons, not emoji.
+* Premium designs load their own styles, fonts and script only on pages that use them. Fonts are bundled in the theme.
 
 = 0.6.0 =
 * 10 new site designs: Tech News, News Portal, Online Shop, Music Artist, Digital Agency, Portfolio, Personal Blog, Travel Agency, Event Planner, Home Services.
@@ -51,6 +56,9 @@ Vegam does not collect any user data.
 * First version.
 
 == Copyright ==
+
+Bundled fonts (assets/fonts): Inter, Manrope, Fraunces, DM Sans, Sora, Outfit, Playfair Display, JetBrains Mono, Bebas Neue and Barlow Condensed, all under the SIL Open Font License 1.1 (assets/fonts/OFL.txt). Font files from the Fontsource project.
+
 
 Vegam WordPress Theme, (C) 2026 Naveen Reddy
 Vegam is distributed under the terms of the GNU GPL v2 or later.

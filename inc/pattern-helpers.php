@@ -521,3 +521,77 @@ function vegam_block_stats( $items ) {
 	<?php
 	return ob_get_clean();
 }
+
+/**
+ * Table with a heading row; the last cell of each row can be a link.
+ * $rows are arrays of cells; when $link is set, the last cell becomes a link with that text.
+ */
+function vegam_block_link_table( $title, $intro, $headers, $rows, $link = '' ) {
+	ob_start();
+	?>
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained","contentSize":"960px"}} -->
+<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"className":"vegam-rule-title","fontSize":"large"} -->
+<h2 class="wp-block-heading vegam-rule-title has-large-font-size"><?php echo esc_html( $title ); ?></h2>
+<!-- /wp:heading -->
+	<?php if ( $intro ) : ?>
+
+<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
+<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html( $intro ); ?></p>
+<!-- /wp:paragraph -->
+	<?php endif; ?>
+
+<!-- wp:table {"className":"is-style-stripes vegam-link-table"} -->
+<figure class="wp-block-table is-style-stripes vegam-link-table"><table><thead><tr><?php foreach ( $headers as $h ) : ?><th><?php echo esc_html( $h ); ?></th><?php endforeach; ?></tr></thead><tbody><?php foreach ( $rows as $row ) : ?><tr><?php foreach ( $row as $i => $cell ) : ?><td><?php if ( $link && count( $row ) - 1 === $i ) : ?><a href="#"><?php echo esc_html( $link ); ?></a><?php else : ?><?php echo esc_html( $cell ); ?><?php endif; ?></td><?php endforeach; ?></tr><?php endforeach; ?></tbody></table></figure>
+<!-- /wp:table --></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}
+
+/**
+ * Quote cards, each with a button that shares the quote on WhatsApp.
+ * Items are array( quote, author ).
+ */
+function vegam_block_quotes( $title, $items ) {
+	ob_start();
+	?>
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><?php echo vegam_block_section_title( $title ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+
+<!-- wp:group {"className":"vegam-quotes","layout":{"type":"grid","minimumColumnWidth":"260px"}} -->
+<div class="wp-block-group vegam-quotes">
+	<?php foreach ( $items as $item ) : ?>
+<!-- wp:group {"className":"vegam-quote-card","backgroundColor":"surface","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"1.25rem","bottom":"1.25rem","left":"1.25rem","right":"1.25rem"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group vegam-quote-card has-surface-background-color has-background" style="border-radius:16px;padding-top:1.25rem;padding-right:1.25rem;padding-bottom:1.25rem;padding-left:1.25rem"><!-- wp:paragraph {"style":{"typography":{"fontSize":"1.2rem","fontWeight":"600","lineHeight":"1.5"}}} -->
+<p style="font-size:1.2rem;font-weight:600;line-height:1.5">“<?php echo esc_html( $item[0] ); ?>”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
+<p class="has-muted-color has-text-color has-small-font-size">— <?php echo esc_html( $item[1] ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"secondary","fontSize":"small"} -->
+<div class="wp-block-button has-custom-font-size has-small-font-size"><a class="wp-block-button__link has-secondary-background-color has-background wp-element-button" href="<?php echo esc_url( 'https://wa.me/?text=' . rawurlencode( $item[0] ) ); ?>"><?php esc_html_e( 'Share on WhatsApp', 'vegam' ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+	<?php endforeach; ?></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}
+
+/**
+ * Search box band.
+ */
+function vegam_block_search( $label, $placeholder ) {
+	ob_start();
+	?>
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained","contentSize":"720px"}} -->
+<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:search {"label":"<?php echo esc_attr( $label ); ?>","placeholder":"<?php echo esc_attr( $placeholder ); ?>","buttonText":"<?php echo esc_attr__( 'Search', 'vegam' ); ?>","className":"vegam-big-search"} /--></div>
+<!-- /wp:group -->
+	<?php
+	return ob_get_clean();
+}

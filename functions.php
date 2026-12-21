@@ -13,9 +13,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VEGAM_VERSION', '0.6.0' );
+define( 'VEGAM_VERSION', '0.7.0' );
 
 require_once get_template_directory() . '/inc/pattern-helpers.php';
+require_once get_template_directory() . '/inc/icons.php';
 
 /**
  * Theme setup.
@@ -24,7 +25,7 @@ function vegam_setup() {
 	load_theme_textdomain( 'vegam', get_template_directory() . '/languages' );
 	add_theme_support( 'wp-block-styles' );
 	add_theme_support( 'editor-styles' );
-	add_editor_style( 'style.css' );
+	add_editor_style( array( 'style.css', 'assets/vg-sites.css' ) );
 	add_theme_support( 'responsive-embeds' );
 }
 add_action( 'after_setup_theme', 'vegam_setup' );
@@ -41,6 +42,19 @@ function vegam_enqueue_styles() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'vegam_enqueue_styles' );
+
+/**
+ * Premium site designs: load their styles, fonts and small script only on pages that use them.
+ */
+function vegam_enqueue_premium_designs() {
+	$post = is_singular() ? get_post() : null;
+	if ( ! $post || false === strpos( $post->post_content, 'vg-site' ) ) {
+		return;
+	}
+	wp_enqueue_style( 'vegam-premium', get_theme_file_uri( 'assets/vg-sites.css' ), array(), VEGAM_VERSION );
+	wp_enqueue_script( 'vegam-premium', get_theme_file_uri( 'assets/vg-sites.js' ), array(), VEGAM_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
+}
+add_action( 'wp_enqueue_scripts', 'vegam_enqueue_premium_designs' );
 
 /**
  * Register the pattern category used by files in /patterns.

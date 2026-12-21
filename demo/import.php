@@ -37,6 +37,9 @@ if ( $vegam_admin ) {
 	);
 }
 
+/* Run as the admin so page designs keep their SVG icons. */
+wp_set_current_user( 1 );
+
 /* Remove WordPress's sample post and page. */
 foreach ( array( 'hello-world' => 'post', 'sample-page' => 'page' ) as $vegam_slug => $vegam_type ) {
 	$vegam_old = get_page_by_path( $vegam_slug, OBJECT, $vegam_type );
@@ -246,25 +249,37 @@ function vegam_demo_page( $title, $content, $template = 'page-wide', $parent = 0
 }
 
 $vegam_designs = array(
-	'page-tiffin'   => array( 'Tiffin Centre design', '🥞', 'Menu, timings and WhatsApp orders.' ),
-	'page-kirana'   => array( 'Kirana Store design', '🛒', 'Weekly offers and grocery list orders.' ),
-	'page-coaching' => array( 'Coaching Centre design', '📚', 'Courses, fees and demo class booking.' ),
-	'page-clinic'   => array( 'Clinic design', '🩺', 'Services, timings and appointments.' ),
-	'page-salon'    => array( 'Beauty Salon design', '💇', 'Services, prices and slot booking.' ),
-	'page-restaurant'  => array( 'Restaurant design', '🍛', 'Specials, timings and table booking.' ),
-	'page-gym'         => array( 'Gym design', '🏋️', 'Plans, classes and free trial.' ),
-	'page-real-estate' => array( 'Real Estate design', '🏡', 'Listings and site visit booking.' ),
-	'page-temple'      => array( 'Temple design', '🪔', 'Darshan timings, sevas and festivals.' ),
-	'page-tech-news'   => array( 'Tech News design', '📱', 'Top story, trending strip and reviews.' ),
-	'page-news'        => array( 'News Portal design', '📰', 'Breaking news, top stories and sections.' ),
-	'page-shop'        => array( 'Online Shop design', '🛍️', 'Categories, products and WhatsApp orders.' ),
-	'page-music'       => array( 'Music Artist design', '🎤', 'Releases, shows and event booking.' ),
-	'page-agency'      => array( 'Digital Agency design', '🚀', 'Services, plans and client results.' ),
-	'page-portfolio'   => array( 'Portfolio design', '📸', 'Work tiles, services and reviews.' ),
-	'page-blog'        => array( 'Personal Blog design', '✍️', 'Latest post, topics and more to read.' ),
-	'page-travel'      => array( 'Travel Agency design', '🧳', 'Tour packages and trip planning.' ),
-	'page-events'      => array( 'Event Planner design', '💐', 'Weddings, functions and packages.' ),
-	'page-home-services' => array( 'Home Services design', '🔧', 'Plumber, electrician and AC repair.' ),
+	'page-tiffin'   => array( 'Tiffin Centre design', 'pot', 'Menu, timings and WhatsApp orders.' ),
+	'page-kirana'   => array( 'Kirana Store design', 'pkg', 'Weekly offers and grocery list orders.' ),
+	'page-coaching' => array( 'Coaching Centre design', 'book', 'Courses, fees and demo class booking.' ),
+	'page-clinic'   => array( 'Clinic design', 'heart', 'Services, timings and appointments.' ),
+	'page-salon'    => array( 'Beauty Salon design', 'scissors', 'Services, prices and slot booking.' ),
+	'page-restaurant'  => array( 'Restaurant design', 'flame', 'Specials, timings and table booking.' ),
+	'page-gym'         => array( 'Gym design', 'bolt', 'Plans, classes and free trial.' ),
+	'page-real-estate' => array( 'Real Estate design', 'house', 'Listings and site visit booking.' ),
+	'page-temple'      => array( 'Temple design', 'sun', 'Darshan timings, sevas and festivals.' ),
+	'page-tech-news'   => array( 'Tech News design', 'mobile', 'Top story, trending strip and reviews.' ),
+	'page-news'        => array( 'News Portal design', 'news', 'Breaking news, top stories and sections.' ),
+	'page-shop'        => array( 'Online Shop design', 'cart', 'Categories, products and WhatsApp orders.' ),
+	'page-music'       => array( 'Music Artist design', 'music', 'Releases, shows and event booking.' ),
+	'page-agency'      => array( 'Digital Agency design', 'rocket', 'Services, plans and client results.' ),
+	'page-portfolio'   => array( 'Portfolio design', 'image', 'Work tiles, services and reviews.' ),
+	'page-blog'        => array( 'Personal Blog design', 'pen', 'Latest post, topics and more to read.' ),
+	'page-travel'      => array( 'Travel Agency design', 'map', 'Tour packages and trip planning.' ),
+	'page-events'      => array( 'Event Planner design', 'cake', 'Weddings, functions and packages.' ),
+	'page-home-services' => array( 'Home Services design', 'wrench', 'Plumber, electrician and AC repair.' ),
+	'page-premium-jobs'           => array( 'Sarkari Jobs design', 'briefcase', 'Premium: jobs table, admit cards, results.' ),
+	'page-premium-results'        => array( 'Exam Results design', 'trophy', 'Premium: hall ticket search, boards, results.' ),
+	'page-premium-sports'         => array( 'Sports design', 'bat', 'Premium: live scores, top story, points table.' ),
+	'page-premium-affiliate'      => array( 'Affiliate Reviews design', 'star', 'Premium: winner card, compare table.' ),
+	'page-premium-finance'        => array( 'Finance Blog design', 'trend', 'Premium: SIP calculator card, topics.' ),
+	'page-premium-entertainment'  => array( 'Entertainment design', 'film', 'Premium: movie posters, box office.' ),
+	'page-premium-tools'          => array( 'Online Tools design', 'toolbox', 'Premium: tool tiles, working EMI calculator.' ),
+	'page-premium-quotes'         => array( 'Quotes and Shayari design', 'quote', 'Premium: quote cards with WhatsApp share.' ),
+	'page-premium-regional-news'  => array( 'Regional News design', 'globe', 'Premium: Telugu, Hindi, Bengali news.' ),
+	'page-premium-marketing-blog' => array( 'Marketing Blog design', 'megaphone', 'Premium: newsletter, guides, topics.' ),
+	'page-premium-digital-store'  => array( 'Digital Store design', 'layers', 'Premium: products, offer timer, downloads.' ),
+	'page-premium-software'       => array( 'Software Downloads design', 'download', 'Premium: apps, versions, safe downloads.' ),
 );
 $vegam_designs_parent = vegam_demo_page( 'Designs', vegam_p( 'Each page below is a ready home page design that ships with Vegam. Open one, then pick it for your own site from the pattern library.' ), '' );
 $vegam_design_ids     = array();
@@ -288,9 +303,9 @@ $vegam_cards = '';
 foreach ( $vegam_designs as $vegam_file => $vegam_d ) {
 	$vegam_link   = get_permalink( $vegam_design_ids[ $vegam_file ] );
 	$vegam_cards .= '<!-- wp:column {"backgroundColor":"surface","style":{"border":{"radius":"14px"},"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}}} -->
-<div class="wp-block-column has-surface-background-color has-background" style="border-radius:14px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"fontSize":"2.5rem","lineHeight":"1"}}} -->
-<p style="font-size:2.5rem;line-height:1">' . $vegam_d[1] . '</p>
-<!-- /wp:paragraph -->
+<div class="wp-block-column has-surface-background-color has-background" style="border-radius:14px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:html -->
+<span class="vegam-card-icon">' . vegam_icon( $vegam_d[1] ) . '</span>
+<!-- /wp:html -->
 
 <!-- wp:heading {"level":3,"fontSize":"large"} -->
 <h3 class="wp-block-heading has-large-font-size"><a href="' . esc_url( $vegam_link ) . '">' . esc_html( str_replace( ' design', '', $vegam_d[0] ) ) . '</a></h3>
@@ -341,13 +356,17 @@ function vegam_nav_link( $label, $url ) {
 }
 $vegam_sub  = '';
 $vegam_sub2 = '';
+$vegam_sub3 = '';
 $vegam_n    = 0;
 foreach ( $vegam_designs as $vegam_file => $vegam_d ) {
 	$vegam_link = vegam_nav_link( str_replace( ' design', '', $vegam_d[0] ), get_permalink( $vegam_design_ids[ $vegam_file ] ) );
-	if ( ++$vegam_n <= 9 ) {
+	++$vegam_n;
+	if ( $vegam_n <= 9 ) {
 		$vegam_sub .= $vegam_link;
-	} else {
+	} elseif ( $vegam_n <= 19 ) {
 		$vegam_sub2 .= $vegam_link;
+	} else {
+		$vegam_sub3 .= $vegam_link;
 	}
 }
 $vegam_catsub = '';
@@ -358,6 +377,7 @@ foreach ( array_keys( $vegam_cats ) as $vegam_cat_name ) {
 $vegam_nav = vegam_nav_link( 'Home', home_url( '/' ) )
 	. '<!-- wp:navigation-submenu {"label":"Designs","url":"' . esc_url( get_permalink( $vegam_designs_parent ) ) . '"} -->' . $vegam_sub . '<!-- /wp:navigation-submenu -->'
 	. '<!-- wp:navigation-submenu {"label":"Sites","url":"' . esc_url( get_permalink( $vegam_designs_parent ) ) . '"} -->' . $vegam_sub2 . '<!-- /wp:navigation-submenu -->'
+	. '<!-- wp:navigation-submenu {"label":"Premium","url":"' . esc_url( get_permalink( $vegam_designs_parent ) ) . '"} -->' . $vegam_sub3 . '<!-- /wp:navigation-submenu -->'
 	. '<!-- wp:navigation-submenu {"label":"Blog","url":"' . esc_url( get_permalink( $vegam_blog ) ) . '"} -->' . $vegam_catsub . '<!-- /wp:navigation-submenu -->'
 	. vegam_nav_link( 'About', get_permalink( $vegam_about ) )
 	. vegam_nav_link( 'Contact', get_permalink( $vegam_contact ) );
