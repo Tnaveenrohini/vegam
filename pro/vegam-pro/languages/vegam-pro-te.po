@@ -1,0 +1,241 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: vegam-pro\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: vegam-pro\n"
+
+#, php-format
+msgid "%d days left"
+msgstr "ఇంకా %d రోజులు"
+
+msgid "About"
+msgstr "మా గురించి"
+
+msgid "Activate the Vegam theme to use the Site Library."
+msgstr "Site Library వాడటానికి Vegam థీమ్‌ని యాక్టివేట్ చేయండి."
+
+msgid "Add your UPI ID in Vegam Pro settings to show the QR code."
+msgstr "QR కోడ్ చూపించడానికి Vegam Pro సెట్టింగ్స్‌లో మీ UPI ID ఇవ్వండి."
+
+msgid "Also add About and Contact pages"
+msgstr "About, Contact పేజీలు కూడా జోడించండి"
+
+msgid "Amount in rupees (optional)"
+msgstr "మొత్తం రూపాయల్లో (ఐచ్ఛికం)"
+
+msgid "Call"
+msgstr "కాల్"
+
+msgid "Chat on WhatsApp"
+msgstr "WhatsAppలో చాట్ చేయండి"
+
+msgid "Close offer"
+msgstr "ఆఫర్ మూసివేయండి"
+
+msgid "Closed"
+msgstr "మూసి ఉంది"
+
+msgid "Closed all day"
+msgstr "రోజంతా మూసి ఉంటుంది"
+
+#, php-format
+msgid "Closed · opens %1$s at %2$s"
+msgstr "మూసి ఉంది · %1$s %2$sకి తెరుస్తాం"
+
+#, php-format
+msgid "Closed · opens today at %s"
+msgstr "మూసి ఉంది · ఈ రోజు %sకి తెరుస్తాం"
+
+msgid "Closes"
+msgstr "మూసే సమయం"
+
+msgid "Contact"
+msgstr "సంప్రదించండి"
+
+msgid "Copied"
+msgstr "కాపీ అయింది"
+
+msgid "Copy"
+msgstr "కాపీ"
+
+msgid "Directions"
+msgstr "దారి"
+
+#, php-format
+msgid "Diwali offer: 10% off on all orders"
+msgstr "దీపావళి ఆఫర్: అన్ని ఆర్డర్లపై 10% తగ్గింపు"
+
+msgid "Done. Your new page is ready."
+msgstr "అయిపోయింది. మీ కొత్త పేజీ రెడీ."
+
+msgid "Edit it"
+msgstr "ఎడిట్ చేయండి"
+
+#, php-format
+msgid "Ends in %s"
+msgstr "%sలో ముగుస్తుంది"
+
+msgid "Fill this once. Every Call, WhatsApp and UPI button on the site uses it."
+msgstr "ఇది ఒక్కసారి నింపండి. సైట్‌లోని ప్రతి కాల్, WhatsApp, UPI బటన్ దీన్నే వాడుతుంది."
+
+msgid "Floating WhatsApp button"
+msgstr "తేలియాడే WhatsApp బటన్"
+
+msgid "Heading"
+msgstr "హెడింగ్"
+
+msgid "Hi, I found you on your website."
+msgstr "నమస్తే, మీ వెబ్‌సైట్‌లో మిమ్మల్ని చూశాను."
+
+#, php-format
+msgid "Home (%s)"
+msgstr "హోమ్ (%s)"
+
+msgid "Import this design"
+msgstr "ఈ డిజైన్ ఇంపోర్ట్ చేయండి"
+
+msgid "Last day"
+msgstr "చివరి రోజు"
+
+msgid "Leave empty to use the phone number."
+msgstr "ఖాళీగా వదిలితే ఫోన్ నంబర్ వాడుతుంది."
+
+msgid "Left"
+msgstr "ఎడమ"
+
+msgid "Make it my home page"
+msgstr "దీన్ని నా హోమ్ పేజీగా చేయండి"
+
+msgid "Name shown in UPI apps"
+msgstr "UPI యాప్‌లలో కనిపించే పేరు"
+
+msgid "Offer"
+msgstr "ఆఫర్"
+
+msgid "Offer bar"
+msgstr "ఆఫర్ బార్"
+
+msgid "Offer link"
+msgstr "ఆఫర్ లింక్"
+
+msgid "Offer message"
+msgstr "ఆఫర్ మెసేజ్"
+
+#, php-format
+msgid "Open now · closes %s"
+msgstr "ఇప్పుడు తెరిచి ఉంది · %sకి మూస్తాం"
+
+msgid "Opening hours"
+msgstr "తెరిచి ఉండే సమయాలు"
+
+msgid "Opens"
+msgstr "తెరిచే సమయం"
+
+msgid "Pay with UPI app"
+msgstr "UPI యాప్‌తో చెల్లించండి"
+
+msgid "Payment note (optional)"
+msgstr "పేమెంట్ నోట్ (ఐచ్ఛికం)"
+
+msgid "Phone bottom bar"
+msgstr "ఫోన్ కింది బార్"
+
+msgid "Phone number"
+msgstr "ఫోన్ నంబర్"
+
+msgid "Pick a design. Vegam Pro makes it a new page, and can set it as your home page. Your other pages stay as they are."
+msgstr "ఒక డిజైన్ ఎంచుకోండి. Vegam Pro దాన్ని కొత్త పేజీగా చేస్తుంది, మీ హోమ్ పేజీగా కూడా పెట్టగలదు. మీ మిగతా పేజీలు అలాగే ఉంటాయి."
+
+msgid "Quick contact"
+msgstr "త్వరిత సంప్రదింపు"
+
+msgid "Right"
+msgstr "కుడి"
+
+msgid "Scan with GPay, PhonePe, Paytm or any UPI app."
+msgstr "GPay, PhonePe, Paytm లేదా ఏ UPI యాప్‌తోనైనా స్కాన్ చేయండి."
+
+msgid "Set your hours in Vegam Pro settings."
+msgstr "మీ సమయాలు Vegam Pro సెట్టింగ్స్‌లో పెట్టండి."
+
+msgid "Settings"
+msgstr "సెట్టింగ్స్"
+
+msgid "Shop address"
+msgstr "షాపు చిరునామా"
+
+msgid "Show"
+msgstr "చూపించు"
+
+msgid "Show Call, WhatsApp and Directions on phones"
+msgstr "ఫోన్‌లలో కాల్, WhatsApp, దారి చూపించు"
+
+msgid "Show a message across the top of the site"
+msgstr "సైట్ పైన ఒక మెసేజ్ చూపించు"
+
+msgid "Side"
+msgstr "వైపు"
+
+msgid "Site Library"
+msgstr "Site Library"
+
+msgid "That design could not be imported. Please try again."
+msgstr "ఆ డిజైన్ ఇంపోర్ట్ కాలేదు. మళ్లీ ప్రయత్నించండి."
+
+msgid "The QR code appears on the live page."
+msgstr "QR కోడ్ లైవ్ పేజీలో కనిపిస్తుంది."
+
+msgid "The UPI ID comes from Vegam Pro settings."
+msgstr "UPI ID Vegam Pro సెట్టింగ్స్ నుండి వస్తుంది."
+
+msgid "UPI ID"
+msgstr "UPI ID"
+
+msgid "UPI QR code"
+msgstr "UPI QR కోడ్"
+
+msgid "UPI payment"
+msgstr "UPI పేమెంట్"
+
+msgid "Used by the Open now badge. If you close after midnight, set the closing time earlier than the opening time."
+msgstr "Open now బ్యాడ్జ్ దీన్ని వాడుతుంది. అర్ధరాత్రి తర్వాత మూస్తే, మూసే సమయాన్ని తెరిచే సమయం కంటే ముందుగా పెట్టండి."
+
+msgid "Used by the UPI Pay block."
+msgstr "UPI Pay బ్లాక్ దీన్ని వాడుతుంది."
+
+msgid "Used for the Directions button."
+msgstr "దారి బటన్ కోసం వాడుతాం."
+
+msgid "Vegam Pro"
+msgstr "Vegam Pro"
+
+msgid "Vegam Site Library"
+msgstr "Vegam Site Library"
+
+msgid "View it"
+msgstr "చూడండి"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "WhatsApp first message"
+msgstr "WhatsApp మొదటి మెసేజ్"
+
+msgid "WhatsApp number"
+msgstr "WhatsApp నంబర్"
+
+msgid "With a last day, the bar shows a countdown and hides itself when the offer ends."
+msgstr "చివరి రోజు ఇస్తే, బార్ కౌంట్‌డౌన్ చూపిస్తుంది, ఆఫర్ ముగియగానే దాగిపోతుంది."
+
+msgid "With country code, for example +91."
+msgstr "కంట్రీ కోడ్‌తో, ఉదాహరణకు +91."
+
+msgid "You are not allowed to do this."
+msgstr "దీనికి మీకు అనుమతి లేదు."
+
+msgid "tomorrow"
+msgstr "రేపు"

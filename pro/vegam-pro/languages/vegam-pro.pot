@@ -1,0 +1,238 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: vegam-pro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Domain: vegam-pro\n"
+
+#, php-format
+msgid "%d days left"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Activate the Vegam theme to use the Site Library."
+msgstr ""
+
+msgid "Add your UPI ID in Vegam Pro settings to show the QR code."
+msgstr ""
+
+msgid "Also add About and Contact pages"
+msgstr ""
+
+msgid "Amount in rupees (optional)"
+msgstr ""
+
+msgid "Call"
+msgstr ""
+
+msgid "Chat on WhatsApp"
+msgstr ""
+
+msgid "Close offer"
+msgstr ""
+
+msgid "Closed"
+msgstr ""
+
+msgid "Closed all day"
+msgstr ""
+
+#, php-format
+msgid "Closed · opens %1$s at %2$s"
+msgstr ""
+
+#, php-format
+msgid "Closed · opens today at %s"
+msgstr ""
+
+msgid "Closes"
+msgstr ""
+
+msgid "Contact"
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Directions"
+msgstr ""
+
+#, php-format
+msgid "Diwali offer: 10% off on all orders"
+msgstr ""
+
+msgid "Done. Your new page is ready."
+msgstr ""
+
+msgid "Edit it"
+msgstr ""
+
+#, php-format
+msgid "Ends in %s"
+msgstr ""
+
+msgid "Fill this once. Every Call, WhatsApp and UPI button on the site uses it."
+msgstr ""
+
+msgid "Floating WhatsApp button"
+msgstr ""
+
+msgid "Heading"
+msgstr ""
+
+msgid "Hi, I found you on your website."
+msgstr ""
+
+#, php-format
+msgid "Home (%s)"
+msgstr ""
+
+msgid "Import this design"
+msgstr ""
+
+msgid "Last day"
+msgstr ""
+
+msgid "Leave empty to use the phone number."
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Make it my home page"
+msgstr ""
+
+msgid "Name shown in UPI apps"
+msgstr ""
+
+msgid "Offer"
+msgstr ""
+
+msgid "Offer bar"
+msgstr ""
+
+msgid "Offer link"
+msgstr ""
+
+msgid "Offer message"
+msgstr ""
+
+#, php-format
+msgid "Open now · closes %s"
+msgstr ""
+
+msgid "Opening hours"
+msgstr ""
+
+msgid "Opens"
+msgstr ""
+
+msgid "Pay with UPI app"
+msgstr ""
+
+msgid "Payment note (optional)"
+msgstr ""
+
+msgid "Phone bottom bar"
+msgstr ""
+
+msgid "Phone number"
+msgstr ""
+
+msgid "Pick a design. Vegam Pro makes it a new page, and can set it as your home page. Your other pages stay as they are."
+msgstr ""
+
+msgid "Quick contact"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "Scan with GPay, PhonePe, Paytm or any UPI app."
+msgstr ""
+
+msgid "Set your hours in Vegam Pro settings."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Shop address"
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "Show Call, WhatsApp and Directions on phones"
+msgstr ""
+
+msgid "Show a message across the top of the site"
+msgstr ""
+
+msgid "Side"
+msgstr ""
+
+msgid "Site Library"
+msgstr ""
+
+msgid "That design could not be imported. Please try again."
+msgstr ""
+
+msgid "The QR code appears on the live page."
+msgstr ""
+
+msgid "The UPI ID comes from Vegam Pro settings."
+msgstr ""
+
+msgid "UPI ID"
+msgstr ""
+
+msgid "UPI QR code"
+msgstr ""
+
+msgid "UPI payment"
+msgstr ""
+
+msgid "Used by the Open now badge. If you close after midnight, set the closing time earlier than the opening time."
+msgstr ""
+
+msgid "Used by the UPI Pay block."
+msgstr ""
+
+msgid "Used for the Directions button."
+msgstr ""
+
+msgid "Vegam Pro"
+msgstr ""
+
+msgid "Vegam Site Library"
+msgstr ""
+
+msgid "View it"
+msgstr ""
+
+msgid "WhatsApp"
+msgstr ""
+
+msgid "WhatsApp first message"
+msgstr ""
+
+msgid "WhatsApp number"
+msgstr ""
+
+msgid "With a last day, the bar shows a countdown and hides itself when the offer ends."
+msgstr ""
+
+msgid "With country code, for example +91."
+msgstr ""
+
+msgid "You are not allowed to do this."
+msgstr ""
+
+msgid "tomorrow"
+msgstr ""

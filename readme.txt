@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,11 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.5.0 =
+* New phone menu button and a full-screen menu with big links.
+* Four new page designs: restaurant, gym, real estate, temple.
+* Telugu translation (languages/te.mo); header, footer and template text are now translatable.
 
 = 0.4.0 =
 * Better phone layout: side padding, 2-column cards, full-width hero buttons, scrollable category chips.

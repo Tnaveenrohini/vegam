@@ -22,6 +22,7 @@ require_once ABSPATH . 'wp-admin/includes/post.php';
 update_option( 'blogname', 'Vegam Demo' );
 update_option( 'blogdescription', 'Fast WordPress theme for Indian small businesses' );
 update_option( 'posts_per_page', 9 );
+update_option( 'timezone_string', 'Asia/Kolkata' );
 global $wp_rewrite;
 $wp_rewrite->set_permalink_structure( '/%postname%/' );
 
@@ -231,6 +232,10 @@ $vegam_designs = array(
 	'page-coaching' => array( 'Coaching Centre design', '📚', 'Courses, fees and demo class booking.' ),
 	'page-clinic'   => array( 'Clinic design', '🩺', 'Services, timings and appointments.' ),
 	'page-salon'    => array( 'Beauty Salon design', '💇', 'Services, prices and slot booking.' ),
+	'page-restaurant'  => array( 'Restaurant design', '🍛', 'Specials, timings and table booking.' ),
+	'page-gym'         => array( 'Gym design', '🏋️', 'Plans, classes and free trial.' ),
+	'page-real-estate' => array( 'Real Estate design', '🏡', 'Listings and site visit booking.' ),
+	'page-temple'      => array( 'Temple design', '🪔', 'Darshan timings, sevas and festivals.' ),
 );
 $vegam_designs_parent = vegam_demo_page( 'Designs', vegam_p( 'Each page below is a ready home page design that ships with Vegam. Open one, then pick it for your own site from the pattern library.' ), '' );
 $vegam_design_ids     = array();

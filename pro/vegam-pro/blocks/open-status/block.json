@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "vegam-pro/open-status",
+	"title": "Open now badge",
+	"category": "widgets",
+	"icon": "clock",
+	"description": "Shows Open now or Closed, with the next opening or closing time, from your Vegam Pro opening hours.",
+	"keywords": [ "open", "closed", "hours", "timings" ],
+	"textdomain": "vegam-pro",
+	"attributes": {},
+	"supports": { "html": false },
+	"editorScript": "vegam-pro-blocks-editor",
+	"viewScript": "vegam-pro-open-status",
+	"style": "vegam-pro"
+}

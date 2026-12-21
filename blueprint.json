@@ -36,7 +36,7 @@
 		},
 		{
 			"step": "runPHP",
-			"code": "<?php require '/wordpress/wp-load.php'; update_option( 'vegam_pro_settings', array( 'phone' => '+910000000000', 'whatsapp' => '', 'message' => 'Hi, I saw the Vegam demo.', 'address' => 'Main Road, Your Town', 'float_on' => 1, 'float_side' => 'right', 'bar_on' => 1 ) );"
+			"code": "<?php require '/wordpress/wp-load.php'; require get_stylesheet_directory() . '/demo/pro-demo.php';"
 		}
 	],
 	"login": true

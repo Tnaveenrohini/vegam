@@ -1,0 +1,913 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: vegam\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Domain: vegam\n"
+
+msgid "1,100 sq ft, lift, car parking"
+msgstr ""
+
+msgid "10:00 AM to 12:00 PM"
+msgstr ""
+
+msgid "12:00 PM to 3:30 PM"
+msgstr ""
+
+msgid "2 BHK flat"
+msgstr ""
+
+msgid "200 sq yd plot"
+msgstr ""
+
+msgid "4 idli with chutney and sambar"
+msgstr ""
+
+msgid "45 minutes, glowing skin"
+msgstr ""
+
+msgid "4:00 PM to 8:30 PM"
+msgstr ""
+
+msgid "4:30 PM to 9:00 PM"
+msgstr ""
+
+msgid "60 days, daily tests, rank analysis"
+msgstr ""
+
+msgid "6:00 AM to 10:00 PM"
+msgstr ""
+
+msgid "6:00 AM to 11:00 AM"
+msgstr ""
+
+msgid "6:00 AM to 11:00 PM"
+msgstr ""
+
+msgid "6:00 AM to 12:00 PM"
+msgstr ""
+
+msgid "7:00 AM to 1:00 PM"
+msgstr ""
+
+msgid "7:00 PM to 11:00 PM"
+msgstr ""
+
+msgid "9:00 AM to 1:00 PM, 5:00 PM to 9:00 PM"
+msgstr ""
+
+msgid "9:00 AM to 9:00 PM"
+msgstr ""
+
+msgid "A plan made for your body and your goal."
+msgstr ""
+
+msgid "A small business with a big heart"
+msgstr ""
+
+msgid "AC hall with space for big groups."
+msgstr ""
+
+msgid "Abhishekam"
+msgstr ""
+
+msgid "About us"
+msgstr ""
+
+msgid "Add as many festivals as you need."
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Admissions open"
+msgstr ""
+
+msgid "Andhra full meals"
+msgstr ""
+
+msgid "Annadanam"
+msgstr ""
+
+msgid "Approvals and title papers shown up front."
+msgstr ""
+
+msgid "Approved layouts, clear documents and free site visits."
+msgstr ""
+
+msgid "Archana"
+msgstr ""
+
+msgid "Ask on WhatsApp"
+msgstr ""
+
+msgid "Available now"
+msgstr ""
+
+msgid "Before your visit"
+msgstr ""
+
+msgid "Biology focus with full mock tests"
+msgstr ""
+
+msgid "Birthdays and functions, 20 to 500 people."
+msgstr ""
+
+msgid "Blog"
+msgstr ""
+
+msgid "Blood tests with reports on WhatsApp"
+msgstr ""
+
+msgid "Book a free demo class"
+msgstr ""
+
+msgid "Book a free trial"
+msgstr ""
+
+msgid "Book a site visit"
+msgstr ""
+
+msgid "Book a slot"
+msgstr ""
+
+msgid "Book a table for tonight"
+msgstr ""
+
+msgid "Book an appointment"
+msgstr ""
+
+msgid "Book your slot today"
+msgstr ""
+
+msgid "Book your visit"
+msgstr ""
+
+msgid "Bridal makeup"
+msgstr ""
+
+#, php-format
+msgid "Built with %s"
+msgstr ""
+
+msgid "Buyer name"
+msgstr ""
+
+msgid "Call now"
+msgstr ""
+
+msgid "Call or WhatsApp to pick a time."
+msgstr ""
+
+msgid "Call or WhatsApp us and your order is on the way."
+msgstr ""
+
+msgid "Call or WhatsApp us to reserve."
+msgstr ""
+
+msgid "Call or WhatsApp: add your number"
+msgstr ""
+
+msgid "Call the temple office"
+msgstr ""
+
+msgid "Call us to book a seat for this Saturday."
+msgstr ""
+
+msgid "Call, WhatsApp, or visit us at the address below."
+msgstr ""
+
+msgid "Can I order for a function?"
+msgstr ""
+
+msgid "Can I pause my membership?"
+msgstr ""
+
+msgid "Can I pay later?"
+msgstr ""
+
+msgid "Care"
+msgstr ""
+
+msgid "Caring doctors, close to home"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "Certified trainers"
+msgstr ""
+
+msgid "Checked and packed by our team."
+msgstr ""
+
+msgid "Chef's specials"
+msgstr ""
+
+msgid "Chicken dum biryani"
+msgstr ""
+
+msgid "Child care"
+msgstr ""
+
+msgid "Clean and safe"
+msgstr ""
+
+msgid "Clean changing rooms"
+msgstr ""
+
+msgid "Clean kitchen, fresh stock, every single day."
+msgstr ""
+
+msgid "Clear documents"
+msgstr ""
+
+msgid "Clinic timings"
+msgstr ""
+
+msgid "Closed"
+msgstr ""
+
+msgid "Coaching for Intermediate, EAMCET and NEET"
+msgstr ""
+
+msgid "Common questions"
+msgstr ""
+
+msgid "Contact"
+msgstr ""
+
+msgid "Contact us"
+msgstr ""
+
+msgid "Courses"
+msgstr ""
+
+msgid "Crispy dosa with potato curry"
+msgstr ""
+
+msgid "Crispy dosa, ghee and spicy karam podi"
+msgstr ""
+
+msgid "Customer name"
+msgstr ""
+
+msgid "Daily one-hour doubt clearing after class."
+msgstr ""
+
+msgid "Daily pooja, festivals and seva timings"
+msgstr ""
+
+msgid "Daily, at any time during darshan"
+msgstr ""
+
+msgid "Darshan timings"
+msgstr ""
+
+msgid "Dine in with family or order to your home. Party orders taken."
+msgstr ""
+
+msgid "Dinner"
+msgstr ""
+
+msgid "Do I need an appointment?"
+msgstr ""
+
+msgid "Do you deliver?"
+msgstr ""
+
+msgid "Doubt sessions"
+msgstr ""
+
+msgid "EAMCET crash course"
+msgstr ""
+
+msgid "East facing, gated layout, 40 ft road"
+msgstr ""
+
+msgid "Evening"
+msgstr ""
+
+msgid "Evening snacks"
+msgstr ""
+
+msgid "Every Monday morning"
+msgstr ""
+
+msgid "Every Sunday after the noon pooja"
+msgstr ""
+
+msgid "Everything, plus 4 personal training sessions"
+msgstr ""
+
+msgid "Explore"
+msgstr ""
+
+msgid "Fair prices"
+msgstr ""
+
+msgid "Fair prices and clear words."
+msgstr ""
+
+msgid "Family clinic"
+msgstr ""
+
+msgid "Family restaurant · Andhra meals"
+msgstr ""
+
+msgid "Family seating"
+msgstr ""
+
+msgid "Fast delivery"
+msgstr ""
+
+msgid "Fees per year. Sample prices."
+msgstr ""
+
+msgid "Festival name and date"
+msgstr ""
+
+msgid "Fever, BP, sugar check-ups"
+msgstr ""
+
+msgid "Find us"
+msgstr ""
+
+msgid "Find your home in the right location"
+msgstr ""
+
+msgid "Free delivery on orders above ₹500."
+msgstr ""
+
+msgid "Free site visit"
+msgstr ""
+
+msgid "Fresh batter"
+msgstr ""
+
+msgid "Fresh batter every morning, coconut chutney ground daily, delivery within 3 km."
+msgstr ""
+
+msgid "Fresh idli, dosa and meals every morning"
+msgstr ""
+
+msgid "From our blog"
+msgstr ""
+
+msgid "Fruit facial"
+msgstr ""
+
+msgid "Full gym access, one fitness check"
+msgstr ""
+
+msgid "Full meals"
+msgstr ""
+
+msgid "G+1, 3 BHK, near school"
+msgstr ""
+
+msgid "General consultation"
+msgstr ""
+
+msgid "General consultation, child care and lab tests under one roof."
+msgstr ""
+
+msgid "Get details on WhatsApp"
+msgstr ""
+
+msgid "Get festival updates on WhatsApp."
+msgstr ""
+
+msgid "Get fit with trainers who know you by name"
+msgstr ""
+
+msgid "Get updates on WhatsApp"
+msgstr ""
+
+msgid "Ghee karam dosa"
+msgstr ""
+
+msgid "Gongura mutton"
+msgstr ""
+
+msgid "Green gram dosa with upma inside"
+msgstr ""
+
+msgid "Ground every morning, never stored overnight."
+msgstr ""
+
+msgid "Group classes every morning and evening."
+msgstr ""
+
+msgid "Gym and fitness studio"
+msgstr ""
+
+msgid "Gym, yoga and a diet chart"
+msgstr ""
+
+msgid "Haircut and styling"
+msgstr ""
+
+msgid "Haircuts, facials and bridal makeup by trained stylists."
+msgstr ""
+
+msgid "Happy buyers"
+msgstr ""
+
+msgid "Happy customers"
+msgstr ""
+
+msgid "Home delivery"
+msgstr ""
+
+msgid "Honest rates, no hidden charges. Pay by UPI or cash."
+msgstr ""
+
+msgid "Honesty"
+msgstr ""
+
+msgid "Hot at your door in 20 minutes."
+msgstr ""
+
+msgid "Hot food at your door within 5 km."
+msgstr ""
+
+msgid "Hot idli, dosa and pesarattu from 6 AM"
+msgstr ""
+
+msgid "How can I pay?"
+msgstr ""
+
+msgid "How we teach"
+msgstr ""
+
+msgid "Hungry? Order now"
+msgstr ""
+
+msgid "Idli (4)"
+msgstr ""
+
+msgid "Independent house"
+msgstr ""
+
+msgid "Intermediate MPC"
+msgstr ""
+
+msgid "Is there a ladies batch?"
+msgstr ""
+
+msgid "Is there a minimum order?"
+msgstr ""
+
+msgid "Join a free demo class"
+msgstr ""
+
+msgid "Join us for darshan, annadanam and festival celebrations."
+msgstr ""
+
+msgid "Lab tests"
+msgstr ""
+
+msgid "Latest posts"
+msgstr ""
+
+msgid "Loan help"
+msgstr ""
+
+msgid "Local"
+msgstr ""
+
+msgid "Lockers and showers for men and women."
+msgstr ""
+
+msgid "Look your best for every function"
+msgstr ""
+
+msgid "Lunch"
+msgstr ""
+
+msgid "Made fresh every day."
+msgstr ""
+
+msgid "Main Road, Your Town"
+msgstr ""
+
+msgid "Main Road, near the bus stand, Your Town."
+msgstr ""
+
+msgid "Marks shared with parents every Sunday."
+msgstr ""
+
+msgid "Masala dosa"
+msgstr ""
+
+msgid "Maths, Physics, Chemistry with board prep"
+msgstr ""
+
+msgid "Membership plans"
+msgstr ""
+
+msgid "Monday to Friday"
+msgstr ""
+
+msgid "Monday to Saturday"
+msgstr ""
+
+msgid "Monthly"
+msgstr ""
+
+msgid "Monthly groceries at your door"
+msgstr ""
+
+msgid "More to read"
+msgstr ""
+
+msgid "Morning"
+msgstr ""
+
+msgid "Morning tiffin"
+msgstr ""
+
+msgid "NEET long term"
+msgstr ""
+
+msgid "New crop, cleaned and sorted"
+msgstr ""
+
+msgid "News, offers and tips from our shop."
+msgstr ""
+
+msgid "Next festival"
+msgstr ""
+
+msgid "No. Delivery is free above ₹500."
+msgstr ""
+
+msgid "Nothing here yet. Try a search."
+msgstr ""
+
+msgid "Old prescriptions and reports, if you have them."
+msgstr ""
+
+msgid "Open 6 AM to 11 AM. Home delivery within 3 km."
+msgstr ""
+
+msgid "Opening hours"
+msgstr ""
+
+msgid "Order breakfast now"
+msgstr ""
+
+msgid "Order on WhatsApp"
+msgstr ""
+
+msgid "Our menu"
+msgstr ""
+
+msgid "Page not found"
+msgstr ""
+
+msgid "Parent name"
+msgstr ""
+
+msgid "Parking"
+msgstr ""
+
+msgid "Part of this neighbourhood for years."
+msgstr ""
+
+msgid "Party orders"
+msgstr ""
+
+msgid "Pay by any UPI app or cash."
+msgstr ""
+
+msgid "Pesarattu upma"
+msgstr ""
+
+msgid "Plan your site visit"
+msgstr ""
+
+msgid "Plate idli"
+msgstr ""
+
+msgid "Plots, flats and houses"
+msgstr ""
+
+msgid "Popular services"
+msgstr ""
+
+msgid "Prices include chutney and sambar."
+msgstr ""
+
+msgid "Quarterly"
+msgstr ""
+
+msgid "Questions people ask"
+msgstr ""
+
+msgid "Quick service"
+msgstr ""
+
+msgid "Ready home pages for different kinds of business."
+msgstr ""
+
+msgid "Regular customers can pay monthly. Ask at the counter."
+msgstr ""
+
+msgid "Reserve a table"
+msgstr ""
+
+msgid "Rice, dal, curry, curd"
+msgstr ""
+
+msgid "Rice, pappu, two curries, rasam, curd, pickle"
+msgstr ""
+
+msgid "Same-day delivery"
+msgstr ""
+
+msgid "Sample list. Add your own services."
+msgstr ""
+
+msgid "Sample list. Add your temple's sevas."
+msgstr ""
+
+msgid "Sample listings. Add your own."
+msgstr ""
+
+msgid "Sample offers. Change them anytime."
+msgstr ""
+
+msgid "Sample prices."
+msgstr ""
+
+msgid "Sample prices. Change them anytime."
+msgstr ""
+
+msgid "Sample review: keep it short and true."
+msgstr ""
+
+msgid "Sample review: one or two lines is enough."
+msgstr ""
+
+msgid "Sample review: replace this with words from a real customer."
+msgstr ""
+
+msgid "Sample review: replace with a real buyer's words."
+msgstr ""
+
+msgid "Sample review: replace with a real customer's words."
+msgstr ""
+
+msgid "Sample review: replace with a real parent's words."
+msgstr ""
+
+msgid "Sample review: replace with a real student's words."
+msgstr ""
+
+msgid "Sample review: say what they liked, in their own words."
+msgstr ""
+
+msgid "Saturday"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Sections for shops, tiffin centres, coaching centres and clinics."
+msgstr ""
+
+msgid "See prices on WhatsApp"
+msgstr ""
+
+msgid "Send your grocery list"
+msgstr ""
+
+msgid "Send your list"
+msgstr ""
+
+msgid "Send your list on WhatsApp. We pack it and deliver the same day."
+msgstr ""
+
+msgid "Send your order on WhatsApp before 10 AM."
+msgstr ""
+
+msgid "Services"
+msgstr ""
+
+msgid "Sevas"
+msgstr ""
+
+msgid "Shopping made easy"
+msgstr ""
+
+msgid "Since 2010 · Home-style food"
+msgstr ""
+
+msgid "Slow cooked, served with raita and salan"
+msgstr ""
+
+msgid "Small batches"
+msgstr ""
+
+msgid "Small batches, weekly tests, and teachers who answer every doubt."
+msgstr ""
+
+msgid "Soft idli with two chutneys"
+msgstr ""
+
+msgid "Sona masoori rice, 25 kg"
+msgstr ""
+
+msgid "Spicy biryani and full meals, made fresh"
+msgstr ""
+
+msgid "Start your free week"
+msgstr ""
+
+msgid "Stay connected"
+msgstr ""
+
+msgid "Student name, batch"
+msgstr ""
+
+msgid "Students and parents"
+msgstr ""
+
+msgid "Sunday"
+msgstr ""
+
+msgid "Sunflower oil, 5 L"
+msgstr ""
+
+msgid "Talk to us"
+msgstr ""
+
+msgid "Tell us your budget and area on WhatsApp."
+msgstr ""
+
+msgid "Tell your story here: who you are, when you started, and what you care about."
+msgstr ""
+
+msgid "Tender mutton in tangy gongura masala"
+msgstr ""
+
+msgid "This page doesn't exist or was moved. Try a search, or go back to the home page."
+msgstr ""
+
+msgid "This week's offers"
+msgstr ""
+
+msgid "Timings"
+msgstr ""
+
+msgid "Today's menu"
+msgstr ""
+
+msgid "Toor dal, 1 kg"
+msgstr ""
+
+msgid "Trial session included"
+msgstr ""
+
+msgid "Trusted brands in stock"
+msgstr ""
+
+msgid "Two-wheeler parking in front of the shop."
+msgstr ""
+
+msgid "Type it or send a photo of your list."
+msgstr ""
+
+msgid "UPI accepted"
+msgstr ""
+
+msgid "UPI, cash, or card at the counter."
+msgstr ""
+
+msgid "Unisex salon"
+msgstr ""
+
+msgid "Unpolished, good quality"
+msgstr ""
+
+msgid "Up to 30 students, so every student is seen."
+msgstr ""
+
+msgid "Upcoming festivals"
+msgstr ""
+
+msgid "Vaccination and growth check-ups"
+msgstr ""
+
+msgid "Vegam: Full pages"
+msgstr ""
+
+msgid "Vegam: Local business"
+msgstr ""
+
+msgid "Walk in or WhatsApp us your name."
+msgstr ""
+
+msgid "Walk-ins are welcome. Booking saves waiting time."
+msgstr ""
+
+msgid "Wash, cut and blow dry"
+msgstr ""
+
+msgid "We help you talk to banks for a home loan."
+msgstr ""
+
+msgid "We pack it"
+msgstr ""
+
+msgid "We pick you up and show every option."
+msgstr ""
+
+msgid "We treat every customer like family."
+msgstr ""
+
+msgid "Weekends fill up fast. WhatsApp us to book."
+msgstr ""
+
+msgid "Weekly tests"
+msgstr ""
+
+msgid "Weights, cardio, yoga and Zumba. First week free trial."
+msgstr ""
+
+msgid "What customers say"
+msgstr ""
+
+msgid "What should I bring?"
+msgstr ""
+
+msgid "What we stand for"
+msgstr ""
+
+msgid "What you get"
+msgstr ""
+
+msgid "WhatsApp"
+msgstr ""
+
+msgid "WhatsApp the clinic"
+msgstr ""
+
+msgid "WhatsApp us"
+msgstr ""
+
+msgid "WhatsApp us your list and get it today."
+msgstr ""
+
+msgid "When we are open"
+msgstr ""
+
+msgid "Why buy with us"
+msgstr ""
+
+msgid "Why families come back"
+msgstr ""
+
+msgid "Why our tiffin"
+msgstr ""
+
+msgid "Why people choose us"
+msgstr ""
+
+msgid "Write the date, timings and special pooja details here."
+msgstr ""
+
+msgid "Yearly"
+msgstr ""
+
+msgid "Yearly members can pause for up to 30 days."
+msgstr ""
+
+msgid "Yes, with a lady trainer from 10 AM to 12 PM."
+msgstr ""
+
+msgid "Yes, within 3 km. Message us on WhatsApp with your order and address."
+msgstr ""
+
+msgid "Yes. Tell us the date and number of people two days ahead."
+msgstr ""
+
+msgid "Yoga and Zumba"
+msgstr ""
+
+msgid "Your neighbourhood store"
+msgstr ""
+
+msgid "Your order is ready in minutes, not hours."
+msgstr ""
+
+msgid "అమ్మ చేతి వంట · Home-style tiffin"
+msgstr ""
+
+msgid "శ్రీ దేవాలయం · Temple"
+msgstr ""

@@ -2,8 +2,8 @@
 /**
  * Plugin Name: Vegam Pro
  * Plugin URI:  https://github.com/Tnaveenrohini/vegam
- * Description: Pro add-ons for the Vegam theme: floating WhatsApp button, a Call / WhatsApp / Directions bar on phones, and working Call and WhatsApp buttons in every Vegam pattern.
- * Version:     0.1.0
+ * Description: Pro add-ons for the Vegam theme: WhatsApp button, phone contact bar, UPI QR block, Open now badge, offer bar and one-click site import.
+ * Version:     0.2.0
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author:      Naveen Reddy
@@ -18,7 +18,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VEGAM_PRO_VERSION', '0.1.0' );
+define( 'VEGAM_PRO_VERSION', '0.2.0' );
+define( 'VEGAM_PRO_DIR', plugin_dir_path( __FILE__ ) );
+define( 'VEGAM_PRO_URL', plugin_dir_url( __FILE__ ) );
 define( 'VEGAM_PRO_OPTION', 'vegam_pro_settings' );
 
 /**
@@ -37,8 +39,43 @@ function vegam_pro_settings() {
 			'float_on'   => 1,
 			'float_side' => 'right',
 			'bar_on'     => 1,
+			'upi_id'     => '',
+			'upi_name'   => '',
+			'hours'      => vegam_pro_default_hours(),
+			'offer_on'   => 0,
+			'offer_text' => '',
+			'offer_link' => '',
+			'offer_end'  => '',
 		)
 	);
+}
+
+/**
+ * Default opening hours: 9 AM to 9 PM every day.
+ *
+ * @return array Keyed 0 (Sunday) to 6 (Saturday).
+ */
+function vegam_pro_default_hours() {
+	$hours = array();
+	for ( $d = 0; $d < 7; $d++ ) {
+		$hours[ $d ] = array(
+			'open'   => '09:00',
+			'close'  => '21:00',
+			'closed' => 0,
+		);
+	}
+	return $hours;
+}
+
+/**
+ * Check an HH:MM time.
+ *
+ * @param string $t Time.
+ * @param string $fallback Fallback.
+ * @return string
+ */
+function vegam_pro_clean_time( $t, $fallback ) {
+	return preg_match( '/^([01]\d|2[0-3]):[0-5]\d$/', (string) $t ) ? $t : $fallback;
 }
 
 /**
@@ -82,7 +119,9 @@ function vegam_pro_maps_url() {
 add_action(
 	'admin_menu',
 	function () {
-		add_options_page( __( 'Vegam Pro', 'vegam-pro' ), __( 'Vegam Pro', 'vegam-pro' ), 'manage_options', 'vegam-pro', 'vegam_pro_settings_page' );
+		add_menu_page( __( 'Vegam Pro', 'vegam-pro' ), __( 'Vegam Pro', 'vegam-pro' ), 'manage_options', 'vegam-pro', 'vegam_pro_settings_page', 'dashicons-superhero', 59 );
+		add_submenu_page( 'vegam-pro', __( 'Settings', 'vegam-pro' ), __( 'Settings', 'vegam-pro' ), 'manage_options', 'vegam-pro', 'vegam_pro_settings_page' );
+		add_submenu_page( 'vegam-pro', __( 'Site Library', 'vegam-pro' ), __( 'Site Library', 'vegam-pro' ), 'manage_options', 'vegam-pro-sites', 'vegam_pro_sites_page' );
 	}
 );
 
@@ -107,7 +146,18 @@ add_action(
  * @return array
  */
 function vegam_pro_sanitize( $in ) {
-	$in = is_array( $in ) ? $in : array();
+	$in    = is_array( $in ) ? $in : array();
+	$hours = vegam_pro_default_hours();
+	if ( isset( $in['hours'] ) && is_array( $in['hours'] ) ) {
+		foreach ( $hours as $d => $h ) {
+			$row         = isset( $in['hours'][ $d ] ) && is_array( $in['hours'][ $d ] ) ? $in['hours'][ $d ] : array();
+			$hours[ $d ] = array(
+				'open'   => vegam_pro_clean_time( isset( $row['open'] ) ? $row['open'] : '', $h['open'] ),
+				'close'  => vegam_pro_clean_time( isset( $row['close'] ) ? $row['close'] : '', $h['close'] ),
+				'closed' => empty( $row['closed'] ) ? 0 : 1,
+			);
+		}
+	}
 	return array(
 		'phone'      => vegam_pro_clean_number( isset( $in['phone'] ) ? $in['phone'] : '' ),
 		'whatsapp'   => vegam_pro_clean_number( isset( $in['whatsapp'] ) ? $in['whatsapp'] : '' ),
@@ -116,6 +166,13 @@ function vegam_pro_sanitize( $in ) {
 		'float_on'   => empty( $in['float_on'] ) ? 0 : 1,
 		'float_side' => ( isset( $in['float_side'] ) && 'left' === $in['float_side'] ) ? 'left' : 'right',
 		'bar_on'     => empty( $in['bar_on'] ) ? 0 : 1,
+		'upi_id'     => preg_replace( '/[^a-zA-Z0-9.\-_@]/', '', isset( $in['upi_id'] ) ? $in['upi_id'] : '' ),
+		'upi_name'   => sanitize_text_field( isset( $in['upi_name'] ) ? $in['upi_name'] : '' ),
+		'hours'      => $hours,
+		'offer_on'   => empty( $in['offer_on'] ) ? 0 : 1,
+		'offer_text' => sanitize_text_field( isset( $in['offer_text'] ) ? $in['offer_text'] : '' ),
+		'offer_link' => esc_url_raw( isset( $in['offer_link'] ) ? $in['offer_link'] : '' ),
+		'offer_end'  => ( isset( $in['offer_end'] ) && preg_match( '/^\d{4}-\d{2}-\d{2}$/', $in['offer_end'] ) ) ? $in['offer_end'] : '',
 	);
 }
 
@@ -131,7 +188,7 @@ function vegam_pro_settings_page() {
 	?>
 	<div class="wrap">
 		<h1><?php esc_html_e( 'Vegam Pro', 'vegam-pro' ); ?></h1>
-		<p><?php esc_html_e( 'Add your numbers once. Every Call and WhatsApp button on the site starts working.', 'vegam-pro' ); ?></p>
+		<p><?php esc_html_e( 'Fill this once. Every Call, WhatsApp and UPI button on the site uses it.', 'vegam-pro' ); ?></p>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'vegam_pro' ); ?>
 			<table class="form-table" role="presentation">
@@ -169,6 +226,45 @@ function vegam_pro_settings_page() {
 					<th scope="row"><?php esc_html_e( 'Phone bottom bar', 'vegam-pro' ); ?></th>
 					<td><label><input type="checkbox" name="<?php echo esc_attr( $name ); ?>[bar_on]" value="1" <?php checked( $s['bar_on'] ); ?>> <?php esc_html_e( 'Show Call, WhatsApp and Directions on phones', 'vegam-pro' ); ?></label></td>
 				</tr>
+				<tr>
+					<th scope="row"><label for="vp-upi"><?php esc_html_e( 'UPI ID', 'vegam-pro' ); ?></label></th>
+					<td><input id="vp-upi" type="text" class="regular-text" name="<?php echo esc_attr( $name ); ?>[upi_id]" value="<?php echo esc_attr( $s['upi_id'] ); ?>" placeholder="shopname@okaxis">
+					<p class="description"><?php esc_html_e( 'Used by the UPI Pay block.', 'vegam-pro' ); ?></p></td>
+				</tr>
+				<tr>
+					<th scope="row"><label for="vp-upi-name"><?php esc_html_e( 'Name shown in UPI apps', 'vegam-pro' ); ?></label></th>
+					<td><input id="vp-upi-name" type="text" class="regular-text" name="<?php echo esc_attr( $name ); ?>[upi_name]" value="<?php echo esc_attr( $s['upi_name'] ); ?>"></td>
+				</tr>
+				<tr>
+					<th scope="row"><?php esc_html_e( 'Opening hours', 'vegam-pro' ); ?></th>
+					<td>
+						<p class="description"><?php esc_html_e( 'Used by the Open now badge. If you close after midnight, set the closing time earlier than the opening time.', 'vegam-pro' ); ?></p>
+						<table>
+						<?php
+						global $wp_locale;
+						for ( $d = 0; $d < 7; $d++ ) :
+							$h = $s['hours'][ $d ];
+							?>
+							<tr>
+								<td><?php echo esc_html( $wp_locale->get_weekday( $d ) ); ?></td>
+								<td><input type="time" name="<?php echo esc_attr( $name ); ?>[hours][<?php echo (int) $d; ?>][open]" value="<?php echo esc_attr( $h['open'] ); ?>" aria-label="<?php esc_attr_e( 'Opens', 'vegam-pro' ); ?>"></td>
+								<td><input type="time" name="<?php echo esc_attr( $name ); ?>[hours][<?php echo (int) $d; ?>][close]" value="<?php echo esc_attr( $h['close'] ); ?>" aria-label="<?php esc_attr_e( 'Closes', 'vegam-pro' ); ?>"></td>
+								<td><label><input type="checkbox" name="<?php echo esc_attr( $name ); ?>[hours][<?php echo (int) $d; ?>][closed]" value="1" <?php checked( $h['closed'] ); ?>> <?php esc_html_e( 'Closed all day', 'vegam-pro' ); ?></label></td>
+							</tr>
+						<?php endfor; ?>
+						</table>
+					</td>
+				</tr>
+				<tr>
+					<th scope="row"><?php esc_html_e( 'Offer bar', 'vegam-pro' ); ?></th>
+					<td>
+						<p><label><input type="checkbox" name="<?php echo esc_attr( $name ); ?>[offer_on]" value="1" <?php checked( $s['offer_on'] ); ?>> <?php esc_html_e( 'Show a message across the top of the site', 'vegam-pro' ); ?></label></p>
+						<p><input type="text" class="large-text" name="<?php echo esc_attr( $name ); ?>[offer_text]" value="<?php echo esc_attr( $s['offer_text'] ); ?>" placeholder="<?php esc_attr_e( 'Diwali offer: 10% off on all orders', 'vegam-pro' ); ?>" aria-label="<?php esc_attr_e( 'Offer message', 'vegam-pro' ); ?>"></p>
+						<p><input type="url" class="regular-text" name="<?php echo esc_attr( $name ); ?>[offer_link]" value="<?php echo esc_attr( $s['offer_link'] ); ?>" placeholder="https://" aria-label="<?php esc_attr_e( 'Offer link', 'vegam-pro' ); ?>"></p>
+						<p><label><?php esc_html_e( 'Last day', 'vegam-pro' ); ?> <input type="date" name="<?php echo esc_attr( $name ); ?>[offer_end]" value="<?php echo esc_attr( $s['offer_end'] ); ?>"></label></p>
+						<p class="description"><?php esc_html_e( 'With a last day, the bar shows a countdown and hides itself when the offer ends.', 'vegam-pro' ); ?></p>
+					</td>
+				</tr>
 			</table>
 			<?php submit_button(); ?>
 		</form>
@@ -179,7 +275,7 @@ function vegam_pro_settings_page() {
 add_filter(
 	'plugin_action_links_' . plugin_basename( __FILE__ ),
 	function ( $links ) {
-		array_unshift( $links, '<a href="' . esc_url( admin_url( 'options-general.php?page=vegam-pro' ) ) . '">' . esc_html__( 'Settings', 'vegam-pro' ) . '</a>' );
+		array_unshift( $links, '<a href="' . esc_url( admin_url( 'admin.php?page=vegam-pro' ) ) . '">' . esc_html__( 'Settings', 'vegam-pro' ) . '</a>' );
 		return $links;
 	}
 );
@@ -270,5 +366,16 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		wp_enqueue_style( 'vegam-pro', plugins_url( 'assets/vegam-pro.css', __FILE__ ), array(), VEGAM_PRO_VERSION );
+	}
+);
+
+require_once VEGAM_PRO_DIR . 'inc/blocks.php';
+require_once VEGAM_PRO_DIR . 'inc/offer-bar.php';
+require_once VEGAM_PRO_DIR . 'inc/site-library.php';
+
+add_action(
+	'init',
+	function () {
+		load_plugin_textdomain( 'vegam-pro', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
 	}
 );

@@ -1,0 +1,916 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: vegam\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: vegam\n"
+
+msgid "1,100 sq ft, lift, car parking"
+msgstr "1,100 చ.అ., లిఫ్ట్, కార్ పార్కింగ్"
+
+msgid "10:00 AM to 12:00 PM"
+msgstr "ఉదయం 10:00 నుండి మధ్యాహ్నం 12:00 వరకు"
+
+msgid "12:00 PM to 3:30 PM"
+msgstr "మధ్యాహ్నం 12:00 నుండి 3:30 వరకు"
+
+msgid "2 BHK flat"
+msgstr "2 BHK ఫ్లాట్"
+
+msgid "200 sq yd plot"
+msgstr "200 చ.గ. ప్లాట్"
+
+msgid "4 idli with chutney and sambar"
+msgstr "చట్నీ, సాంబార్‌తో 4 ఇడ్లీలు"
+
+msgid "45 minutes, glowing skin"
+msgstr "45 నిమిషాలు, మెరిసే చర్మం"
+
+msgid "4:00 PM to 8:30 PM"
+msgstr "సాయంత్రం 4:00 నుండి రాత్రి 8:30 వరకు"
+
+msgid "4:30 PM to 9:00 PM"
+msgstr "సాయంత్రం 4:30 నుండి రాత్రి 9:00 వరకు"
+
+msgid "60 days, daily tests, rank analysis"
+msgstr "60 రోజులు, రోజూ టెస్టులు, ర్యాంక్ విశ్లేషణ"
+
+msgid "6:00 AM to 10:00 PM"
+msgstr "ఉదయం 6:00 నుండి రాత్రి 10:00 వరకు"
+
+msgid "6:00 AM to 11:00 AM"
+msgstr "ఉదయం 6:00 నుండి 11:00 వరకు"
+
+msgid "6:00 AM to 11:00 PM"
+msgstr "ఉదయం 6:00 నుండి రాత్రి 11:00 వరకు"
+
+msgid "6:00 AM to 12:00 PM"
+msgstr "ఉదయం 6:00 నుండి మధ్యాహ్నం 12:00 వరకు"
+
+msgid "7:00 AM to 1:00 PM"
+msgstr "ఉదయం 7:00 నుండి మధ్యాహ్నం 1:00 వరకు"
+
+msgid "7:00 PM to 11:00 PM"
+msgstr "రాత్రి 7:00 నుండి 11:00 వరకు"
+
+msgid "9:00 AM to 1:00 PM, 5:00 PM to 9:00 PM"
+msgstr "ఉదయం 9:00 నుండి మధ్యాహ్నం 1:00, సాయంత్రం 5:00 నుండి రాత్రి 9:00 వరకు"
+
+msgid "9:00 AM to 9:00 PM"
+msgstr "ఉదయం 9:00 నుండి రాత్రి 9:00 వరకు"
+
+msgid "A plan made for your body and your goal."
+msgstr "మీ శరీరానికి, మీ లక్ష్యానికి తగిన ప్లాన్."
+
+msgid "A small business with a big heart"
+msgstr "పెద్ద మనసున్న చిన్న వ్యాపారం"
+
+msgid "AC hall with space for big groups."
+msgstr "పెద్ద గ్రూపులకు సరిపడే AC హాల్."
+
+msgid "Abhishekam"
+msgstr "అభిషేకం"
+
+msgid "About us"
+msgstr "మా గురించి"
+
+msgid "Add as many festivals as you need."
+msgstr "ఎన్ని పండుగలైనా జోడించుకోవచ్చు."
+
+msgid "Address"
+msgstr "చిరునామా"
+
+msgid "Admissions open"
+msgstr "అడ్మిషన్లు మొదలయ్యాయి"
+
+msgid "Andhra full meals"
+msgstr "ఆంధ్రా ఫుల్ మీల్స్"
+
+msgid "Annadanam"
+msgstr "అన్నదానం"
+
+msgid "Approvals and title papers shown up front."
+msgstr "అనుమతులు, టైటిల్ పత్రాలు ముందే చూపిస్తాం."
+
+msgid "Approved layouts, clear documents and free site visits."
+msgstr "అనుమతి ఉన్న లేఅవుట్లు, స్పష్టమైన పత్రాలు, ఉచిత సైట్ విజిట్."
+
+msgid "Archana"
+msgstr "అర్చన"
+
+msgid "Ask on WhatsApp"
+msgstr "WhatsAppలో అడగండి"
+
+msgid "Available now"
+msgstr "ఇప్పుడు అందుబాటులో ఉన్నవి"
+
+msgid "Before your visit"
+msgstr "మీరు రాకముందు"
+
+msgid "Biology focus with full mock tests"
+msgstr "పూర్తి మాక్ టెస్టులతో బయాలజీపై దృష్టి"
+
+msgid "Birthdays and functions, 20 to 500 people."
+msgstr "పుట్టినరోజులు, ఫంక్షన్లు, 20 నుండి 500 మంది వరకు."
+
+msgid "Blog"
+msgstr "బ్లాగ్"
+
+msgid "Blood tests with reports on WhatsApp"
+msgstr "WhatsAppలో రిపోర్టులతో రక్త పరీక్షలు"
+
+msgid "Book a free demo class"
+msgstr "ఉచిత డెమో క్లాస్ బుక్ చేయండి"
+
+msgid "Book a free trial"
+msgstr "ఉచిత ట్రయల్ బుక్ చేయండి"
+
+msgid "Book a site visit"
+msgstr "సైట్ విజిట్ బుక్ చేయండి"
+
+msgid "Book a slot"
+msgstr "స్లాట్ బుక్ చేయండి"
+
+msgid "Book a table for tonight"
+msgstr "ఈ రాత్రికి టేబుల్ బుక్ చేయండి"
+
+msgid "Book an appointment"
+msgstr "అపాయింట్‌మెంట్ బుక్ చేయండి"
+
+msgid "Book your slot today"
+msgstr "ఈ రోజే మీ స్లాట్ బుక్ చేయండి"
+
+msgid "Book your visit"
+msgstr "మీ విజిట్ బుక్ చేయండి"
+
+msgid "Bridal makeup"
+msgstr "బ్రైడల్ మేకప్"
+
+#, php-format
+msgid "Built with %s"
+msgstr "%sతో తయారైంది"
+
+msgid "Buyer name"
+msgstr "కొనుగోలుదారు పేరు"
+
+msgid "Call now"
+msgstr "ఇప్పుడే కాల్ చేయండి"
+
+msgid "Call or WhatsApp to pick a time."
+msgstr "సమయం ఎంచుకోవడానికి కాల్ లేదా WhatsApp చేయండి."
+
+msgid "Call or WhatsApp us and your order is on the way."
+msgstr "కాల్ లేదా WhatsApp చేయండి, మీ ఆర్డర్ వెంటనే వస్తుంది."
+
+msgid "Call or WhatsApp us to reserve."
+msgstr "రిజర్వ్ చేయడానికి కాల్ లేదా WhatsApp చేయండి."
+
+msgid "Call or WhatsApp: add your number"
+msgstr "కాల్ లేదా WhatsApp: మీ నంబర్ ఇక్కడ పెట్టండి"
+
+msgid "Call the temple office"
+msgstr "ఆలయ కార్యాలయానికి కాల్ చేయండి"
+
+msgid "Call us to book a seat for this Saturday."
+msgstr "ఈ శనివారం సీటు బుక్ చేయడానికి కాల్ చేయండి."
+
+msgid "Call, WhatsApp, or visit us at the address below."
+msgstr "కాల్, WhatsApp చేయండి లేదా కింది చిరునామాకు రండి."
+
+msgid "Can I order for a function?"
+msgstr "ఫంక్షన్ కోసం ఆర్డర్ చేయవచ్చా?"
+
+msgid "Can I pause my membership?"
+msgstr "మెంబర్‌షిప్ ఆపి పెట్టవచ్చా?"
+
+msgid "Can I pay later?"
+msgstr "తర్వాత చెల్లించవచ్చా?"
+
+msgid "Care"
+msgstr "శ్రద్ధ"
+
+msgid "Caring doctors, close to home"
+msgstr "ఇంటి దగ్గరే, ఆప్యాయత చూపే డాక్టర్లు"
+
+msgid "Categories"
+msgstr "విభాగాలు"
+
+msgid "Category"
+msgstr "విభాగం"
+
+msgid "Certified trainers"
+msgstr "సర్టిఫైడ్ ట్రైనర్లు"
+
+msgid "Checked and packed by our team."
+msgstr "మా టీమ్ చెక్ చేసి ప్యాక్ చేస్తుంది."
+
+msgid "Chef's specials"
+msgstr "చెఫ్ స్పెషల్స్"
+
+msgid "Chicken dum biryani"
+msgstr "చికెన్ దమ్ బిర్యానీ"
+
+msgid "Child care"
+msgstr "పిల్లల సంరక్షణ"
+
+msgid "Clean and safe"
+msgstr "శుభ్రం, సురక్షితం"
+
+msgid "Clean changing rooms"
+msgstr "శుభ్రమైన చేంజింగ్ రూములు"
+
+msgid "Clean kitchen, fresh stock, every single day."
+msgstr "శుభ్రమైన వంటగది, తాజా సరుకు, ప్రతి రోజూ."
+
+msgid "Clear documents"
+msgstr "స్పష్టమైన పత్రాలు"
+
+msgid "Clinic timings"
+msgstr "క్లినిక్ సమయాలు"
+
+msgid "Closed"
+msgstr "మూసి ఉంది"
+
+msgid "Coaching for Intermediate, EAMCET and NEET"
+msgstr "ఇంటర్మీడియట్, EAMCET, NEET కోచింగ్"
+
+msgid "Common questions"
+msgstr "సాధారణ ప్రశ్నలు"
+
+msgid "Contact"
+msgstr "సంప్రదించండి"
+
+msgid "Contact us"
+msgstr "మమ్మల్ని సంప్రదించండి"
+
+msgid "Courses"
+msgstr "కోర్సులు"
+
+msgid "Crispy dosa with potato curry"
+msgstr "ఆలూ కూరతో క్రిస్పీ దోస"
+
+msgid "Crispy dosa, ghee and spicy karam podi"
+msgstr "నెయ్యి, కారం పొడితో క్రిస్పీ దోస"
+
+msgid "Customer name"
+msgstr "కస్టమర్ పేరు"
+
+msgid "Daily one-hour doubt clearing after class."
+msgstr "క్లాస్ తర్వాత రోజూ గంట డౌట్ క్లియరింగ్."
+
+msgid "Daily pooja, festivals and seva timings"
+msgstr "రోజువారీ పూజలు, పండుగలు, సేవా సమయాలు"
+
+msgid "Daily, at any time during darshan"
+msgstr "ప్రతి రోజూ, దర్శన సమయంలో ఎప్పుడైనా"
+
+msgid "Darshan timings"
+msgstr "దర్శన సమయాలు"
+
+msgid "Dine in with family or order to your home. Party orders taken."
+msgstr "కుటుంబంతో కూర్చుని తినండి లేదా ఇంటికి ఆర్డర్ చేయండి. పార్టీ ఆర్డర్లు తీసుకుంటాం."
+
+msgid "Dinner"
+msgstr "రాత్రి భోజనం"
+
+msgid "Do I need an appointment?"
+msgstr "అపాయింట్‌మెంట్ తప్పనిసరా?"
+
+msgid "Do you deliver?"
+msgstr "డెలివరీ చేస్తారా?"
+
+msgid "Doubt sessions"
+msgstr "డౌట్ సెషన్లు"
+
+msgid "EAMCET crash course"
+msgstr "EAMCET క్రాష్ కోర్సు"
+
+msgid "East facing, gated layout, 40 ft road"
+msgstr "తూర్పు ముఖం, గేటెడ్ లేఅవుట్, 40 అడుగుల రోడ్డు"
+
+msgid "Evening"
+msgstr "సాయంత్రం"
+
+msgid "Evening snacks"
+msgstr "సాయంత్రం స్నాక్స్"
+
+msgid "Every Monday morning"
+msgstr "ప్రతి సోమవారం ఉదయం"
+
+msgid "Every Sunday after the noon pooja"
+msgstr "ప్రతి ఆదివారం మధ్యాహ్నం పూజ తర్వాత"
+
+msgid "Everything, plus 4 personal training sessions"
+msgstr "అన్నీ, ఇంకా 4 పర్సనల్ ట్రైనింగ్ సెషన్లు"
+
+msgid "Explore"
+msgstr "చూడండి"
+
+msgid "Fair prices"
+msgstr "న్యాయమైన ధరలు"
+
+msgid "Fair prices and clear words."
+msgstr "న్యాయమైన ధరలు, స్పష్టమైన మాటలు."
+
+msgid "Family clinic"
+msgstr "ఫ్యామిలీ క్లినిక్"
+
+msgid "Family restaurant · Andhra meals"
+msgstr "ఫ్యామిలీ రెస్టారెంట్ · ఆంధ్రా భోజనం"
+
+msgid "Family seating"
+msgstr "ఫ్యామిలీ సీటింగ్"
+
+msgid "Fast delivery"
+msgstr "వేగంగా డెలివరీ"
+
+msgid "Fees per year. Sample prices."
+msgstr "సంవత్సరానికి ఫీజు. నమూనా ధరలు."
+
+msgid "Festival name and date"
+msgstr "పండుగ పేరు, తేదీ"
+
+msgid "Fever, BP, sugar check-ups"
+msgstr "జ్వరం, BP, షుగర్ చెకప్‌లు"
+
+msgid "Find us"
+msgstr "మమ్మల్ని కనుగొనండి"
+
+msgid "Find your home in the right location"
+msgstr "సరైన లొకేషన్‌లో మీ ఇల్లు వెతుక్కోండి"
+
+msgid "Free delivery on orders above ₹500."
+msgstr "₹500 పైన ఆర్డర్లకు ఉచిత డెలివరీ."
+
+msgid "Free site visit"
+msgstr "ఉచిత సైట్ విజిట్"
+
+msgid "Fresh batter"
+msgstr "తాజా పిండి"
+
+msgid "Fresh batter every morning, coconut chutney ground daily, delivery within 3 km."
+msgstr "ప్రతి ఉదయం తాజా పిండి, రోజూ రుబ్బిన కొబ్బరి చట్నీ, 3 కి.మీ. లోపు డెలివరీ."
+
+msgid "Fresh idli, dosa and meals every morning"
+msgstr "ప్రతి ఉదయం తాజా ఇడ్లీ, దోస, భోజనం"
+
+msgid "From our blog"
+msgstr "మా బ్లాగ్ నుండి"
+
+msgid "Fruit facial"
+msgstr "ఫ్రూట్ ఫేషియల్"
+
+msgid "Full gym access, one fitness check"
+msgstr "పూర్తి జిమ్ యాక్సెస్, ఒక ఫిట్‌నెస్ చెక్"
+
+msgid "Full meals"
+msgstr "ఫుల్ మీల్స్"
+
+msgid "G+1, 3 BHK, near school"
+msgstr "G+1, 3 BHK, స్కూల్ దగ్గర"
+
+msgid "General consultation"
+msgstr "జనరల్ కన్సల్టేషన్"
+
+msgid "General consultation, child care and lab tests under one roof."
+msgstr "జనరల్ కన్సల్టేషన్, పిల్లల సంరక్షణ, ల్యాబ్ టెస్టులు ఒకే చోట."
+
+msgid "Get details on WhatsApp"
+msgstr "WhatsAppలో వివరాలు పొందండి"
+
+msgid "Get festival updates on WhatsApp."
+msgstr "పండుగ అప్‌డేట్స్ WhatsAppలో పొందండి."
+
+msgid "Get fit with trainers who know you by name"
+msgstr "మీ పేరు తెలిసిన ట్రైనర్లతో ఫిట్‌గా మారండి"
+
+msgid "Get updates on WhatsApp"
+msgstr "WhatsAppలో అప్‌డేట్స్ పొందండి"
+
+msgid "Ghee karam dosa"
+msgstr "నెయ్యి కారం దోస"
+
+msgid "Gongura mutton"
+msgstr "గోంగూర మటన్"
+
+msgid "Green gram dosa with upma inside"
+msgstr "లోపల ఉప్మాతో పెసర దోస"
+
+msgid "Ground every morning, never stored overnight."
+msgstr "ప్రతి ఉదయం రుబ్బుతాం, రాత్రంతా నిల్వ ఉంచం."
+
+msgid "Group classes every morning and evening."
+msgstr "ప్రతి ఉదయం, సాయంత్రం గ్రూప్ క్లాసులు."
+
+msgid "Gym and fitness studio"
+msgstr "జిమ్ & ఫిట్‌నెస్ స్టూడియో"
+
+msgid "Gym, yoga and a diet chart"
+msgstr "జిమ్, యోగా, డైట్ చార్ట్"
+
+msgid "Haircut and styling"
+msgstr "హెయిర్‌కట్ & స్టైలింగ్"
+
+msgid "Haircuts, facials and bridal makeup by trained stylists."
+msgstr "శిక్షణ పొందిన స్టైలిస్టులతో హెయిర్‌కట్లు, ఫేషియల్స్, బ్రైడల్ మేకప్."
+
+msgid "Happy buyers"
+msgstr "సంతోషంగా కొన్నవారు"
+
+msgid "Happy customers"
+msgstr "సంతోషంగా ఉన్న కస్టమర్లు"
+
+msgid "Home delivery"
+msgstr "హోమ్ డెలివరీ"
+
+msgid "Honest rates, no hidden charges. Pay by UPI or cash."
+msgstr "నిజాయితీ ధరలు, దాచిన ఛార్జీలు లేవు. UPI లేదా క్యాష్‌తో చెల్లించండి."
+
+msgid "Honesty"
+msgstr "నిజాయితీ"
+
+msgid "Hot at your door in 20 minutes."
+msgstr "20 నిమిషాల్లో వేడివేడిగా మీ ఇంటికి."
+
+msgid "Hot food at your door within 5 km."
+msgstr "5 కి.మీ. లోపు వేడి భోజనం మీ ఇంటికి."
+
+msgid "Hot idli, dosa and pesarattu from 6 AM"
+msgstr "ఉదయం 6 నుండి వేడి ఇడ్లీ, దోస, పెసరట్టు"
+
+msgid "How can I pay?"
+msgstr "ఎలా చెల్లించాలి?"
+
+msgid "How we teach"
+msgstr "మేము ఎలా బోధిస్తాం"
+
+msgid "Hungry? Order now"
+msgstr "ఆకలిగా ఉందా? ఇప్పుడే ఆర్డర్ చేయండి"
+
+msgid "Idli (4)"
+msgstr "ఇడ్లీ (4)"
+
+msgid "Independent house"
+msgstr "ఇండిపెండెంట్ ఇల్లు"
+
+msgid "Intermediate MPC"
+msgstr "ఇంటర్మీడియట్ MPC"
+
+msgid "Is there a ladies batch?"
+msgstr "లేడీస్ బ్యాచ్ ఉందా?"
+
+msgid "Is there a minimum order?"
+msgstr "కనీస ఆర్డర్ ఉందా?"
+
+msgid "Join a free demo class"
+msgstr "ఉచిత డెమో క్లాస్‌లో చేరండి"
+
+msgid "Join us for darshan, annadanam and festival celebrations."
+msgstr "దర్శనం, అన్నదానం, పండుగ వేడుకలకు రండి."
+
+msgid "Lab tests"
+msgstr "ల్యాబ్ టెస్టులు"
+
+msgid "Latest posts"
+msgstr "తాజా పోస్టులు"
+
+msgid "Loan help"
+msgstr "లోన్ సహాయం"
+
+msgid "Local"
+msgstr "స్థానికం"
+
+msgid "Lockers and showers for men and women."
+msgstr "పురుషులు, స్త్రీలకు లాకర్లు, షవర్లు."
+
+msgid "Look your best for every function"
+msgstr "ప్రతి ఫంక్షన్‌కు అందంగా కనిపించండి"
+
+msgid "Lunch"
+msgstr "మధ్యాహ్న భోజనం"
+
+msgid "Made fresh every day."
+msgstr "ప్రతి రోజూ తాజాగా తయారు."
+
+msgid "Main Road, Your Town"
+msgstr "మెయిన్ రోడ్, మీ ఊరు"
+
+msgid "Main Road, near the bus stand, Your Town."
+msgstr "మెయిన్ రోడ్, బస్ స్టాండ్ దగ్గర, మీ ఊరు."
+
+msgid "Marks shared with parents every Sunday."
+msgstr "ప్రతి ఆదివారం తల్లిదండ్రులకు మార్కులు పంపిస్తాం."
+
+msgid "Masala dosa"
+msgstr "మసాలా దోస"
+
+msgid "Maths, Physics, Chemistry with board prep"
+msgstr "బోర్డ్ ప్రిపరేషన్‌తో మ్యాథ్స్, ఫిజిక్స్, కెమిస్ట్రీ"
+
+msgid "Membership plans"
+msgstr "మెంబర్‌షిప్ ప్లాన్లు"
+
+msgid "Monday to Friday"
+msgstr "సోమవారం నుండి శుక్రవారం"
+
+msgid "Monday to Saturday"
+msgstr "సోమవారం నుండి శనివారం"
+
+msgid "Monthly"
+msgstr "నెలవారీ"
+
+msgid "Monthly groceries at your door"
+msgstr "నెల సరుకులు మీ ఇంటికి"
+
+msgid "More to read"
+msgstr "ఇంకా చదవండి"
+
+msgid "Morning"
+msgstr "ఉదయం"
+
+msgid "Morning tiffin"
+msgstr "ఉదయం టిఫిన్"
+
+msgid "NEET long term"
+msgstr "NEET లాంగ్ టర్మ్"
+
+msgid "New crop, cleaned and sorted"
+msgstr "కొత్త పంట, శుభ్రం చేసి ఎంచినది"
+
+msgid "News, offers and tips from our shop."
+msgstr "మా షాపు నుండి వార్తలు, ఆఫర్లు, చిట్కాలు."
+
+msgid "Next festival"
+msgstr "తర్వాతి పండుగ"
+
+msgid "No. Delivery is free above ₹500."
+msgstr "లేదు. ₹500 పైన డెలివరీ ఉచితం."
+
+msgid "Nothing here yet. Try a search."
+msgstr "ఇక్కడ ఇంకా ఏమీ లేదు. వెతికి చూడండి."
+
+msgid "Old prescriptions and reports, if you have them."
+msgstr "పాత ప్రిస్క్రిప్షన్లు, రిపోర్టులు ఉంటే తీసుకురండి."
+
+msgid "Open 6 AM to 11 AM. Home delivery within 3 km."
+msgstr "ఉదయం 6 నుండి 11 వరకు తెరిచి ఉంటుంది. 3 కి.మీ. లోపు హోమ్ డెలివరీ."
+
+msgid "Opening hours"
+msgstr "తెరిచి ఉండే సమయాలు"
+
+msgid "Order breakfast now"
+msgstr "ఇప్పుడే టిఫిన్ ఆర్డర్ చేయండి"
+
+msgid "Order on WhatsApp"
+msgstr "WhatsAppలో ఆర్డర్ చేయండి"
+
+msgid "Our menu"
+msgstr "మా మెనూ"
+
+msgid "Page not found"
+msgstr "పేజీ దొరకలేదు"
+
+msgid "Parent name"
+msgstr "తల్లిదండ్రుల పేరు"
+
+msgid "Parking"
+msgstr "పార్కింగ్"
+
+msgid "Part of this neighbourhood for years."
+msgstr "ఏళ్లుగా ఈ ప్రాంతంలో భాగం."
+
+msgid "Party orders"
+msgstr "పార్టీ ఆర్డర్లు"
+
+msgid "Pay by any UPI app or cash."
+msgstr "ఏ UPI యాప్‌తోనైనా లేదా క్యాష్‌తో చెల్లించండి."
+
+msgid "Pesarattu upma"
+msgstr "పెసరట్టు ఉప్మా"
+
+msgid "Plan your site visit"
+msgstr "మీ సైట్ విజిట్ ప్లాన్ చేసుకోండి"
+
+msgid "Plate idli"
+msgstr "ప్లేట్ ఇడ్లీ"
+
+msgid "Plots, flats and houses"
+msgstr "ప్లాట్లు, ఫ్లాట్లు, ఇళ్లు"
+
+msgid "Popular services"
+msgstr "పాపులర్ సర్వీసులు"
+
+msgid "Prices include chutney and sambar."
+msgstr "ధరలో చట్నీ, సాంబార్ కలిసి ఉంటాయి."
+
+msgid "Quarterly"
+msgstr "మూడు నెలలు"
+
+msgid "Questions people ask"
+msgstr "ఎక్కువగా అడిగే ప్రశ్నలు"
+
+msgid "Quick service"
+msgstr "వేగంగా సర్వీస్"
+
+msgid "Ready home pages for different kinds of business."
+msgstr "వేర్వేరు వ్యాపారాలకు రెడీ హోమ్ పేజీలు."
+
+msgid "Regular customers can pay monthly. Ask at the counter."
+msgstr "రెగ్యులర్ కస్టమర్లు నెలకోసారి చెల్లించవచ్చు. కౌంటర్‌లో అడగండి."
+
+msgid "Reserve a table"
+msgstr "టేబుల్ రిజర్వ్ చేయండి"
+
+msgid "Rice, dal, curry, curd"
+msgstr "అన్నం, పప్పు, కూర, పెరుగు"
+
+msgid "Rice, pappu, two curries, rasam, curd, pickle"
+msgstr "అన్నం, పప్పు, రెండు కూరలు, రసం, పెరుగు, పచ్చడి"
+
+msgid "Same-day delivery"
+msgstr "అదే రోజు డెలివరీ"
+
+msgid "Sample list. Add your own services."
+msgstr "నమూనా లిస్ట్. మీ సర్వీసులు జోడించండి."
+
+msgid "Sample list. Add your temple's sevas."
+msgstr "నమూనా లిస్ట్. మీ ఆలయ సేవలు జోడించండి."
+
+msgid "Sample listings. Add your own."
+msgstr "నమూనా లిస్టింగ్‌లు. మీవి జోడించండి."
+
+msgid "Sample offers. Change them anytime."
+msgstr "నమూనా ఆఫర్లు. ఎప్పుడైనా మార్చుకోవచ్చు."
+
+msgid "Sample prices."
+msgstr "నమూనా ధరలు."
+
+msgid "Sample prices. Change them anytime."
+msgstr "నమూనా ధరలు. ఎప్పుడైనా మార్చుకోవచ్చు."
+
+msgid "Sample review: keep it short and true."
+msgstr "నమూనా రివ్యూ: చిన్నగా, నిజంగా రాయండి."
+
+msgid "Sample review: one or two lines is enough."
+msgstr "నమూనా రివ్యూ: ఒకటి రెండు లైన్లు చాలు."
+
+msgid "Sample review: replace this with words from a real customer."
+msgstr "నమూనా రివ్యూ: నిజమైన కస్టమర్ మాటలతో మార్చండి."
+
+msgid "Sample review: replace with a real buyer's words."
+msgstr "నమూనా రివ్యూ: నిజమైన కొనుగోలుదారు మాటలతో మార్చండి."
+
+msgid "Sample review: replace with a real customer's words."
+msgstr "నమూనా రివ్యూ: నిజమైన కస్టమర్ మాటలతో మార్చండి."
+
+msgid "Sample review: replace with a real parent's words."
+msgstr "నమూనా రివ్యూ: నిజమైన తల్లిదండ్రుల మాటలతో మార్చండి."
+
+msgid "Sample review: replace with a real student's words."
+msgstr "నమూనా రివ్యూ: నిజమైన విద్యార్థి మాటలతో మార్చండి."
+
+msgid "Sample review: say what they liked, in their own words."
+msgstr "నమూనా రివ్యూ: వాళ్లకు ఏం నచ్చిందో వాళ్ల మాటల్లోనే రాయండి."
+
+msgid "Saturday"
+msgstr "శనివారం"
+
+msgid "Search"
+msgstr "వెతకండి"
+
+msgid "Sections for shops, tiffin centres, coaching centres and clinics."
+msgstr "షాపులు, టిఫిన్ సెంటర్లు, కోచింగ్ సెంటర్లు, క్లినిక్‌ల కోసం సెక్షన్లు."
+
+msgid "See prices on WhatsApp"
+msgstr "ధరలు WhatsAppలో చూడండి"
+
+msgid "Send your grocery list"
+msgstr "మీ సరుకుల లిస్ట్ పంపండి"
+
+msgid "Send your list"
+msgstr "మీ లిస్ట్ పంపండి"
+
+msgid "Send your list on WhatsApp. We pack it and deliver the same day."
+msgstr "మీ లిస్ట్ WhatsAppలో పంపండి. మేము ప్యాక్ చేసి అదే రోజు డెలివరీ చేస్తాం."
+
+msgid "Send your order on WhatsApp before 10 AM."
+msgstr "ఉదయం 10 లోపు మీ ఆర్డర్ WhatsAppలో పంపండి."
+
+msgid "Services"
+msgstr "సర్వీసులు"
+
+msgid "Sevas"
+msgstr "సేవలు"
+
+msgid "Shopping made easy"
+msgstr "సులభంగా షాపింగ్"
+
+msgid "Since 2010 · Home-style food"
+msgstr "2010 నుండి · ఇంటి వంట"
+
+msgid "Slow cooked, served with raita and salan"
+msgstr "నెమ్మదిగా వండి, రైతా, సాలన్‌తో వడ్డిస్తాం"
+
+msgid "Small batches"
+msgstr "చిన్న బ్యాచ్‌లు"
+
+msgid "Small batches, weekly tests, and teachers who answer every doubt."
+msgstr "చిన్న బ్యాచ్‌లు, వారానికో టెస్ట్, ప్రతి డౌట్‌కీ జవాబిచ్చే టీచర్లు."
+
+msgid "Soft idli with two chutneys"
+msgstr "రెండు చట్నీలతో మెత్తని ఇడ్లీ"
+
+msgid "Sona masoori rice, 25 kg"
+msgstr "సోనా మసూరి బియ్యం, 25 కిలోలు"
+
+msgid "Spicy biryani and full meals, made fresh"
+msgstr "ఘాటైన బిర్యానీ, ఫుల్ మీల్స్, తాజాగా తయారు"
+
+msgid "Start your free week"
+msgstr "మీ ఉచిత వారం మొదలుపెట్టండి"
+
+msgid "Stay connected"
+msgstr "టచ్‌లో ఉండండి"
+
+msgid "Student name, batch"
+msgstr "విద్యార్థి పేరు, బ్యాచ్"
+
+msgid "Students and parents"
+msgstr "విద్యార్థులు, తల్లిదండ్రులు"
+
+msgid "Sunday"
+msgstr "ఆదివారం"
+
+msgid "Sunflower oil, 5 L"
+msgstr "సన్‌ఫ్లవర్ ఆయిల్, 5 లీటర్లు"
+
+msgid "Talk to us"
+msgstr "మాతో మాట్లాడండి"
+
+msgid "Tell us your budget and area on WhatsApp."
+msgstr "మీ బడ్జెట్, ఏరియా WhatsAppలో చెప్పండి."
+
+msgid "Tell your story here: who you are, when you started, and what you care about."
+msgstr "మీ కథ ఇక్కడ రాయండి: మీరెవరు, ఎప్పుడు మొదలుపెట్టారు, మీకు ఏది ముఖ్యం."
+
+msgid "Tender mutton in tangy gongura masala"
+msgstr "పుల్లని గోంగూర మసాలాలో మెత్తని మటన్"
+
+msgid "This page doesn't exist or was moved. Try a search, or go back to the home page."
+msgstr "ఈ పేజీ లేదు లేదా వేరే చోటికి మారింది. వెతికి చూడండి, లేదా హోమ్ పేజీకి వెళ్లండి."
+
+msgid "This week's offers"
+msgstr "ఈ వారం ఆఫర్లు"
+
+msgid "Timings"
+msgstr "సమయాలు"
+
+msgid "Today's menu"
+msgstr "ఈ రోజు మెనూ"
+
+msgid "Toor dal, 1 kg"
+msgstr "కంది పప్పు, 1 కిలో"
+
+msgid "Trial session included"
+msgstr "ట్రయల్ సెషన్ కలిపి"
+
+msgid "Trusted brands in stock"
+msgstr "నమ్మకమైన బ్రాండ్లు అందుబాటులో"
+
+msgid "Two-wheeler parking in front of the shop."
+msgstr "టూ-వీలర్ పార్కింగ్ షాపు ముందే."
+
+msgid "Type it or send a photo of your list."
+msgstr "టైప్ చేయండి లేదా మీ లిస్ట్ ఫోటో పంపండి."
+
+msgid "UPI accepted"
+msgstr "UPI తీసుకుంటాం"
+
+msgid "UPI, cash, or card at the counter."
+msgstr "UPI, క్యాష్ లేదా కౌంటర్‌లో కార్డ్."
+
+msgid "Unisex salon"
+msgstr "యూనిసెక్స్ సెలూన్"
+
+msgid "Unpolished, good quality"
+msgstr "పాలిష్ చేయని, మంచి క్వాలిటీ"
+
+msgid "Up to 30 students, so every student is seen."
+msgstr "30 మంది వరకే, ప్రతి విద్యార్థిపై దృష్టి."
+
+msgid "Upcoming festivals"
+msgstr "రాబోయే పండుగలు"
+
+msgid "Vaccination and growth check-ups"
+msgstr "వ్యాక్సినేషన్, ఎదుగుదల చెకప్‌లు"
+
+msgid "Vegam: Full pages"
+msgstr "Vegam: పూర్తి పేజీలు"
+
+msgid "Vegam: Local business"
+msgstr "Vegam: స్థానిక వ్యాపారం"
+
+msgid "Walk in or WhatsApp us your name."
+msgstr "నేరుగా రండి లేదా మీ పేరు WhatsApp చేయండి."
+
+msgid "Walk-ins are welcome. Booking saves waiting time."
+msgstr "నేరుగా రావచ్చు. బుక్ చేస్తే వేచి ఉండే సమయం తగ్గుతుంది."
+
+msgid "Wash, cut and blow dry"
+msgstr "వాష్, కట్, బ్లో డ్రై"
+
+msgid "We help you talk to banks for a home loan."
+msgstr "హోమ్ లోన్ కోసం బ్యాంకులతో మాట్లాడటంలో సహాయం చేస్తాం."
+
+msgid "We pack it"
+msgstr "మేము ప్యాక్ చేస్తాం"
+
+msgid "We pick you up and show every option."
+msgstr "మేమే తీసుకెళ్లి ప్రతి ఆప్షన్ చూపిస్తాం."
+
+msgid "We treat every customer like family."
+msgstr "ప్రతి కస్టమర్‌ని కుటుంబంలా చూస్తాం."
+
+msgid "Weekends fill up fast. WhatsApp us to book."
+msgstr "వీకెండ్స్ త్వరగా నిండిపోతాయి. బుక్ చేయడానికి WhatsApp చేయండి."
+
+msgid "Weekly tests"
+msgstr "వారానికో టెస్ట్"
+
+msgid "Weights, cardio, yoga and Zumba. First week free trial."
+msgstr "వెయిట్స్, కార్డియో, యోగా, జుంబా. మొదటి వారం ఉచిత ట్రయల్."
+
+msgid "What customers say"
+msgstr "కస్టమర్లు ఏమంటున్నారు"
+
+msgid "What should I bring?"
+msgstr "ఏం తీసుకురావాలి?"
+
+msgid "What we stand for"
+msgstr "మాకు ఏది ముఖ్యం"
+
+msgid "What you get"
+msgstr "మీకు ఏం లభిస్తుంది"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "WhatsApp the clinic"
+msgstr "క్లినిక్‌కి WhatsApp చేయండి"
+
+msgid "WhatsApp us"
+msgstr "WhatsApp చేయండి"
+
+msgid "WhatsApp us your list and get it today."
+msgstr "మీ లిస్ట్ WhatsApp చేయండి, ఈ రోజే పొందండి."
+
+msgid "When we are open"
+msgstr "మేము తెరిచి ఉండే సమయం"
+
+msgid "Why buy with us"
+msgstr "మా దగ్గరే ఎందుకు కొనాలి"
+
+msgid "Why families come back"
+msgstr "కుటుంబాలు మళ్లీ ఎందుకు వస్తాయి"
+
+msgid "Why our tiffin"
+msgstr "మా టిఫిన్ ఎందుకు"
+
+msgid "Why people choose us"
+msgstr "మమ్మల్ని ఎందుకు ఎంచుకుంటారు"
+
+msgid "Write the date, timings and special pooja details here."
+msgstr "తేదీ, సమయాలు, ప్రత్యేక పూజ వివరాలు ఇక్కడ రాయండి."
+
+msgid "Yearly"
+msgstr "సంవత్సరం"
+
+msgid "Yearly members can pause for up to 30 days."
+msgstr "ఏడాది మెంబర్లు 30 రోజుల వరకు ఆపి పెట్టవచ్చు."
+
+msgid "Yes, with a lady trainer from 10 AM to 12 PM."
+msgstr "అవును, లేడీ ట్రైనర్‌తో ఉదయం 10 నుండి 12 వరకు."
+
+msgid "Yes, within 3 km. Message us on WhatsApp with your order and address."
+msgstr "అవును, 3 కి.మీ. లోపు. మీ ఆర్డర్, చిరునామా WhatsAppలో పంపండి."
+
+msgid "Yes. Tell us the date and number of people two days ahead."
+msgstr "అవును. తేదీ, ఎంతమంది అనేది రెండు రోజుల ముందు చెప్పండి."
+
+msgid "Yoga and Zumba"
+msgstr "యోగా & జుంబా"
+
+msgid "Your neighbourhood store"
+msgstr "మీ ఏరియా షాపు"
+
+msgid "Your order is ready in minutes, not hours."
+msgstr "మీ ఆర్డర్ గంటల్లో కాదు, నిమిషాల్లో రెడీ."
+
+msgid "అమ్మ చేతి వంట · Home-style tiffin"
+msgstr "అమ్మ చేతి వంట · ఇంటి టిఫిన్"
+
+msgid "శ్రీ దేవాలయం · Temple"
+msgstr "శ్రీ దేవాలయం · ఆలయం"

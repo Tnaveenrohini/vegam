@@ -79,3 +79,184 @@
 		transition: none;
 	}
 }
+
+/* ---------- UPI Pay block ---------- */
+.vp-upi {
+	max-width: 340px;
+	margin-inline: auto;
+	padding: 1.5rem;
+	border-radius: 18px;
+	background: var(--wp--preset--color--base, #fff);
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+	text-align: center;
+}
+.vp-upi__heading {
+	margin: 0 0 0.75rem;
+	font-weight: 700;
+	font-size: 1.15rem;
+}
+.vp-upi__qr {
+	width: 220px;
+	max-width: 100%;
+	aspect-ratio: 1;
+	margin: 0 auto;
+	background: #fff;
+	border-radius: 12px;
+	padding: 8px;
+	box-sizing: border-box;
+}
+.vp-upi__qr svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+.vp-upi__amount {
+	margin: 0.75rem 0 0;
+	font-size: 1.6rem;
+	font-weight: 800;
+}
+.vp-upi__id {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 0.5rem;
+	flex-wrap: wrap;
+	margin: 0.75rem 0;
+	font-family: ui-monospace, Menlo, Consolas, monospace;
+	font-size: 0.95rem;
+}
+.vp-upi__copy {
+	border: 0;
+	border-radius: 999px;
+	padding: 0.3rem 0.8rem;
+	background: var(--wp--preset--color--surface, #f2f2f2);
+	color: inherit;
+	font: inherit;
+	font-family: inherit;
+	font-size: 0.8rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+.vp-upi__pay {
+	display: none;
+}
+.vp-upi__hint {
+	margin: 0.5rem 0 0;
+	font-size: 0.8rem;
+	opacity: 0.7;
+}
+.vp-upi--empty {
+	padding: 1rem;
+	border: 1px dashed currentColor;
+	border-radius: 10px;
+}
+/* Phones can open the UPI app straight away. */
+@media (hover: none) and (pointer: coarse) {
+	.vp-upi__pay {
+		display: block;
+		margin-top: 0.5rem;
+		text-decoration: none;
+	}
+}
+
+/* ---------- Open now badge ---------- */
+.vp-open {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.35rem 0.9rem;
+	border-radius: 999px;
+	font-weight: 700;
+	font-size: 0.9rem;
+}
+.vp-open.is-open {
+	background: rgba(31, 122, 90, 0.12);
+	color: #17694c;
+}
+.vp-open.is-closed {
+	background: rgba(192, 57, 43, 0.1);
+	color: #a3302a;
+}
+.vp-open__dot {
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	background: currentColor;
+}
+.vp-open.is-open .vp-open__dot {
+	box-shadow: 0 0 0 0 rgba(23, 105, 76, 0.5);
+	animation: vp-pulse 2s infinite;
+}
+@keyframes vp-pulse {
+	70% {
+		box-shadow: 0 0 0 8px rgba(23, 105, 76, 0);
+	}
+	100% {
+		box-shadow: 0 0 0 0 rgba(23, 105, 76, 0);
+	}
+}
+
+/* ---------- Offer bar ---------- */
+.vp-offer {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.75rem;
+	padding: 0.55rem 2.75rem;
+	background: var(--wp--preset--color--contrast, #16181d);
+	color: var(--wp--preset--color--base, #fff);
+	font-size: 0.9rem;
+	text-align: center;
+}
+.vp-offer__text {
+	margin: 0;
+}
+.vp-offer a {
+	color: inherit;
+	font-weight: 700;
+}
+.vp-offer__count {
+	display: inline-block;
+	margin-left: 0.5rem;
+	padding: 0.1rem 0.55rem;
+	border-radius: 999px;
+	background: var(--wp--preset--color--primary, #e4572e);
+	color: #fff;
+	font-weight: 700;
+	font-size: 0.8rem;
+	font-variant-numeric: tabular-nums;
+}
+.vp-offer__count:empty {
+	display: none;
+}
+.vp-offer__close {
+	position: absolute;
+	right: 0.5rem;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 32px;
+	height: 32px;
+	border: 0;
+	border-radius: 50%;
+	background: transparent;
+	color: inherit;
+	font-size: 1.3rem;
+	line-height: 1;
+	cursor: pointer;
+}
+.vp-offer__close:hover {
+	background: rgba(255, 255, 255, 0.15);
+}
+
+.vp-editor-note {
+	font-size: 12px;
+	opacity: 0.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vp-open.is-open .vp-open__dot {
+		animation: none;
+	}
+}

@@ -7,7 +7,7 @@ Description: Vegam is a fast, lightweight block theme built for small Indian bus
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Version: 0.4.0
+Version: 0.5.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: vegam
@@ -37,12 +37,11 @@ select:focus-visible {
 }
 
 /* Indic scripts need a little more line height so matras don't clash. */
-:lang(te),
-:lang(hi),
-:lang(ta),
-:lang(kn),
-:lang(ml) {
+:is(:lang(te), :lang(hi), :lang(ta), :lang(kn), :lang(ml)) :is(p, li, td, summary) {
 	line-height: 1.8;
+}
+:is(:lang(te), :lang(hi), :lang(ta), :lang(kn), :lang(ml)) :is(h1, h2, h3, h4) {
+	line-height: 1.4;
 }
 
 /* ---------- Layout ---------- */
@@ -90,14 +89,90 @@ img {
 	padding: 0.5rem 1.1rem;
 }
 
-/* Phone menu: big, easy to tap. */
-.wp-block-navigation__responsive-container.is-menu-open {
-	padding: 1.5rem clamp(1rem, 6vw, 2rem);
+/* Phone menu button: a rounded square that is easy to tap. */
+.vegam-nav .wp-block-navigation__responsive-container-open {
+	width: 44px;
+	height: 44px;
+	display: inline-grid;
+	place-items: center;
+	border-radius: 12px;
+	background: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--contrast);
+	transition: background-color 0.15s ease, color 0.15s ease;
 }
-.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
-	gap: 1rem;
-	font-size: 1.25rem;
-	font-weight: 600;
+.vegam-nav .wp-block-navigation__responsive-container-open:hover,
+.vegam-nav .wp-block-navigation__responsive-container-open:focus-visible {
+	background: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+}
+.vegam-nav .wp-block-navigation__responsive-container-open svg {
+	width: 26px;
+	height: 26px;
+}
+
+/* Open phone menu: a clean full screen sheet with big links. */
+.vegam-nav .wp-block-navigation__responsive-container.is-menu-open {
+	padding: 1rem clamp(1rem, 6vw, 2rem) 2rem;
+	background: var(--wp--preset--color--base) !important;
+	color: var(--wp--preset--color--contrast) !important;
+	animation: vegam-menu-in 0.2s ease-out;
+}
+.vegam-nav .wp-block-navigation__responsive-container-close {
+	width: 44px;
+	height: 44px;
+	display: grid;
+	place-items: center;
+	border-radius: 12px;
+	background: var(--wp--preset--color--surface);
+	top: 1rem !important;
+	right: clamp(1rem, 6vw, 2rem) !important;
+}
+.vegam-nav .is-menu-open .wp-block-navigation__responsive-container-content {
+	padding-top: 4.5rem !important;
+	align-items: stretch !important;
+	--navigation-layout-justification-setting: flex-start;
+	--navigation-layout-justify: flex-start;
+	--navigation-layout-align: flex-start;
+	text-align: left;
+}
+.vegam-nav .is-menu-open .wp-block-navigation-item,
+.vegam-nav .is-menu-open .wp-block-navigation__submenu-container {
+	align-items: flex-start !important;
+}
+.vegam-nav .is-menu-open .wp-block-navigation__container {
+	width: 100%;
+	gap: 0 !important;
+	align-items: stretch !important;
+}
+.vegam-nav .is-menu-open .wp-block-navigation__container > .wp-block-navigation-item {
+	width: 100%;
+	border-bottom: 1px solid var(--wp--preset--color--surface);
+}
+.vegam-nav .is-menu-open .wp-block-navigation__container > .wp-block-navigation-item > .wp-block-navigation-item__content {
+	display: block;
+	padding: 0.9rem 0 !important;
+	font-size: 1.3rem;
+	font-weight: 700;
+}
+.vegam-nav .is-menu-open .wp-block-navigation__submenu-container {
+	box-shadow: none !important;
+	border: 0 !important;
+	padding: 0 0 0.75rem 0.75rem !important;
+}
+.vegam-nav .is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+	padding: 0.4rem 0 !important;
+	font-size: 1.05rem;
+	color: var(--wp--preset--color--muted);
+}
+@keyframes vegam-menu-in {
+	from {
+		opacity: 0;
+		transform: translateY(-8px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
 }
 @media (max-width: 480px) {
 	.vegam-header-cta .wp-block-button__link {
@@ -183,9 +258,13 @@ textarea {
 		gap: 1rem;
 	}
 }
+.vegam-cards-5 {
+	display: grid !important;
+	grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+	gap: 1rem;
+}
 @media (max-width: 599px) {
 	.vegam-cards-5 {
-		display: grid !important;
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 		gap: 0.75rem;
 	}

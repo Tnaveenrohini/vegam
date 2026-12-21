@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "vegam-pro/upi-pay",
+	"title": "UPI Pay",
+	"category": "widgets",
+	"icon": "money-alt",
+	"description": "UPI QR code, UPI ID with a copy button, and a Pay button on phones.",
+	"keywords": [ "upi", "qr", "payment", "gpay", "phonepe" ],
+	"textdomain": "vegam-pro",
+	"attributes": {
+		"heading": { "type": "string", "default": "Pay with any UPI app" },
+		"amount": { "type": "string", "default": "" },
+		"note": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide" ] },
+	"editorScript": "vegam-pro-blocks-editor",
+	"viewScript": [ "vegam-pro-qrcode", "vegam-pro-upi" ],
+	"style": "vegam-pro"
+}
