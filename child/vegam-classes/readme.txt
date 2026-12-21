@@ -1,11 +1,12 @@
 === Vegam Classes ===
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 
 Coaching centre, tuition and school child theme for Vegam. Install the Vegam theme first, then this one.
 
+* Make your site look like the demo: Appearance > Demo content > Add demo content. Your title, profile, posts and pages stay as they are. Later, "Remove sample items" takes the samples away and keeps what you changed.
 * Add a course: Courses > Add New. Write a short excerpt and a paragraph, then fill in "Course details" under the editor: subjects, fee, months, classes each day, seats and the next start date.
 * The timetable is made from the subjects and the class times. To write your own, fill in "Your own timetable" on the course.
 * Practice tests: Practice tests > Add New. Write the question, then each answer on its own line. Put * before the right answer. Start the reason with =. Leave an empty line between questions. The home page shows a different question each day.

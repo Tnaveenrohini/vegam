@@ -1,11 +1,12 @@
 === Vegam Tiffins ===
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 
 Tiffin centre and restaurant child theme for Vegam. Install the Vegam theme first, then this one.
 
+* Make your site look like the demo: Appearance > Demo content > Add demo content. Your title, profile, posts and pages stay as they are. Later, "Remove sample items" takes the samples away and keeps what you changed.
 * Add a dish: Dishes > Add New. Write a short excerpt, tick a kind, then fill in "Dish details" under the editor: picture, second name, price, how many, what it comes with and heat.
 * Picture: choose one of the 21 drawings, or choose "Featured image" and set your own photo. A square photo from above looks best.
 * Settings > Vegam Tiffins: WhatsApp number, phone, address, opening times, special for each day, extras, ways to order, delivery charge and function discount.

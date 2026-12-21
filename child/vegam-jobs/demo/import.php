@@ -1,6 +1,6 @@
 <?php
 /**
- * Vegam Jobs demo content. Runs once from blueprint-jobs.json, after demo/import.php of the parent theme.
+ * Vegam Jobs demo content. Runs from Appearance > Demo content (inc/demo.php), or from blueprint-jobs.json.
  * Every organisation, job and result is invented. Dates are counted from today, so the demo stays fresh.
  *
  * @package VegamJobs
@@ -10,7 +10,9 @@ if ( ! defined( 'ABSPATH' ) || get_option( 'vegam_jobs_demo' ) ) {
 	return;
 }
 
-wp_set_current_user( 1 );
+if ( ! defined( 'VEGAM_DEMO_BUTTON' ) ) {
+	wp_set_current_user( 1 );
+}
 vegam_jobs_first_terms();
 
 update_option( 'blogname', 'Vegam Jobs' );

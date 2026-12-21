@@ -11,10 +11,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VEGAM_SPORTS_VERSION', '1.0.0' );
+define( 'VEGAM_SPORTS_VERSION', '1.1.0' );
 
 require_once get_stylesheet_directory() . '/inc/blocks.php';
 require_once get_stylesheet_directory() . '/inc/contact.php';
+require_once get_stylesheet_directory() . '/inc/demo.php';
 
 add_action(
 	'wp_enqueue_scripts',

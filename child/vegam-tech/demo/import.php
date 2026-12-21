@@ -1,6 +1,6 @@
 <?php
 /**
- * Vegam Tech demo content. Runs once from blueprint-tech.json, after demo/import.php of the parent theme.
+ * Vegam Tech demo content. Runs from Appearance > Demo content (inc/demo.php), or from blueprint-tech.json.
  * Brands, products, prices and test results are invented. Pictures are our own drawings.
  *
  * @package VegamTech
@@ -10,17 +10,24 @@ if ( ! defined( 'ABSPATH' ) || get_option( 'vegam_tech_demo' ) ) {
 	return;
 }
 
-wp_set_current_user( 1 );
+if ( ! defined( 'VEGAM_DEMO_BUTTON' ) ) {
+	wp_set_current_user( 1 );
+}
 vegam_tech_first_terms();
 
 update_option( 'blogname', 'Vegam Tech' );
 update_option( 'blogdescription', 'Tech news in plain words, and reviews from people who used the thing for two weeks.' );
 update_option( 'posts_per_page', 6 );
 update_option( 'vegam_tech_note', 'Demo site. The brands, products, prices and test results are invented.' );
-wp_update_user( array( 'ID' => 1, 'display_name' => 'Sahithi Rao', 'user_nicename' => 'sahithi-rao', 'description' => 'Reviews phones and laptops for Vegam Tech. Carries two chargers and trusts neither.' ) );
+if ( ! defined( 'VEGAM_DEMO_BUTTON' ) ) {
+	wp_update_user( array( 'ID' => 1, 'display_name' => 'Sahithi Rao', 'user_nicename' => 'sahithi-rao', 'description' => 'Reviews phones and laptops for Vegam Tech. Carries two chargers and trusts neither.' ) );
+}
 
 $vt_k = vegam_tech_kinds();
 foreach ( array( 'review' => 'We use every product for two weeks before we score it.', 'news' => 'What happened in tech, in plain words.', 'howto' => 'Short guides that fix one thing at a time.' ) as $vt_kind => $vt_text ) {
+	if ( get_category_by_slug( $vt_k[ $vt_kind ][0] )->description ) {
+		continue;
+	}
 	wp_update_term( get_category_by_slug( $vt_k[ $vt_kind ][0] )->term_id, 'category', array( 'description' => $vt_text ) );
 }
 

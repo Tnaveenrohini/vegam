@@ -1,11 +1,12 @@
 === Vegam Events ===
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 
 Event decoration child theme for Vegam. Install the Vegam theme first, then this one.
 
+* Make your site look like the demo: Appearance > Demo content > Add demo content. Your title, profile, posts and pages stay as they are. Later, "Remove sample items" takes the samples away and keeps what you changed.
 * Add a design: Designs > Add New. Write a short excerpt, tick a function, then fill in "Design details" under the editor: picture, cloth, flowers, price, size and what is included.
 * Picture: choose one of the ten drawings, or choose "Featured image" and set your own photo. Drawings change colour with the visitor's choice. Photos do not.
 * Settings > Vegam Events: WhatsApp number, phone, address, advance, cloth colours, flowers, sizes, extras, name board words and common questions.

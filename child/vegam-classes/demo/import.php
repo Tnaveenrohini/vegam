@@ -1,6 +1,6 @@
 <?php
 /**
- * Vegam Classes demo content. Runs once from blueprint-classes.json, after demo/import.php of the parent theme.
+ * Vegam Classes demo content. Runs from Appearance > Demo content (inc/demo.php), or from blueprint-classes.json.
  * The centre, fees, marks, dates and policies are invented. Drawings are our own.
  *
  * @package VegamClasses
@@ -10,7 +10,9 @@ if ( ! defined( 'ABSPATH' ) || get_option( 'vegam_classes_demo' ) ) {
 	return;
 }
 
-wp_set_current_user( 1 );
+if ( ! defined( 'VEGAM_DEMO_BUTTON' ) ) {
+	wp_set_current_user( 1 );
+}
 vegam_classes_types();
 
 update_option( 'blogname', 'Vegam Classes' );

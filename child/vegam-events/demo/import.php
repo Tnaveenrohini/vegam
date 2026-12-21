@@ -1,6 +1,6 @@
 <?php
 /**
- * Vegam Events demo content. Runs once from blueprint-events.json, after demo/import.php of the parent theme.
+ * Vegam Events demo content. Runs from Appearance > Demo content (inc/demo.php), or from blueprint-events.json.
  * The business, designs, prices and policies are invented. Drawings are our own.
  *
  * @package VegamEvents
@@ -10,7 +10,9 @@ if ( ! defined( 'ABSPATH' ) || get_option( 'vegam_events_demo' ) ) {
 	return;
 }
 
-wp_set_current_user( 1 );
+if ( ! defined( 'VEGAM_DEMO_BUTTON' ) ) {
+	wp_set_current_user( 1 );
+}
 vegam_events_first_run();
 
 update_option( 'blogname', 'Vegam Events' );

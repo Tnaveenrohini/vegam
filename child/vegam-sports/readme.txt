@@ -1,11 +1,12 @@
 === Vegam Sports ===
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 
 Sports news child theme for Vegam. Install the Vegam theme first, then this one.
 
+* Make your site look like the demo: Appearance > Demo content > Add demo content. Your title, profile, posts and pages stay as they are. Later, "Remove sample items" takes the samples away and keeps what you changed.
 * Colours: Appearance > Editor > Styles. "Brand red" and "Sun yellow" change the whole site.
 * Scores: edit the "Score strip" pattern on the front page in the Site Editor.
 * Web stories: made from each post's picture, title and "Highlights" box (a group with the class "hl").

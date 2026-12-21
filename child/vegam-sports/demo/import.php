@@ -1,6 +1,6 @@
 <?php
 /**
- * Vegam Sports demo content. Runs once from blueprint.json, after demo/import.php of the parent theme.
+ * Vegam Sports demo content. Runs from Appearance > Demo content (inc/demo.php), or from blueprint.json.
  * Teams, players, matches and scores are invented. Pictures are our own drawings.
  *
  * @package VegamSports
@@ -10,20 +10,24 @@ if ( ! defined( 'ABSPATH' ) || get_option( 'vegam_sports_demo' ) ) {
 	return;
 }
 
-wp_set_current_user( 1 );
+if ( ! defined( 'VEGAM_DEMO_BUTTON' ) ) {
+	wp_set_current_user( 1 );
+}
 require_once ABSPATH . 'wp-admin/includes/taxonomy.php';
 
 update_option( 'blogname', 'Vegam Sports' );
 update_option( 'blogdescription', 'Fast, clean sports news layouts for WordPress. Teams, players, matches and scores in this demo are invented.' );
 update_option( 'posts_per_page', 6 );
-wp_update_user(
-	array(
-		'ID'            => 1,
-		'display_name'  => 'Arjun Varma',
-		'user_nicename' => 'arjun-varma',
-		'description'   => 'Covers cricket and local leagues for Vegam Sports. Likes low-scoring matches and good tea.',
-	)
-);
+if ( ! defined( 'VEGAM_DEMO_BUTTON' ) ) {
+	wp_update_user(
+		array(
+			'ID'            => 1,
+			'display_name'  => 'Arjun Varma',
+			'user_nicename' => 'arjun-varma',
+			'description'   => 'Covers cricket and local leagues for Vegam Sports. Likes low-scoring matches and good tea.',
+		)
+	);
+}
 
 $vs_dir  = __DIR__;
 $vs_data = json_decode( file_get_contents( $vs_dir . '/content.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions
@@ -31,6 +35,11 @@ $vs_data = json_decode( file_get_contents( $vs_dir . '/content.json' ), true ); 
 /* Categories. */
 $vs_cats = array();
 foreach ( $vs_data['cats'] as $vs_slug => $vs_c ) {
+	$vs_have = get_category_by_slug( $vs_slug );
+	if ( $vs_have ) {
+		$vs_cats[ $vs_slug ] = $vs_have->term_id;
+		continue;
+	}
 	$vs_cats[ $vs_slug ] = wp_insert_category(
 		array(
 			'cat_name'             => $vs_c[0],

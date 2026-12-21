@@ -1,6 +1,6 @@
 <?php
 /**
- * Vegam Tiffins demo content. Runs once from blueprint-tiffins.json, after demo/import.php of the parent theme.
+ * Vegam Tiffins demo content. Runs from Appearance > Demo content (inc/demo.php), or from blueprint-tiffins.json.
  * The hotel, prices and policies are invented. Drawings are our own.
  *
  * @package VegamTiffins
@@ -10,7 +10,9 @@ if ( ! defined( 'ABSPATH' ) || get_option( 'vegam_tiffins_demo' ) ) {
 	return;
 }
 
-wp_set_current_user( 1 );
+if ( ! defined( 'VEGAM_DEMO_BUTTON' ) ) {
+	wp_set_current_user( 1 );
+}
 vegam_tiffins_first_run();
 
 update_option( 'blogname', 'Vegam Tiffins' );
