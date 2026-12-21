@@ -15,9 +15,9 @@ jobs:
       - name: Make clean zip (no hidden files, as the directory requires)
         run: |
           mkdir -p dist/vegam
-          cp -r $(ls -A | grep -v -e '^\.' -e '^dist$' -e '^blueprint.json$' -e '^demo$' -e '^pro$' -e '^child$') dist/vegam/
-          cp -r child/vegam-sports dist/vegam-sports && rm -rf dist/vegam-sports/demo
-          cd dist && zip -r vegam.zip vegam && zip -r vegam-sports.zip vegam-sports
+          cp -r $(ls -A | grep -v -e '^\.' -e '^dist$' -e '^blueprint.*\.json$' -e '^demo$' -e '^pro$' -e '^child$') dist/vegam/
+          for c in vegam-sports vegam-jobs; do cp -r child/$c dist/$c && rm -rf dist/$c/demo; done
+          cd dist && for t in vegam vegam-sports vegam-jobs; do zip -r $t.zip $t; done
       - uses: actions/upload-artifact@v4
         with:
           name: vegam-zip
@@ -26,3 +26,7 @@ jobs:
         with:
           name: vegam-sports-zip
           path: dist/vegam-sports.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vegam-jobs-zip
+          path: dist/vegam-jobs.zip

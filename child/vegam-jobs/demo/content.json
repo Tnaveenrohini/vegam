@@ -1,0 +1,558 @@
+[
+	{
+		"kind": "job",
+		"slug": "kvb-clerk",
+		"title": "Krishna Valley Bank Clerk jobs: 520 vacancies",
+		"sector": "banking",
+		"study": [
+			"degree"
+		],
+		"place": "all-india",
+		"on": -6,
+		"days": {
+			"notice": -8,
+			"start": -6,
+			"end": 12,
+			"exam": 48
+		},
+		"meta": {
+			"org": "Krishna Valley Bank",
+			"role": "Clerk",
+			"age_min": 20,
+			"age_max": 28,
+			"pay": "₹24,050 to ₹64,480",
+			"vacancies": "Clerk, Telangana | 140\nClerk, Andhra Pradesh | 165\nClerk, other states | 215",
+			"fee": 600,
+			"fee_other": 150,
+			"selection": "Prelims (online)\nMains (online)\nLanguage test"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "csr-technician",
+		"title": "Coromandel State Railway Technician Grade 3 jobs: 680 vacancies",
+		"sector": "railway",
+		"study": [
+			"10th",
+			"iti"
+		],
+		"place": "all-india",
+		"on": -14,
+		"days": {
+			"notice": -16,
+			"start": -14,
+			"end": 3,
+			"exam": 55
+		},
+		"meta": {
+			"org": "Coromandel State Railway",
+			"role": "Technician Grade 3",
+			"age_min": 18,
+			"age_max": 33,
+			"pay": "₹19,900 to ₹63,200",
+			"vacancies": "Electrical | 310\nMechanical | 275\nSignal | 95",
+			"fee": 500,
+			"fee_other": 125,
+			"selection": "Computer test\nDocument check\nMedical test"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "spb-constable",
+		"title": "Satavahana Police Board Constable jobs: 810 vacancies",
+		"sector": "police",
+		"study": [
+			"intermediate"
+		],
+		"place": "telangana",
+		"on": -4,
+		"days": {
+			"notice": -6,
+			"start": -4,
+			"end": 18,
+			"exam": 62
+		},
+		"meta": {
+			"org": "Satavahana Police Board",
+			"role": "Constable",
+			"age_min": 18,
+			"age_max": 25,
+			"pay": "₹24,280 to ₹72,850",
+			"vacancies": "Civil constable, men | 420\nCivil constable, women | 210\nArmed reserve | 180",
+			"fee": 400,
+			"fee_other": 100,
+			"selection": "Written test\nPhysical test\nFinal written exam"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "gse-teacher",
+		"title": "Godavari School Education Board Secondary Grade Teacher jobs: 450 vacancies",
+		"sector": "teaching",
+		"study": [
+			"intermediate",
+			"diploma"
+		],
+		"place": "andhra-pradesh",
+		"on": -9,
+		"days": {
+			"notice": -11,
+			"start": -9,
+			"end": 9,
+			"exam": 40
+		},
+		"meta": {
+			"org": "Godavari School Education Board",
+			"role": "Secondary Grade Teacher",
+			"age_min": 18,
+			"age_max": 40,
+			"pay": "₹21,230 to ₹63,010",
+			"vacancies": "Telugu medium | 260\nEnglish medium | 190",
+			"fee": 300,
+			"fee_other": 0,
+			"selection": "Written test\nCertificate check"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "dpc-engineer",
+		"title": "Deccan Power Corporation Assistant Engineer jobs: 200 vacancies",
+		"sector": "power",
+		"study": [
+			"btech"
+		],
+		"place": "telangana",
+		"on": -3,
+		"days": {
+			"notice": -5,
+			"start": -3,
+			"end": 21,
+			"exam": 66
+		},
+		"meta": {
+			"org": "Deccan Power Corporation",
+			"role": "Assistant Engineer",
+			"age_min": 21,
+			"age_max": 35,
+			"pay": "₹44,900 to ₹1,42,400",
+			"vacancies": "Electrical | 120\nCivil | 45\nMechanical | 35",
+			"fee": 700,
+			"fee_other": 175,
+			"selection": "Computer test\nInterview"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "phm-nurse",
+		"title": "Purna Health Mission Staff Nurse jobs: 275 vacancies",
+		"sector": "health",
+		"study": [
+			"diploma",
+			"degree"
+		],
+		"place": "andhra-pradesh",
+		"on": -10,
+		"days": {
+			"notice": -12,
+			"start": -10,
+			"end": 5,
+			"exam": 30
+		},
+		"meta": {
+			"org": "Purna Health Mission",
+			"role": "Staff Nurse",
+			"age_min": 21,
+			"age_max": 38,
+			"pay": "₹29,200 per month",
+			"vacancies": "Staff nurse | 185\nCommunity nurse | 90",
+			"fee": 200,
+			"fee_other": 0,
+			"selection": "Merit list\nCertificate check"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "nps-assistant",
+		"title": "National Parcel Service Delivery Assistant jobs: 1,165 vacancies",
+		"sector": "post-office",
+		"study": [
+			"10th"
+		],
+		"place": "all-india",
+		"on": -12,
+		"days": {
+			"notice": -14,
+			"start": -12,
+			"end": 6,
+			"exam": null
+		},
+		"meta": {
+			"org": "National Parcel Service",
+			"role": "Delivery Assistant",
+			"age_min": 18,
+			"age_max": 30,
+			"pay": "₹12,000 to ₹29,380",
+			"vacancies": "Telangana | 230\nAndhra Pradesh | 295\nOther states | 640",
+			"fee": 100,
+			"fee_other": 0,
+			"selection": "Merit list from 10th marks\nDocument check"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "dpc-junior",
+		"title": "Deccan Power Corporation Junior Lineman jobs: 360 vacancies",
+		"sector": "power",
+		"study": [
+			"iti"
+		],
+		"place": "telangana",
+		"on": -7,
+		"days": {
+			"notice": -9,
+			"start": -7,
+			"end": 14,
+			"exam": 45
+		},
+		"meta": {
+			"org": "Deccan Power Corporation",
+			"role": "Junior Lineman",
+			"age_min": 18,
+			"age_max": 35,
+			"pay": "₹24,340 to ₹39,405",
+			"vacancies": "Junior lineman | 360",
+			"fee": 200,
+			"fee_other": 0,
+			"selection": "Written test\nPole climbing test"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "nila-support",
+		"title": "Nila Softworks Customer Support Associate jobs: 65 vacancies",
+		"sector": "private",
+		"study": [
+			"intermediate",
+			"degree"
+		],
+		"place": "telangana",
+		"on": -2,
+		"days": {
+			"notice": -4,
+			"start": -2,
+			"end": 16,
+			"exam": null
+		},
+		"meta": {
+			"org": "Nila Softworks",
+			"role": "Customer Support Associate",
+			"age_min": 18,
+			"age_max": 32,
+			"pay": "₹18,000 to ₹24,000 per month",
+			"vacancies": "Telugu support | 40\nHindi support | 25",
+			"fee": "",
+			"fee_other": "",
+			"selection": "Phone interview\nLanguage test"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "kvb-officer",
+		"title": "Krishna Valley Bank Probationary Officer jobs: 240 vacancies",
+		"sector": "banking",
+		"study": [
+			"degree",
+			"btech"
+		],
+		"place": "all-india",
+		"on": -1,
+		"days": {
+			"notice": -3,
+			"start": -1,
+			"end": 24,
+			"exam": 70
+		},
+		"meta": {
+			"org": "Krishna Valley Bank",
+			"role": "Probationary Officer",
+			"age_min": 21,
+			"age_max": 30,
+			"pay": "₹48,480 to ₹85,920",
+			"vacancies": "Probationary officer | 240",
+			"fee": 750,
+			"fee_other": 188,
+			"selection": "Prelims (online)\nMains (online)\nInterview"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "tcl-surveyor",
+		"title": "Tungabhadra Canal Authority Land Surveyor jobs: 185 vacancies",
+		"sector": "post-office",
+		"study": [
+			"diploma",
+			"btech"
+		],
+		"place": "andhra-pradesh",
+		"on": -8,
+		"days": {
+			"notice": -10,
+			"start": -8,
+			"end": 2,
+			"exam": 38
+		},
+		"meta": {
+			"org": "Tungabhadra Canal Authority",
+			"role": "Land Surveyor",
+			"age_min": 18,
+			"age_max": 42,
+			"pay": "₹25,220 to ₹80,910",
+			"vacancies": "Surveyor | 75\nAssistant surveyor | 110",
+			"fee": 250,
+			"fee_other": 0,
+			"selection": "Written test\nField test"
+		}
+	},
+	{
+		"kind": "job",
+		"slug": "asha-trainee",
+		"title": "Asha Motors Apprentice Trainee jobs: 140 vacancies",
+		"sector": "private",
+		"study": [
+			"10th",
+			"iti",
+			"diploma"
+		],
+		"place": "andhra-pradesh",
+		"on": -5,
+		"days": {
+			"notice": -7,
+			"start": -5,
+			"end": 11,
+			"exam": null
+		},
+		"meta": {
+			"org": "Asha Motors",
+			"role": "Apprentice Trainee",
+			"age_min": 18,
+			"age_max": 26,
+			"pay": "₹11,500 stipend per month",
+			"vacancies": "Assembly | 90\nPaint shop | 30\nQuality check | 20",
+			"fee": "",
+			"fee_other": "",
+			"selection": "Aptitude test\nInterview"
+		}
+	},
+	{
+		"kind": "admit",
+		"slug": "admit-railway-clerk",
+		"title": "Coromandel State Railway Ticket Clerk computer test: admit card out",
+		"sector": "railway",
+		"on": -1,
+		"days": {
+			"exam": 8
+		},
+		"meta": {
+			"org": "Coromandel State Railway",
+			"role": "Ticket Clerk computer test"
+		}
+	},
+	{
+		"kind": "admit",
+		"slug": "admit-forest-guard",
+		"title": "Satavahana Police Board Sub Inspector physical test: admit card out",
+		"sector": "police",
+		"on": -2,
+		"days": {
+			"exam": 11
+		},
+		"meta": {
+			"org": "Satavahana Police Board",
+			"role": "Sub Inspector physical test"
+		}
+	},
+	{
+		"kind": "admit",
+		"slug": "admit-lab-technician",
+		"title": "Purna Health Mission Lab Technician exam: admit card out",
+		"sector": "health",
+		"on": -4,
+		"days": {
+			"exam": 6
+		},
+		"meta": {
+			"org": "Purna Health Mission",
+			"role": "Lab Technician exam"
+		}
+	},
+	{
+		"kind": "admit",
+		"slug": "admit-junior-assistant",
+		"title": "Tungabhadra Canal Authority Junior Assistant exam: admit card out",
+		"sector": "post-office",
+		"on": -6,
+		"days": {
+			"exam": 4
+		},
+		"meta": {
+			"org": "Tungabhadra Canal Authority",
+			"role": "Junior Assistant exam"
+		}
+	},
+	{
+		"kind": "result",
+		"slug": "result-parcel-merit",
+		"title": "National Parcel Service Delivery Assistant first merit list: result and cut-off",
+		"sector": "post-office",
+		"on": -1,
+		"days": {},
+		"meta": {
+			"org": "National Parcel Service",
+			"role": "Delivery Assistant first merit list",
+			"cutoff": "General | 88\nOBC | 84\nSC | 79\nST | 76"
+		}
+	},
+	{
+		"kind": "result",
+		"slug": "result-office-assistant",
+		"title": "Krishna Valley Bank Office Assistant mains: result and cut-off",
+		"sector": "banking",
+		"on": -3,
+		"days": {},
+		"meta": {
+			"org": "Krishna Valley Bank",
+			"role": "Office Assistant mains",
+			"cutoff": "General | 71.5\nOBC | 68.25\nSC | 62\nST | 58.75"
+		}
+	},
+	{
+		"kind": "result",
+		"slug": "result-teacher-test",
+		"title": "Godavari School Education Board School Assistant test: result and cut-off",
+		"sector": "teaching",
+		"on": -5,
+		"days": {},
+		"meta": {
+			"org": "Godavari School Education Board",
+			"role": "School Assistant test",
+			"cutoff": "General | 66\nOBC | 62.5\nSC | 57\nST | 55"
+		}
+	},
+	{
+		"kind": "result",
+		"slug": "result-line-inspector",
+		"title": "Deccan Power Corporation Line Inspector exam: result and cut-off",
+		"sector": "power",
+		"on": -8,
+		"days": {},
+		"meta": {
+			"org": "Deccan Power Corporation",
+			"role": "Line Inspector exam",
+			"cutoff": "General | 64\nOBC | 60\nSC | 54.5\nST | 52"
+		}
+	},
+	{
+		"kind": "syllabus",
+		"slug": "syllabus-bank-clerk",
+		"title": "Krishna Valley Bank Clerk prelims: syllabus and pattern",
+		"sector": "banking",
+		"on": -6,
+		"days": {},
+		"meta": {
+			"org": "Krishna Valley Bank",
+			"role": "Clerk prelims",
+			"minutes": 60,
+			"subjects": "English | 30 | 30 | Reading, grammar, fill in the blanks\nNumber skills | 35 | 35 | Percentages, averages, simple interest, tables\nReasoning | 35 | 35 | Puzzles, seating, coding, series"
+		}
+	},
+	{
+		"kind": "syllabus",
+		"slug": "syllabus-constable",
+		"title": "Satavahana Police Board Constable written test: syllabus and pattern",
+		"sector": "police",
+		"on": -7,
+		"days": {},
+		"meta": {
+			"org": "Satavahana Police Board",
+			"role": "Constable written test",
+			"minutes": 180,
+			"subjects": "Arithmetic and reasoning | 100 | 100 | Ratio, time and work, series, direction\nGeneral studies | 100 | 100 | History, geography, science, current events"
+		}
+	},
+	{
+		"kind": "syllabus",
+		"slug": "syllabus-technician",
+		"title": "Coromandel State Railway Technician Grade 3: syllabus and pattern",
+		"sector": "railway",
+		"on": -9,
+		"days": {},
+		"meta": {
+			"org": "Coromandel State Railway",
+			"role": "Technician Grade 3",
+			"minutes": 90,
+			"subjects": "General science | 40 | 40 | Physics, chemistry and life science from 10th\nMathematics | 25 | 25 | Number system, algebra, mensuration\nReasoning | 25 | 25 | Series, analogy, Venn diagrams\nGeneral awareness | 10 | 10 | Current events and computers"
+		}
+	},
+	{
+		"kind": "syllabus",
+		"slug": "syllabus-engineer",
+		"title": "Deccan Power Corporation Assistant Engineer: syllabus and pattern",
+		"sector": "power",
+		"on": -11,
+		"days": {},
+		"meta": {
+			"org": "Deccan Power Corporation",
+			"role": "Assistant Engineer",
+			"minutes": 120,
+			"subjects": "Core subject | 80 | 80 | Your engineering branch\nAptitude and awareness | 20 | 20 | Numbers, English, current events"
+		}
+	},
+	{
+		"kind": "tip",
+		"slug": "fake-job-signs",
+		"title": "How to spot a fake job message",
+		"on": -1,
+		"excerpt": "A real recruiter never needs your OTP. Learn what to check before you share anything.",
+		"body": [
+			"Most fake job messages arrive on WhatsApp or by text. They promise a selection without an exam, or ask for a “refundable” deposit. Real boards publish a notice with a number, a date and a contact address.",
+			"Look at the web address first. Copy the name of the organisation into a search and open the site from there, not from the message. Compare the last date and the fee with the notice.",
+			"Never share an OTP, a card number or a photo of your bank passbook. If you have already paid, call your bank at once and report it on the national cyber crime helpline, 1930."
+		]
+	},
+	{
+		"kind": "tip",
+		"slug": "photo-signature-size",
+		"title": "Photo and signature: avoid the upload error",
+		"on": -3,
+		"excerpt": "Forms fail for small reasons. Prepare two clean files before you start.",
+		"body": [
+			"Read the size limit on the form before you take the photo. Many forms ask for a JPG with a plain, light background and a file size within a small range.",
+			"Sign with a black or blue pen on white paper, in good light. Crop the picture close to the signature so that it does not look tiny on the admit card.",
+			"Save both files with simple names such as photo.jpg and sign.jpg. Keep them in one folder, because you will need the same photo again on exam day."
+		]
+	},
+	{
+		"kind": "tip",
+		"slug": "thirty-day-plan",
+		"title": "A 30-day plan for your first written exam",
+		"on": -5,
+		"excerpt": "One subject in the morning, one in the evening and a mock test every Sunday.",
+		"body": [
+			"Spend the first ten days on basics only. Take the syllabus, tick what you know and give the first hour of each day to the weakest topic.",
+			"Use the next ten days for timed practice. Set a clock for each section and mark every question you guessed, then study only those in the evening.",
+			"In the last ten days, write a full mock test every third day at the same time as the real exam. Sleep well in the last two days and do not start a new topic."
+		]
+	},
+	{
+		"kind": "tip",
+		"slug": "telugu-interview-tips",
+		"title": "ఇంటర్వ్యూకి వెళ్లే ముందు చేయాల్సిన ఐదు పనులు",
+		"on": -7,
+		"excerpt": "ముందు రోజే సిద్ధమైతే సగం భయం పోతుంది. ఈ చిన్న లిస్ట్ దగ్గర పెట్టుకోండి.",
+		"body": [
+			"సర్టిఫికెట్లు ఒరిజినల్స్, జిరాక్స్‌లు రెండూ ఒకే ఫైల్‌లో పెట్టుకోండి. ఇంటర్వ్యూ లెటర్‌లో అడిగిన వరుసలోనే అమర్చండి.",
+			"సంస్థ గురించి పది నిమిషాలు చదవండి. మీ గురించి ఒక నిమిషంలో చెప్పడం అద్దం ముందు రెండు సార్లు ప్రాక్టీస్ చేయండి.",
+			"సెంటర్‌కి కనీసం 30 నిమిషాల ముందే చేరుకోండి. తెలియని ప్రశ్న వస్తే, తెలియదని మర్యాదగా చెప్పడం మంచిది."
+		]
+	}
+]
