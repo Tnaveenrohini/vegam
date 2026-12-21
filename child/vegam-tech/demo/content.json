@@ -1,0 +1,390 @@
+[
+	{
+		"kind": "review",
+		"slug": "zenthra-one",
+		"title": "Zenthra One review: the first phone from this brand we would keep",
+		"type": "phones",
+		"on": -1,
+		"excerpt": "A bright screen, a steady camera and two days of battery. It gets warm in long games.",
+		"body": [
+			"The Zenthra One feels finished. The edges are soft, the buttons click cleanly and the flat back does not slide off a table. At 189 grams it is easy to hold for a long call.",
+			"The camera is the surprise. In daylight it keeps skin tones natural, and at night it holds steady without turning the sky grey. Zoom is fine up to three times and weak after that.",
+			"Heavy games are the weak spot. After half an hour the top of the phone was warm and the frame rate dropped a little. For everything else it stayed quick."
+		],
+		"meta": {
+			"colour": "#ffb199",
+			"fit": "cut",
+			"product": "Zenthra One",
+			"price": 32999,
+			"scores": "Design | 9\nSpeed | 8.5\nCamera | 8.5\nBattery | 9.5\nValue | 8.5",
+			"good": "Battery lasts two days of normal use\nNight photos stay sharp\nFive years of updates promised",
+			"bad": "Gets warm after 30 minutes of gaming\nNo memory card slot",
+			"display": 6.5,
+			"hz": 120,
+			"mah": 5500,
+			"watt": 67,
+			"cam": 50,
+			"ram": 8,
+			"gb": 256,
+			"g": 189,
+			"hrs": 16.5,
+			"top": 1
+		}
+	},
+	{
+		"kind": "review",
+		"slug": "kavo-k5",
+		"title": "Kavo K5 review: nearly everything you need under ₹20,000",
+		"type": "phones",
+		"on": -4,
+		"excerpt": "A fast screen and clean software at a price that makes the rest look greedy.",
+		"body": [
+			"The K5 spends its money where you notice it. The screen is smooth, the software has no surprise ads and apps stay open when you come back to them.",
+			"Photos are good in daylight and average after sunset. Faces look soft in dim rooms, so parents of fast children may want more.",
+			"The charger in the box took it from empty to full in 52 minutes in our test. Many phones that cost more do not include one."
+		],
+		"meta": {
+			"colour": "#a8dcff",
+			"fit": "cut",
+			"product": "Kavo K5",
+			"price": 18499,
+			"scores": "Design | 8\nSpeed | 8\nCamera | 7.5\nBattery | 8.5\nValue | 9.5",
+			"good": "Clean software with no ads\n120 Hz screen at this price\nFast charger in the box",
+			"bad": "Average photos at night\nPlastic frame",
+			"display": 6.6,
+			"hz": 120,
+			"mah": 5000,
+			"watt": 45,
+			"cam": 50,
+			"ram": 8,
+			"gb": 128,
+			"g": 196,
+			"hrs": 14
+		}
+	},
+	{
+		"kind": "review",
+		"slug": "tarang-t2",
+		"title": "Tarang T2 review: a big battery for a small budget",
+		"type": "phones",
+		"on": -9,
+		"excerpt": "It is slow to install apps, but it goes three days between charges.",
+		"body": [
+			"The T2 is made for people who hate chargers. With calls, messages and an hour of video a day, it reached the third evening before asking for power.",
+			"You pay for that in speed. Large apps take a few seconds to open, and typing can lag while something installs.",
+			"It keeps two things others dropped: a headphone jack and a memory card slot. For a parent or a second phone, it is an easy choice."
+		],
+		"meta": {
+			"colour": "#ffe07a",
+			"fit": "cut",
+			"product": "Tarang T2",
+			"price": 11999,
+			"scores": "Design | 7\nSpeed | 6.5\nCamera | 6\nBattery | 9.5\nValue | 9",
+			"good": "Three days of light use\nMemory card slot and headphone jack\nLoud speaker",
+			"bad": "Slow to open big apps\nWeak front camera",
+			"display": 6.7,
+			"hz": 90,
+			"mah": 6000,
+			"watt": 18,
+			"cam": 50,
+			"ram": 4,
+			"gb": 128,
+			"g": 208,
+			"hrs": 18.5
+		}
+	},
+	{
+		"kind": "review",
+		"slug": "veeda-fold",
+		"title": "Veeda Fold review: lovely to open, hard to afford",
+		"type": "phones",
+		"on": -13,
+		"excerpt": "The hinge is excellent and the inside screen is a joy. The price is not.",
+		"body": [
+			"Opening the Veeda Fold never gets old. The hinge holds at any angle, and the crease vanishes once the screen is on.",
+			"The large screen changes how you work. We kept a document on one side and a chat on the other for two weeks and missed it when we stopped.",
+			"The battery is the cost of being thin. On busy days we needed a charger by six in the evening."
+		],
+		"meta": {
+			"colour": "#cdbcff",
+			"fit": "cut",
+			"product": "Veeda Fold",
+			"price": 89999,
+			"scores": "Design | 9.5\nSpeed | 9\nCamera | 8\nBattery | 7\nValue | 6",
+			"good": "Smooth hinge with almost no crease\nTwo apps side by side really work\nBright outer screen",
+			"bad": "Very costly\nBattery struggles on busy days",
+			"display": 7.8,
+			"hz": 120,
+			"mah": 4400,
+			"watt": 45,
+			"cam": 50,
+			"ram": 12,
+			"gb": 512,
+			"g": 241,
+			"hrs": 10.5
+		}
+	},
+	{
+		"kind": "review",
+		"slug": "paravai-book-14",
+		"title": "Paravai Book 14 review: the student laptop to beat",
+		"type": "laptops",
+		"on": -3,
+		"excerpt": "Light, quiet and good for ten hours of notes, lectures and code.",
+		"body": [
+			"At 1.3 kg the Book 14 disappears in a bag. The lid opens with one finger and the keyboard has more travel than most thin laptops.",
+			"For notes, spreadsheets, browser tabs and coding classes it never felt slow. The fan stayed quiet in a library.",
+			"You can open the base with a normal screwdriver and add memory later. That alone could give it two more useful years."
+		],
+		"meta": {
+			"colour": "#b9e8dc",
+			"fit": "cut",
+			"product": "Paravai Book 14",
+			"price": 54990,
+			"scores": "Design | 8.5\nSpeed | 8\nScreen | 8\nBattery | 9\nValue | 9",
+			"good": "Ten hours on one charge\nComfortable keyboard\nMemory can be upgraded",
+			"bad": "Speakers are thin\nOnly one fast USB port",
+			"specs": "Screen | 14 inch, 1920 x 1200\nMemory | 16 GB, can be upgraded\nStorage | 512 GB SSD\nWeight | 1.3 kg\nBattery test | 10 h 20 min\nPorts | 2 USB-C, 1 USB-A, HDMI",
+			"top": 1
+		}
+	},
+	{
+		"kind": "review",
+		"slug": "naada-buds-2",
+		"title": "Naada Buds 2 review: small, comfortable and good on calls",
+		"type": "audio",
+		"on": -6,
+		"excerpt": "They will not shake the room, but voices sound clear on both ends.",
+		"body": [
+			"These are the first earbuds we forgot we were wearing. Each one weighs four grams and nothing presses on the ear.",
+			"Calls are the strong point. On a busy road the other side heard our voice and only a little of the bus.",
+			"Music is clean but light on bass. If you want thunder, look at a larger pair."
+		],
+		"meta": {
+			"colour": "#ffc2dd",
+			"fit": "cut",
+			"product": "Naada Buds 2",
+			"price": 3499,
+			"scores": "Comfort | 9\nSound | 7.5\nCalls | 9\nBattery | 8\nValue | 9",
+			"good": "Very light in the ear\nClear calls in traffic\nCase fits a coin pocket",
+			"bad": "Bass is gentle\nNo wireless charging",
+			"specs": "Weight | 4 g each\nMusic time | 7 h, 28 h with case\nNoise control | Yes\nWater rating | IPX4\nCharging | USB-C"
+		}
+	},
+	{
+		"kind": "review",
+		"slug": "naada-studio",
+		"title": "Naada Studio review: big headphones that stay cool",
+		"type": "audio",
+		"on": -11,
+		"excerpt": "Rich sound and soft pads, with a battery you can forget about.",
+		"body": [
+			"The Studio sounds rich without shouting. Voices sit in front, drums have weight and nothing hurts at high volume.",
+			"The cloth pads stay cool through a long flight, and they pull off when it is time to replace them.",
+			"Noise control removes most of a fan or an engine. Wind is another matter, so take calls indoors."
+		],
+		"meta": {
+			"colour": "#d9dfe3",
+			"fit": "cut",
+			"product": "Naada Studio",
+			"price": 8999,
+			"scores": "Comfort | 8.5\nSound | 9\nCalls | 7.5\nBattery | 9.5\nValue | 8.5",
+			"good": "Full, balanced sound\nFifty hours of music\nPads can be replaced",
+			"bad": "Large in a bag\nCalls pick up wind",
+			"specs": "Weight | 262 g\nMusic time | 50 h\nNoise control | Yes\nCable | 3.5 mm included\nCharging | USB-C",
+			"top": 1
+		}
+	},
+	{
+		"kind": "review",
+		"slug": "ghadi-fit",
+		"title": "Ghadi Fit review: a fitness watch that does not nag",
+		"type": "wearables",
+		"on": -7,
+		"excerpt": "Ten days of battery, simple screens and honest step counts.",
+		"body": [
+			"The Ghadi Fit does a few things and does them well. It counts steps, shows calls and gently reminds you to stand.",
+			"We walked a measured 5 km route three times. The watch was within 120 metres each time, which is good at this price.",
+			"GPS took almost a minute to lock among tall buildings. Start it before you leave the gate."
+		],
+		"meta": {
+			"colour": "#c9f0a5",
+			"fit": "cut",
+			"product": "Ghadi Fit",
+			"price": 4999,
+			"scores": "Design | 8\nTracking | 8\nScreen | 8\nBattery | 9.5\nValue | 9",
+			"good": "Ten days on a charge\nEasy to read in the sun\nWorks with any phone",
+			"bad": "Slow GPS lock\nFew watch faces",
+			"specs": "Screen | 1.4 inch, always on\nBattery life | 10 days\nGPS | Yes\nWater rating | 5 ATM\nWeight | 34 g",
+			"top": 1
+		}
+	},
+	{
+		"kind": "news",
+		"slug": "zenthra-sale",
+		"title": "Zenthra One goes on sale this Friday at ₹32,999",
+		"on": 0,
+		"excerpt": "Two storage options, three colours and a launch offer on old phones.",
+		"body": [
+			"Zenthra will start selling its first phone in India this Friday. The 256 GB model costs ₹32,999 and a 512 GB model costs ₹36,999.",
+			"Buyers can choose from red, sand and black. The company says stores in 60 cities will have demo units from the same morning.",
+			"Zenthra also promises five years of software updates, which is rare at this price. Our full review is already up."
+		],
+		"meta": {
+			"colour": "#ffb199",
+			"fit": "cut"
+		},
+		"type": "phones",
+		"image": "zenthra-one"
+	},
+	{
+		"kind": "news",
+		"slug": "sindhu-chip",
+		"title": "Sindhu S1 chip aims to make ₹12,000 phones feel quick",
+		"on": -1,
+		"excerpt": "The new chip promises smoother scrolling and two extra hours of battery.",
+		"body": [
+			"A new low-cost chip called Sindhu S1 will appear in phones from three brands early next year. Its maker says apps open 30% faster than on the older model.",
+			"The chip also supports 120 Hz screens, which budget phones often skip. Power use while watching video is said to be lower too.",
+			"Those are the company’s own numbers. We will test the first phone that uses it before we agree."
+		],
+		"meta": {
+			"colour": "#a8dcff",
+			"fit": "photo"
+		},
+		"type": "phones",
+		"sticky": true
+	},
+	{
+		"kind": "news",
+		"slug": "coastal-5g",
+		"title": "Coastal Net switches on 5G in 40 more towns",
+		"on": -2,
+		"excerpt": "Existing plans will work, and most users will not need a new SIM.",
+		"body": [
+			"Coastal Net has turned on its 5G service in 40 more towns, most of them along the coast. The company says it will reach 100 towns by June.",
+			"Customers with a 5G phone can use it on their current plan. A new SIM is needed only for cards that are more than six years old.",
+			"To check, open the network settings on your phone and choose the 5G option if it is off."
+		],
+		"meta": {
+			"colour": "#cdbcff",
+			"fit": "photo"
+		},
+		"type": "phones"
+	},
+	{
+		"kind": "news",
+		"slug": "naada-telugu",
+		"title": "Naada earbuds now take commands in Telugu and Tamil",
+		"on": -3,
+		"excerpt": "The free update lets you play music, answer calls and set timers by voice.",
+		"body": [
+			"Naada has released an update that adds Telugu and Tamil voice commands to the Buds 2. Hindi and English were already supported.",
+			"You can answer a call, change the song or set a timer without touching the phone. The commands work offline, so your voice stays on the device.",
+			"Open the Naada app, connect the earbuds and look for the update on the first screen."
+		],
+		"meta": {
+			"colour": "#ffc2dd",
+			"fit": "photo"
+		},
+		"type": "audio"
+	},
+	{
+		"kind": "news",
+		"slug": "kavo-updates",
+		"title": "Kavo promises four years of updates for its budget phones",
+		"on": -5,
+		"excerpt": "The K5 and every new K phone will get security fixes until 2030.",
+		"body": [
+			"Kavo says its K series phones will now get four years of security updates. The change covers the K5, which is on sale today.",
+			"Budget phones usually get two years. Longer support matters because banking apps stop working on systems that are too old.",
+			"The company has not said how many full system upgrades are included."
+		],
+		"meta": {
+			"colour": "#c9f0a5",
+			"fit": "photo"
+		},
+		"type": "phones"
+	},
+	{
+		"kind": "news",
+		"slug": "paravai-repair",
+		"title": "Paravai opens a walk-in laptop repair centre in Vijayawada",
+		"on": -8,
+		"excerpt": "Batteries and keyboards will be replaced while you wait.",
+		"body": [
+			"Laptop maker Paravai has opened its first walk-in repair centre in Vijayawada. Batteries, keyboards and fans will be replaced on the same day.",
+			"Prices are printed on the wall, and customers can watch the work through a glass panel. Repairs carry a six-month warranty.",
+			"Two more centres are planned for Visakhapatnam and Warangal."
+		],
+		"meta": {
+			"colour": "#ffe07a",
+			"fit": "photo"
+		},
+		"type": "laptops"
+	},
+	{
+		"kind": "howto",
+		"slug": "free-storage",
+		"title": "Phone full? Free up space in ten minutes",
+		"on": -2,
+		"excerpt": "Start with the biggest folders, not the oldest photos.",
+		"body": [
+			"Open the storage page in your settings. It shows which kind of file uses the most space, so you do not have to guess.",
+			"In most phones the winner is video. Sort your gallery by size, copy the longest clips to a computer or cloud account, check that they open there, and only then delete them.",
+			"Next, open your chat app and look for its own storage page. Group videos you never watched can take several gigabytes. Finish by removing apps you have not opened for three months."
+		],
+		"meta": {
+			"colour": "#a8dcff",
+			"fit": "photo"
+		}
+	},
+	{
+		"kind": "howto",
+		"slug": "telugu-battery",
+		"title": "ఫోన్ బ్యాటరీ ఎక్కువ కాలం బాగుండాలంటే ఏం చేయాలి?",
+		"on": -4,
+		"excerpt": "చిన్న అలవాట్లు మారిస్తే బ్యాటరీ ఎక్కువ కాలం బాగుంటుంది.",
+		"body": [
+			"బ్యాటరీకి వేడి మంచిది కాదు. ఛార్జింగ్ పెట్టినప్పుడు ఫోన్‌ను దిండు కింద, ఎండలో లేదా కారు డ్యాష్‌బోర్డ్ మీద ఉంచకండి.",
+			"వీలైనప్పుడు 20% కంటే తగ్గకముందే ఛార్జ్ చేయండి. ప్రతిసారీ 100% చేయాల్సిన అవసరం లేదు; రోజువారీ వాడకానికి 80% సరిపోతుంది.",
+			"బ్యాటరీ ఉబ్బినట్టు కనిపిస్తే ఫోన్ వాడటం, ఛార్జ్ చేయడం వెంటనే ఆపి, సర్వీస్ సెంటర్‌కు తీసుకెళ్లండి."
+		],
+		"meta": {
+			"colour": "#c9f0a5",
+			"fit": "photo"
+		}
+	},
+	{
+		"kind": "howto",
+		"slug": "hz-explained",
+		"title": "What does 120 Hz mean, and will you notice it?",
+		"on": -6,
+		"excerpt": "It is how often the screen redraws in one second.",
+		"body": [
+			"A 60 Hz screen draws a new picture 60 times a second. A 120 Hz screen does it 120 times, so moving things look smoother.",
+			"You notice it most while scrolling text and in fast games. Films and most online videos look the same, because they are made with far fewer pictures a second.",
+			"The price is battery. Many phones drop to a lower rate when nothing moves, so leave the setting on automatic."
+		],
+		"meta": {
+			"colour": "#ffe07a",
+			"fit": "photo"
+		}
+	},
+	{
+		"kind": "howto",
+		"slug": "second-hand",
+		"title": "Buying a used phone? Check these six things first",
+		"on": -10,
+		"excerpt": "Ten careful minutes can save you from a bad deal.",
+		"body": [
+			"Dial *#06# and compare the IMEI number with the one on the box and the bill. In India you can also check it on the government’s Sanchar Saathi website, which shows if a phone is blocked.",
+			"Then test the basics in front of the seller: make a call, take a photo with each camera, and plug in a charger. Look at a white page at full brightness to find dead spots.",
+			"Last, make sure the old owner has signed out of every account. If the phone asks for someone else’s password after a reset, do not pay."
+		],
+		"meta": {
+			"colour": "#ffb199",
+			"fit": "photo"
+		}
+	}
+]

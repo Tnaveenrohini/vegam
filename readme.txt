@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.10.0
+Stable tag: 0.11.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,9 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.11.0 =
+* New Vegam Tech child theme (child/vegam-tech in the repository, not in this zip): tech news and reviews with scores, a phone compare tool, best phones by budget and 18 demo posts. Its demo opens with blueprint-tech.json.
 
 = 0.10.0 =
 * New Vegam Jobs child theme (child/vegam-jobs in the repository, not in this zip): a job notification site with an answer sheet filter, job details form, admit cards, results, syllabus and 28 demo posts. Its demo opens with blueprint-jobs.json.
