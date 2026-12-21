@@ -1,0 +1,167 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Vegam Sports",
+	"settings": {
+		"useRootPaddingAwareAlignments": false,
+		"layout": {
+			"contentSize": "1208px",
+			"wideSize": "1208px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f5f2f1"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#1c1718"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#655c5d"
+				},
+				{
+					"slug": "primary",
+					"name": "Brand red",
+					"color": "#d3221b"
+				},
+				{
+					"slug": "secondary",
+					"name": "Sun yellow",
+					"color": "#ffc91f"
+				}
+			]
+		},
+		"typography": {
+			"fluid": false,
+			"fontFamilies": [
+				{
+					"slug": "system",
+					"name": "Anek Telugu",
+					"fontFamily": "\"Anek Telugu\", \"Noto Sans Telugu\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Anek Telugu",
+							"fontWeight": "100 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/anek-telugu-latin-wght-normal.woff2"
+							],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-200B, U+200E-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "Anek Telugu",
+							"fontWeight": "100 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/anek-telugu-telugu-wght-normal.woff2"
+							],
+							"unicodeRange": "U+0951-0952, U+0964-0965, U+0C00-0C7F, U+1CDA, U+1CF2, U+200C-200D, U+25CC"
+						}
+					]
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontSize": "17px",
+			"lineHeight": "1.55"
+		},
+		"spacing": {
+			"blockGap": "0",
+			"padding": {
+				"top": "0",
+				"right": "0",
+				"bottom": "0",
+				"left": "0"
+			}
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "inherit"
+				},
+				"typography": {
+					"textDecoration": "none"
+				}
+			},
+			"heading": {
+				"typography": {
+					"letterSpacing": "normal"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "25px",
+					"lineHeight": "1.2"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "25px"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "19px"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--primary)",
+					"text": "#ffffff"
+				},
+				"border": {
+					"radius": "0"
+				},
+				"typography": {
+					"fontSize": "inherit",
+					"fontWeight": "700"
+				},
+				":hover": {
+					"color": {
+						"background": "#a81510",
+						"text": "#ffffff"
+					}
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "subnav",
+			"title": "Topic links",
+			"area": "uncategorized"
+		},
+		{
+			"name": "sidebar",
+			"title": "Sidebar",
+			"area": "uncategorized"
+		},
+		{
+			"name": "footer",
+			"title": "Footer",
+			"area": "footer"
+		}
+	],
+	"customTemplates": []
+}

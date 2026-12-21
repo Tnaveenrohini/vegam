@@ -25,9 +25,9 @@ update_option(
 		'whatsapp'   => '',
 		'message'    => 'Hi, I saw the Vegam demo.',
 		'address'    => 'Main Road, Your Town',
-		'float_on'   => 1,
+		'float_on'   => 0, // Off so the Sports demo stays clean. Turn on under Vegam Pro.
 		'float_side' => 'right',
-		'bar_on'     => 1,
+		'bar_on'     => 0,
 		'upi_id'     => 'yourname@yourbank',
 		'upi_name'   => 'Vegam Demo Shop',
 		'hours'      => $vegam_hours,

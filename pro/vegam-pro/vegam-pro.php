@@ -3,7 +3,7 @@
  * Plugin Name: Vegam Pro
  * Plugin URI:  https://github.com/Tnaveenrohini/vegam
  * Description: Pro add-ons for the Vegam theme: WhatsApp button, phone contact bar, UPI QR block, Open now badge, offer bar and one-click site import.
- * Version:     0.2.1
+ * Version:     0.2.2
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author:      Naveen Reddy
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VEGAM_PRO_VERSION', '0.2.1' );
+define( 'VEGAM_PRO_VERSION', '0.2.2' );
 define( 'VEGAM_PRO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'VEGAM_PRO_URL', plugin_dir_url( __FILE__ ) );
 define( 'VEGAM_PRO_OPTION', 'vegam_pro_settings' );

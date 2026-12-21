@@ -15,7 +15,25 @@
 				"path": "/"
 			},
 			"options": {
-				"activate": true
+				"activate": true,
+				"targetFolderName": "vegam"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; require get_template_directory() . '/demo/import.php';"
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/Tnaveenrohini/vegam",
+				"ref": "main",
+				"path": "child/vegam-sports"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "vegam-sports"
 			}
 		},
 		{
@@ -36,7 +54,7 @@
 		},
 		{
 			"step": "runPHP",
-			"code": "<?php require '/wordpress/wp-load.php'; require get_stylesheet_directory() . '/demo/pro-demo.php';"
+			"code": "<?php require '/wordpress/wp-load.php'; require get_template_directory() . '/demo/pro-demo.php';"
 		}
 	],
 	"login": true

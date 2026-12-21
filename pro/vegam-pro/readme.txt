@@ -1,7 +1,7 @@
 === Vegam Pro ===
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 
 Pro add-ons for the Vegam theme.
@@ -17,6 +17,9 @@ Pro add-ons for the Vegam theme.
 * Small scripts load only where needed.
 
 == Changelog ==
+
+= 0.2.2 =
+* No empty space under the footer on phones when the contact bar is off.
 
 = 0.2.0 =
 * UPI Pay block with QR code, copy button and Pay button on phones.

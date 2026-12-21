@@ -65,7 +65,7 @@
 		color: #128c4a;
 	}
 	/* Room so the bar never covers the footer. */
-	body {
+	body:has(.vp-bar) {
 		padding-bottom: 64px;
 	}
 	/* The bar already has WhatsApp, so hide the round button on phones. */

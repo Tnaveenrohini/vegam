@@ -1,0 +1,315 @@
+{
+	"cats": {
+		"cricket": [
+			"Cricket",
+			"Match reports, team news and skills from the cricket field."
+		],
+		"t20": [
+			"Coastal T20",
+			"Everything from the Coastal T20 League, from the opener to the final."
+		],
+		"football": [
+			"Football",
+			"Goals, tactics and club stories."
+		],
+		"kabaddi": [
+			"Kabaddi",
+			"Raids, tackles and the teams to watch."
+		],
+		"badminton": [
+			"Badminton",
+			"Results from the court and tips for club players."
+		]
+	},
+	"posts": [
+		{
+			"slug": "comets-chase-final-over",
+			"cat": "t20",
+			"title": "Comets chase down 187 with one ball left to enter the final",
+			"date": "December 20, 2026",
+			"excerpt": "Hyderabad Comets needed 14 from the last over. Rohan Teja took them home with a six over long-on and an unbeaten 71.",
+			"highlights": [
+				"Comets finish on 188/6 in 19.5 overs",
+				"Rohan Teja makes 71 not out from 38 balls",
+				"Final against Vizag Waves on December 24"
+			],
+			"body": [
+				"Hyderabad Comets are in the Coastal T20 final after a chase that looked lost at the halfway mark. Set 188 to win by Vijayawada Kings, they were 74/4 after ten overs with their two most experienced batters back in the dugout.",
+				"Rohan Teja changed the mood. He took singles for two overs, read the slower ball early, then hit 24 from the 16th. His stand of 82 with keeper Sai Kiran brought the target down to 14 from the last six balls.",
+				"“I only wanted to be there at the end,” Teja said. “Once the ball got wet, the yorker was hard to bowl, so I waited deep in the crease.” Kings captain Manoj Reddy said his side were ten runs short on a quick outfield."
+			]
+		},
+		{
+			"slug": "waves-bowling-plan",
+			"cat": "t20",
+			"title": "How Vizag Waves built the meanest attack in the league",
+			"date": "December 20, 2026",
+			"excerpt": "Three seamers, one plan: hit the pitch hard, protect the straight boundary and keep pace off the ball at the death.",
+			"highlights": [
+				"Waves concede 7.1 runs an over this season",
+				"Left-armer Imran Shaik leads with 19 wickets",
+				"They have defended 150 or less three times"
+			],
+			"body": [
+				"Vizag Waves do not have the fastest bowlers in the Coastal T20. They do have the clearest plan. Each seamer owns a phase of the innings and trains for only that job.",
+				"Imran Shaik takes the new ball and looks for swing. Kiran Dev bowls the middle overs into the pitch. Joel Mathew closes, mixing wide yorkers with a slower ball that drops late.",
+				"Coach Latha Rao says the simple roles help under pressure. “Nobody walks back to the mark wondering what to bowl,” she said."
+			]
+		},
+		{
+			"slug": "net-run-rate-explained",
+			"cat": "cricket",
+			"title": "Net run rate explained with one simple example",
+			"date": "December 19, 2026",
+			"excerpt": "It decides who qualifies, yet few fans can work it out. Here is the whole sum in four lines.",
+			"highlights": [
+				"Runs scored per over, minus runs conceded per over",
+				"A team bowled out is counted as facing its full overs",
+				"Winning a chase early lifts the rate"
+			],
+			"body": [
+				"Net run rate compares how fast a team scores with how fast it lets others score, across the whole tournament.",
+				"Say your team makes 180 in 20 overs. That is 9.00 an over. The other side replies with 160 in 20 overs, or 8.00 an over. Your net run rate for that match is 9.00 minus 8.00, which is +1.00.",
+				"One rule catches people out. If a team is bowled out, the sum uses its full quota of overs, not the overs it actually faced. Being all out for 100 in 14 overs still counts as 100 in 20."
+			]
+		},
+		{
+			"slug": "nellore-derby-late-goal",
+			"cat": "football",
+			"title": "Late header settles the coastal derby for Nellore United",
+			"date": "December 19, 2026",
+			"excerpt": "Ten men, two saves and an 89th-minute header. Nellore United beat Kakinada City 2–1 in front of a full house.",
+			"highlights": [
+				"Nellore United 2–1 Kakinada City",
+				"Winner scored in the 89th minute",
+				"Nellore played the last half hour with ten men"
+			],
+			"body": [
+				"Nellore United won the coastal derby the hard way. They led through Vivek Nair, lost a defender to a second yellow card on the hour and conceded from the free kick that followed.",
+				"Kakinada City had most of the ball after that, but keeper Aman Joseph made two sharp saves. With a minute left, Nellore won a rare corner and captain Dinesh Babu rose above everyone.",
+				"The result moves Nellore to second, two points behind the leaders with a game in hand."
+			]
+		},
+		{
+			"slug": "raiders-super-ten",
+			"cat": "kabaddi",
+			"title": "Suresh Naidu’s 14 raid points sink the Guntur Bulls",
+			"date": "December 18, 2026",
+			"excerpt": "The young raider kept finding the bonus line as Warangal Warriors won 38–31.",
+			"highlights": [
+				"Warangal Warriors 38–31 Guntur Bulls",
+				"Suresh Naidu scores 14 raid points",
+				"Two all-outs decide the match"
+			],
+			"body": [
+				"Suresh Naidu needed one half to turn a close match into a comfortable one. The Warangal raider scored nine of his 14 points before the break, most of them with a quick toe touch on the left corner.",
+				"Guntur came back through their defence and cut the gap to three. A second all-out with six minutes to go ended the contest.",
+				"“He does not rush,” coach Prasad Goud said. “Thirty seconds is a long time if you stay calm.”"
+			]
+		},
+		{
+			"slug": "badminton-open-title",
+			"cat": "badminton",
+			"title": "Meghana Rao wins the Deccan Open after saving two match points",
+			"date": "December 18, 2026",
+			"excerpt": "Down 18–20 in the decider, the 20-year-old won the last four points of the final.",
+			"highlights": [
+				"Rao wins 19–21, 21–16, 22–20",
+				"She saves two match points in the third game",
+				"It is her first senior title"
+			],
+			"body": [
+				"Meghana Rao looked beaten twice on Friday night. Both times she played a longer rally, waited for the short lift and hit down the line.",
+				"She lost the opening game 19–21 but moved her opponent to the back corners in the second. The decider stayed level until 18–all before two errors put her on the edge.",
+				"Four points later she was on her knees. “I told myself to get one more shuttle back,” she said."
+			]
+		},
+		{
+			"slug": "telugu-training-tips",
+			"cat": "cricket",
+			"title": "యార్కర్ నేర్చుకోవాలంటే రోజూ చేయాల్సిన మూడు డ్రిల్స్",
+			"date": "December 17, 2026",
+			"excerpt": "ఒక జత బూట్లు, ఆరు బంతులు చాలు. యార్కర్‌పై పట్టు రావడానికి సులభమైన ప్రాక్టీస్ ఇది.",
+			"highlights": [
+				"క్రీజు దగ్గర బూటు పెట్టి గురి చూడండి",
+				"మొదట నెమ్మదిగా, తర్వాత వేగంగా వేయండి",
+				"రోజుకు 30 బంతులు మించవద్దు"
+			],
+			"body": [
+				"యార్కర్ అంటే బ్యాటర్ కాళ్ల దగ్గర నేరుగా పడే బంతి. వేగం కంటే ముందు గురి ముఖ్యం. అందుకే పాపింగ్ క్రీజు దగ్గర ఒక బూటు పెట్టి దాన్ని తాకడానికి ప్రయత్నించండి.",
+				"రెండో డ్రిల్‌లో సగం రనప్‌తో ఆరు బంతులు వేయండి. నాలుగు సరిగ్గా పడితేనే పూర్తి రనప్‌కు వెళ్లండి. మూడో డ్రిల్‌లో ఆఫ్ స్టంప్ బయట వైడ్ యార్కర్ ప్రయత్నించండి.",
+				"భుజం లేదా నడుము నొప్పి అనిపిస్తే వెంటనే ఆపండి. మంచి విశ్రాంతి కూడా ప్రాక్టీస్‌లో భాగమే."
+			]
+		},
+		{
+			"slug": "final-preview",
+			"cat": "t20",
+			"title": "Coastal T20 final: three match-ups that could decide it",
+			"date": "December 17, 2026",
+			"excerpt": "The best batting side meets the best bowling side on Thursday. These are the contests to watch.",
+			"highlights": [
+				"Final starts at 7:30 PM on December 24",
+				"Teja against Shaik in the powerplay",
+				"Spin could matter on a used pitch"
+			],
+			"body": [
+				"Vizag Waves reached the final first and have had longer to rest. Waiting for them will be a side that enjoys chasing under lights.",
+				"The first contest is with the new ball. Waves strike early in most games, and their left-armer swings it back into right-handers. The second is spin, because the final will be played on a pitch that has already been used twice.",
+				"The last one is at the death. Wide yorkers have kept Waves safe all season, and batters who move across the crease have been the only ones to score from them."
+			]
+		},
+		{
+			"slug": "academy-stadium-opens",
+			"cat": "cricket",
+			"title": "New 12,000-seat ground opens in Rajahmundry with a youth game",
+			"date": "December 16, 2026",
+			"excerpt": "Local schools played the first match on the new turf, and entry was free for the day.",
+			"highlights": [
+				"The ground seats 12,000",
+				"Six practice pitches are open to schools",
+				"First league match planned for January"
+			],
+			"body": [
+				"Rajahmundry has a new cricket ground. The first match was not a league game but a 10-over contest between two local schools.",
+				"The ground has 12,000 seats, six practice pitches and floodlights that will be tested this month. Organisers want schools to use the nets on weekday mornings.",
+				"The first Coastal Cup league match is planned for the second week of January."
+			]
+		},
+		{
+			"slug": "offside-made-easy",
+			"cat": "football",
+			"title": "Offside made easy: the three questions to ask",
+			"date": "December 16, 2026",
+			"excerpt": "Forget the shouting. If you can answer three questions, you can judge most offside calls.",
+			"highlights": [
+				"Position is judged when the pass is played",
+				"The last two opponents matter, not only the last defender",
+				"No offside from a throw-in, goal kick or corner"
+			],
+			"body": [
+				"First question: where was the attacker when the pass was played? Not when it arrived. A player is only in an offside position in the opponents’ half.",
+				"Second question: was any part of the head, body or feet nearer the goal line than both the ball and the second-last opponent? Arms and hands do not count. Level is onside.",
+				"Third question: did the attacker get involved? Standing in an offside position is not an offence unless the player interferes with play or an opponent, or gains an advantage."
+			]
+		},
+		{
+			"slug": "kabaddi-rules-beginners",
+			"cat": "kabaddi",
+			"title": "New to kabaddi? Learn the scoring in five minutes",
+			"date": "December 15, 2026",
+			"excerpt": "Raid, touch, return. Everything else is detail, and here is the detail.",
+			"highlights": [
+				"Seven players a side on the mat",
+				"Each raid lasts 30 seconds",
+				"A super tackle is worth two points"
+			],
+			"body": [
+				"A raider crosses the middle line, tries to touch defenders and must get back within 30 seconds while chanting “kabaddi”. Every defender touched is one point.",
+				"The bonus line gives the raider an extra point when six or seven defenders are on the mat. If the defence holds the raider, the defending side takes the point instead.",
+				"When three or fewer defenders bring a raider down, it is a super tackle and worth two. Put the whole side out and you score two more for the all-out."
+			]
+		},
+		{
+			"slug": "shuttle-choice",
+			"cat": "badminton",
+			"title": "Feather or nylon: which shuttle should club players buy?",
+			"date": "December 15, 2026",
+			"excerpt": "One flies better, the other lasts longer. Your level and your budget decide the rest.",
+			"highlights": [
+				"Feather shuttles use 16 feathers",
+				"Nylon lasts longer and costs less per game",
+				"Hot, dry halls need a slower shuttle"
+			],
+			"body": [
+				"A feather shuttle has 16 feathers fixed in a cork base. It slows down sharply after the hit, which gives you better control at the net.",
+				"Nylon shuttles take far more punishment and suit beginners and outdoor evenings. They fly a little flatter, so smashes feel quicker and drops feel less exact.",
+				"A sensible plan is nylon for practice and feather for matches. Check the speed marking too, since a shuttle travels further in hot air."
+			]
+		},
+		{
+			"slug": "kings-captain-column",
+			"cat": "t20",
+			"title": "Kings captain Reddy: “We were ten short, and we knew it”",
+			"date": "December 14, 2026",
+			"excerpt": "Manoj Reddy talks about pressure, wet outfields and picking two teenagers.",
+			"highlights": [
+				"Kings gave debuts to two teenagers",
+				"Reddy made 402 runs in the league stage",
+				"He plans to play on next season"
+			],
+			"body": [
+				"Manoj Reddy has led Vijayawada Kings for four seasons. He says this group was the youngest and the most fun.",
+				"“You can hide a young player or you can give him the hard over,” he said. “We gave them the hard over, and they learned faster than any net session.”",
+				"Reddy made 402 runs in the league stage and says he will be back. His one regret is not using spin earlier on slow pitches."
+			]
+		},
+		{
+			"slug": "kakinada-youth-striker",
+			"cat": "football",
+			"title": "The 17-goal striker who still coaches the under-10s",
+			"date": "December 14, 2026",
+			"excerpt": "Vivek Nair scores on Saturdays and carries the cones on Sundays.",
+			"highlights": [
+				"17 goals in 21 matches",
+				"He runs a free Sunday session",
+				"More than 40 children attend each week"
+			],
+			"body": [
+				"On Saturday Vivek Nair is the man defenders worry about. On Sunday morning he is carrying cones across a dusty pitch while forty children wait for the ball.",
+				"He started the free session with six neighbours’ children. Parents now help with water and transport, and the club sends old training balls.",
+				"“They ask me about goals,” he said. “I ask them about passing.”"
+			]
+		},
+		{
+			"slug": "small-sided-games",
+			"cat": "football",
+			"title": "Why five-a-side makes better passers",
+			"date": "December 13, 2026",
+			"excerpt": "Fewer players, less space and far more touches. Small games teach what long drills cannot.",
+			"highlights": [
+				"Every player touches the ball more often",
+				"Tight spaces force quicker decisions",
+				"Keep games short, with a rest between"
+			],
+			"body": [
+				"In a full match a young player can go minutes without the ball. In a five-a-side game that is almost impossible, which is why so many coaches start training with one.",
+				"The small pitch also takes away time. Players must look before the pass arrives, open their body and move again straight after they release it.",
+				"Try four games of six minutes with a two-minute rest. Limit players to three touches in the last game and watch how much earlier they look up."
+			]
+		},
+		{
+			"slug": "keeper-reflex-drills",
+			"cat": "cricket",
+			"title": "Four reflex drills every young wicketkeeper should try",
+			"date": "December 13, 2026",
+			"excerpt": "A wall, a tennis ball and ten minutes a day are enough to start.",
+			"highlights": [
+				"Begin with a tennis ball",
+				"Stay low until the ball bounces",
+				"Stop when your legs get tired"
+			],
+			"body": [
+				"Start two metres from a wall. Throw a tennis ball underarm and catch the rebound with both hands. When thirty catches feel easy, take a step closer.",
+				"Next, ask a friend to throw from behind you so the ball appears late. Then add a stump in front, so your eyes must find the ball again after it passes.",
+				"Finish with ten slow squats holding the low position. Good keepers rise with the ball, and that starts in the legs."
+			]
+		},
+		{
+			"slug": "bulls-defence",
+			"cat": "kabaddi",
+			"title": "Why Guntur Bulls lead the tackle count but not the table",
+			"date": "December 12, 2026",
+			"excerpt": "The best defence in the league keeps losing close games. The answer is in the last five minutes.",
+			"highlights": [
+				"Bulls average 13 tackle points a match",
+				"Five of their losses are by four points or fewer",
+				"They want a second raider"
+			],
+			"body": [
+				"No side tackles better than Guntur Bulls. They average 13 tackle points a match and rarely give away the corner.",
+				"The trouble starts late. Five of their losses have come by four points or fewer, and in most of them the main raider was off the mat.",
+				"A second raider would change that. The club says it will look at two trial players before the new year."
+			]
+		}
+	]
+}

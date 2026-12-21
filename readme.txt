@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.8.0
+Stable tag: 0.9.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,9 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.9.0 =
+* New Vegam Sports child theme (child/vegam-sports in the repository, not in this zip): a sports news site with 17 demo posts, web stories and all inner pages. The demo site now opens with it.
 
 = 0.8.0 =
 * Removed all 31 site designs, so the theme starts empty. Header, footer, blog layouts, About and Contact pages, and the section patterns stay.
