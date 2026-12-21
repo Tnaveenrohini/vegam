@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VEGAM_VERSION', '0.3.0' );
+define( 'VEGAM_VERSION', '0.4.0' );
 
 require_once get_template_directory() . '/inc/pattern-helpers.php';
 
@@ -80,3 +80,17 @@ function vegam_fire_bottom_hook() {
 	do_action( 'vegam_after_footer' );
 }
 add_action( 'wp_footer', 'vegam_fire_bottom_hook', 5 );
+
+/**
+ * "More to read" on a post (query id 2) leaves out the post you're reading.
+ *
+ * @param array    $query Query vars.
+ * @param WP_Block $block Block instance.
+ */
+function vegam_more_posts_exclude_current( $query, $block ) {
+	if ( is_singular( 'post' ) && isset( $block->context['queryId'] ) && 2 === (int) $block->context['queryId'] ) {
+		$query['post__not_in'] = array( get_the_ID() );
+	}
+	return $query;
+}
+add_filter( 'query_loop_block_query_vars', 'vegam_more_posts_exclude_current', 10, 2 );

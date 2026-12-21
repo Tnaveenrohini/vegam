@@ -281,8 +281,8 @@ $vegam_home = vegam_block_hero(
 ) . '<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
 <div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)">' . vegam_block_section_title( 'Ready designs for every business', 'Tap a design to see the full page.' ) . '
 
-<!-- wp:columns -->
-<div class="wp-block-columns">' . $vegam_cards . '</div>
+<!-- wp:columns {"className":"vegam-cards vegam-cards-5"} -->
+<div class="wp-block-columns vegam-cards vegam-cards-5">' . $vegam_cards . '</div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
 

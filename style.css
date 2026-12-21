@@ -7,7 +7,7 @@ Description: Vegam is a fast, lightweight block theme built for small Indian bus
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Version: 0.3.0
+Version: 0.4.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: vegam
@@ -45,30 +45,210 @@ select:focus-visible {
 	line-height: 1.8;
 }
 
-/* Sticky header on wide screens only, so phones keep their space. */
+/* ---------- Layout ---------- */
+
+/* Full-width bands keep side padding on phones. */
+.wp-block-group.alignfull {
+	padding-left: var(--wp--style--root--padding-left);
+	padding-right: var(--wp--style--root--padding-right);
+}
+
+.has-text-align-center {
+	text-align: center;
+}
+
+img {
+	height: auto;
+}
+
+/* ---------- Header ---------- */
+
+.vegam-header {
+	z-index: 50;
+}
 @media (min-width: 782px) {
 	.vegam-header {
 		position: sticky;
 		top: 0;
-		z-index: 50;
+		background: color-mix(in srgb, var(--wp--preset--color--base) 92%, transparent);
+		backdrop-filter: saturate(1.4) blur(8px);
 	}
 	.admin-bar .vegam-header {
 		top: 32px;
 	}
 }
+.vegam-header .wp-block-navigation-item__content:hover {
+	color: var(--wp--preset--color--primary);
+}
+.wp-block-navigation__submenu-container {
+	border-radius: 12px;
+	padding: 0.4rem 0 !important;
+	box-shadow: 0 12px 32px rgba(22, 24, 29, 0.12);
+	border: 1px solid var(--wp--preset--color--surface) !important;
+}
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+	padding: 0.5rem 1.1rem;
+}
+
+/* Phone menu: big, easy to tap. */
+.wp-block-navigation__responsive-container.is-menu-open {
+	padding: 1.5rem clamp(1rem, 6vw, 2rem);
+}
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
+	gap: 1rem;
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+@media (max-width: 480px) {
+	.vegam-header-cta .wp-block-button__link {
+		padding: 0.55rem 0.9rem;
+	}
+}
+
+/* ---------- Buttons and forms ---------- */
+
+.wp-element-button,
+.wp-block-button__link {
+	transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+.wp-block-button__link:active {
+	transform: scale(0.98);
+}
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="search"],
+textarea {
+	border: 1px solid #d5d9e0;
+	border-radius: 10px;
+	padding: 0.75rem 0.9rem;
+	font: inherit;
+	width: 100%;
+	box-sizing: border-box;
+	background: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+}
+.wp-block-search__inside-wrapper {
+	gap: 0.5rem;
+}
+
+/* ---------- Hero ---------- */
+
+@media (max-width: 781px) {
+	.vegam-hero .wp-block-columns {
+		flex-direction: column-reverse;
+		gap: 1.5rem;
+	}
+	.vegam-hero-art {
+		min-height: 150px !important;
+	}
+	.vegam-hero-art p {
+		font-size: 3.5rem !important;
+	}
+}
+@media (max-width: 480px) {
+	.vegam-hero .wp-block-buttons {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.vegam-hero .wp-block-button {
+		width: 100%;
+		text-align: center;
+	}
+	.vegam-hero .wp-block-button__link {
+		display: block;
+	}
+}
+
+/* ---------- Cards ---------- */
+
+.vegam-cards > .wp-block-column {
+	position: relative;
+	transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.vegam-cards > .wp-block-column:hover {
+	box-shadow: 0 10px 28px rgba(22, 24, 29, 0.08);
+	transform: translateY(-3px);
+}
+/* Whole design card opens its page. */
+.vegam-cards h3 a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+}
+@media (min-width: 600px) and (max-width: 781px) {
+	.vegam-cards {
+		display: grid !important;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1rem;
+	}
+}
+@media (max-width: 599px) {
+	.vegam-cards-5 {
+		display: grid !important;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.75rem;
+	}
+	.vegam-cards-5 > .wp-block-column {
+		padding: 1rem !important;
+	}
+}
+
+/* Post cards in blog, category, archive and search. */
+.vegam-card {
+	position: relative;
+	height: 100%;
+	overflow: hidden;
+	background: var(--wp--preset--color--base);
+	transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.vegam-card:hover {
+	box-shadow: 0 10px 28px rgba(22, 24, 29, 0.08);
+	transform: translateY(-3px);
+}
+.vegam-card .wp-block-post-featured-image {
+	margin-bottom: 0.5rem;
+}
+.vegam-card .wp-block-post-title a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+}
+.vegam-card .vegam-badge {
+	position: relative;
+	z-index: 2;
+}
+.vegam-card .wp-block-post-featured-image img,
+.vegam-mini-cards .wp-block-post-featured-image img {
+	transition: transform 0.3s ease;
+}
+.vegam-card:hover .wp-block-post-featured-image img {
+	transform: scale(1.03);
+}
+@media (min-width: 600px) and (max-width: 1024px) {
+	.wp-block-post-template.is-layout-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+.wp-block-post-template.is-layout-grid {
+	gap: clamp(1rem, 3vw, 1.75rem);
+}
 
 /* Category label above titles. */
 .vegam-badge a {
 	display: inline-block;
-	padding: 0.15rem 0.6rem;
+	padding: 0.15rem 0.65rem;
 	border-radius: 999px;
-	background: var(--wp--preset--color--surface);
+	background: color-mix(in srgb, var(--wp--preset--color--primary) 12%, transparent);
 	color: var(--wp--preset--color--primary);
 	font-weight: 700;
 	text-decoration: none;
 }
+.vegam-badge .wp-block-post-terms__separator {
+	display: none;
+}
 
-/* Category list shown as chips on the blog page. */
+/* Category chips on the blog page. */
 .vegam-chips {
 	display: flex;
 	flex-wrap: wrap;
@@ -78,27 +258,70 @@ select:focus-visible {
 }
 .vegam-chips li a {
 	display: inline-block;
-	padding: 0.35rem 0.9rem;
+	padding: 0.4rem 0.95rem;
 	border-radius: 999px;
 	background: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
 	text-decoration: none;
+	font-size: 0.9rem;
+}
+.vegam-chips li a:hover {
+	background: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+}
+@media (max-width: 599px) {
+	.vegam-chips {
+		flex-wrap: nowrap;
+		overflow-x: auto;
+		padding-bottom: 0.25rem;
+		scrollbar-width: none;
+	}
+	.vegam-chips li {
+		flex: none;
+	}
 }
 
-/* Post cards. */
-.vegam-card {
-	height: 100%;
-	overflow: hidden;
-	transition: box-shadow 0.2s ease, transform 0.2s ease;
+/* ---------- Posts ---------- */
+
+.wp-block-post-content a {
+	text-underline-offset: 0.2em;
 }
-.vegam-card:hover {
-	box-shadow: 0 8px 24px rgba(22, 24, 29, 0.08);
-	transform: translateY(-2px);
+.wp-block-post-content > * + h2,
+.wp-block-post-content > * + h3 {
+	margin-top: 2em;
 }
-.vegam-card .wp-block-post-featured-image {
-	margin-bottom: 0.5rem;
+.wp-block-quote {
+	border-left: 4px solid var(--wp--preset--color--primary);
+	padding-left: 1rem;
+	font-size: 1.125rem;
+}
+.wp-block-table table {
+	border-collapse: collapse;
+	width: 100%;
+}
+.wp-block-table td,
+.wp-block-table th {
+	padding: 0.7rem 0.9rem;
+}
+.wp-block-table {
+	overflow-x: auto;
+}
+.wp-block-code {
+	border-radius: 10px;
+	padding: 1rem;
+	background: var(--wp--preset--color--surface);
+	overflow-x: auto;
+	font-size: 0.9rem;
+}
+.wp-block-comment-template li {
+	list-style: none;
+}
+.wp-block-comment-template {
+	padding-left: 0;
 }
 
-/* FAQ. */
+/* ---------- FAQ ---------- */
+
 .vegam-faq {
 	padding: 1rem 1.25rem;
 	border-radius: 12px;
@@ -109,16 +332,37 @@ select:focus-visible {
 	cursor: pointer;
 }
 
-.wp-block-quote {
-	border-left: 4px solid var(--wp--preset--color--primary);
-	padding-left: 1rem;
+/* ---------- Footer ---------- */
+
+footer .wp-block-page-list,
+footer .wp-block-categories {
+	padding-left: 0;
+	list-style: none;
+	line-height: 2;
+}
+footer a {
+	color: inherit;
+	text-decoration: none;
+	opacity: 0.85;
+}
+footer a:hover {
+	opacity: 1;
+	text-decoration: underline;
+}
+@media (max-width: 781px) {
+	footer .wp-block-columns {
+		gap: 1.5rem;
+	}
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.vegam-card {
-		transition: none;
+	*,
+	*::before,
+	*::after {
+		transition: none !important;
 	}
-	.vegam-card:hover {
+	.vegam-card:hover,
+	.vegam-cards > .wp-block-column:hover {
 		transform: none;
 	}
 }
