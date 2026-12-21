@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.11.0
+Stable tag: 0.12.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,9 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.12.0 =
+* New Vegam Events child theme (child/vegam-events in the repository, not in this zip): event decoration in Telugu wedding style, with a mandapam that changes colour and price, 18 sample designs, a booking list for WhatsApp and three tips. Its demo opens with blueprint-events.json.
 
 = 0.11.0 =
 * New Vegam Tech child theme (child/vegam-tech in the repository, not in this zip): tech news and reviews with scores, a phone compare tool, best phones by budget and 18 demo posts. Its demo opens with blueprint-tech.json.

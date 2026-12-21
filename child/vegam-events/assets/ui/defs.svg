@@ -1,0 +1,5 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="ve-brass" x1="0" x2="1"><stop stop-color="#a8660c"/><stop offset=".4" stop-color="#ffdf78"/><stop offset="1" stop-color="#9c5a08"/></linearGradient>
+<linearGradient id="ve-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
+<pattern id="ve-torana" width="64" height="46" patternUnits="userSpaceOnUse"><path d="M0 4h64" stroke="#7a5211" stroke-width="3"/><path d="M8 4c10 12 10 26 0 38C-2 30-2 16 8 4z" fill="#1c8a4b"/><path d="M8 6v34" stroke="#0b5b2f" stroke-width="1.500"/><path d="M27 4c9 11 9 23 0 34-9-11-9-23 0-34z" fill="#0f6b3c"/><path d="M27 6v30" stroke="#074a26" stroke-width="1.500"/><g fill="#ff8a00"><circle cx="46" cy="9" r="8"/><circle cx="46" cy="23" r="7"/></g><g fill="#ffc021"><circle cx="46" cy="9" r="4"/><circle cx="46" cy="23" r="3.500"/></g><circle cx="46" cy="34" r="4.500" fill="#c0145c"/></pattern>
+</defs></svg>

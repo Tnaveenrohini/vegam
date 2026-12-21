@@ -1,0 +1,424 @@
+{
+	"functions": [
+		{
+			"slug": "mandapam",
+			"name": "Mandapam",
+			"te": "పెళ్లి మండపం",
+			"text": "For the wedding itself, with room for the couple, parents and priest."
+		},
+		{
+			"slug": "stage",
+			"name": "Reception stage",
+			"te": "రిసెప్షన్",
+			"text": "A bright seat for the couple and a clean background for photos."
+		},
+		{
+			"slug": "entrance",
+			"name": "Entrance",
+			"te": "గుమ్మం",
+			"text": "Mango leaves, flower gates and walkways that greet every guest."
+		},
+		{
+			"slug": "haldi",
+			"name": "Haldi",
+			"te": "పసుపు",
+			"text": "Yellow cloth, a flower swing and brass bowls of petals."
+		},
+		{
+			"slug": "seemantham",
+			"name": "Seemantham",
+			"te": "సీమంతం",
+			"text": "Bangles, lotus shapes and a comfortable seat for the mother."
+		},
+		{
+			"slug": "cradle",
+			"name": "Cradle and birthday",
+			"te": "ఊయల, పుట్టినరోజు",
+			"text": "First cradle, first rice and first birthday."
+		},
+		{
+			"slug": "car",
+			"name": "Wedding car",
+			"te": "కారు",
+			"text": "Fresh flowers tied so that they stay on through town."
+		},
+		{
+			"slug": "home",
+			"name": "Gruhapravesam",
+			"te": "గృహప్రవేశం",
+			"text": "Door flowers, muggu and lamps for a new home."
+		}
+	],
+	"designs": [
+		{
+			"slug": "banana-marigold-mandapam",
+			"title": "Banana and Marigold Mandapam",
+			"function": "mandapam",
+			"excerpt": "The one everyone knows from home. Two full banana trees stand at the front, marigold ropes wrap the pillars and mango leaves run along the beam.",
+			"meta": {
+				"scene": "mandap",
+				"wall": "#ffdf8e",
+				"cloth": "rani-pink",
+				"flowers": "marigold",
+				"price": 45000,
+				"hours": 8,
+				"size": "16 ft x 16 ft",
+				"included": "Four brass-finish pillars and roof\nTwo pairs of banana trees\nFresh marigold ropes\nMango leaf thoranam\nTwo low wooden seats\nPair of tall lamps"
+			}
+		},
+		{
+			"slug": "jasmine-temple-mandapam",
+			"title": "Jasmine Temple Mandapam",
+			"function": "mandapam",
+			"excerpt": "White jasmine on leaf green cloth, with a temple roof and brass kalasams. It looks calm in morning light and photographs well.",
+			"meta": {
+				"scene": "mandap",
+				"wall": "#cfe8d6",
+				"cloth": "leaf-green",
+				"flowers": "jasmine",
+				"price": 62000,
+				"hours": 10,
+				"size": "18 ft x 18 ft",
+				"included": "Temple roof with three kalasams\nJasmine strings on the back wall\nLeaf green cloth on all sides\nBanana trees and mango leaves\nTwo low wooden seats\nPair of tall lamps"
+			}
+		},
+		{
+			"slug": "peacock-rose-mandapam",
+			"title": "Peacock Blue Rose Mandapam",
+			"function": "mandapam",
+			"excerpt": "Deep blue cloth with red roses for a large hall. The back wall carries eleven flower strings of different lengths.",
+			"meta": {
+				"scene": "mandap",
+				"wall": "#ffd3df",
+				"cloth": "peacock-blue",
+				"flowers": "rose",
+				"price": 78000,
+				"hours": 12,
+				"size": "20 ft x 20 ft",
+				"included": "Temple roof with three kalasams\nRed rose ropes and strings\nPeacock blue cloth\nBanana trees and mango leaves\nSeats for couple and parents\nFour spotlights"
+			}
+		},
+		{
+			"slug": "rose-arch-stage",
+			"title": "Rose Arch Stage",
+			"function": "stage",
+			"excerpt": "A double arch of roses around a carved sofa. The cream cloth keeps attention on the couple.",
+			"meta": {
+				"scene": "stage",
+				"wall": "#f7c7d3",
+				"cloth": "cream-white",
+				"flowers": "rose",
+				"price": 38000,
+				"hours": 6,
+				"size": "20 ft x 12 ft",
+				"included": "Double flower arch\nPleated cloth background\nCarved two-seat sofa\nTwo flower stands\nPair of tall lamps\nStage lights"
+			}
+		},
+		{
+			"slug": "marigold-gold-stage",
+			"title": "Marigold Gold Stage",
+			"function": "stage",
+			"excerpt": "Warm orange flowers against rani pink cloth. A strong choice for an evening hall.",
+			"meta": {
+				"scene": "stage",
+				"wall": "#7d0a3d",
+				"cloth": "rani-pink",
+				"flowers": "marigold",
+				"price": 32000,
+				"hours": 6,
+				"size": "18 ft x 12 ft",
+				"included": "Double marigold arch\nPleated cloth background\nCarved two-seat sofa\nTwo flower stands\nPair of tall lamps\nStage lights"
+			}
+		},
+		{
+			"slug": "mango-leaf-gate",
+			"title": "Mango Leaf Gate",
+			"function": "entrance",
+			"excerpt": "A full thoranam, flower ropes on both sides and a fresh muggu at the step. Made on the morning of the function.",
+			"meta": {
+				"scene": "gate",
+				"wall": "#bfe3f2",
+				"cloth": "rani-pink",
+				"flowers": "marigold",
+				"price": 8500,
+				"hours": 3,
+				"size": "10 ft wide",
+				"included": "Fresh mango leaf thoranam\nMarigold ropes on both sides\nPair of banana trees\nTwo brass kalasams\nChalk muggu\nFour clay lamps"
+			}
+		},
+		{
+			"slug": "flower-walkway",
+			"title": "Flower Arch Walkway",
+			"function": "entrance",
+			"excerpt": "Four flower arches lead guests from the gate to the hall, with cloth underfoot and lamps along the edge.",
+			"meta": {
+				"scene": "walk",
+				"wall": "#bfe6f7",
+				"cloth": "rani-pink",
+				"flowers": "mixed",
+				"price": 22000,
+				"hours": 5,
+				"size": "40 ft long",
+				"included": "Four flower arches\nCloth walkway\nPair of tall lamps\nSix clay lamps\nWelcome board"
+			}
+		},
+		{
+			"slug": "haldi-swing",
+			"title": "Haldi Flower Swing",
+			"function": "haldi",
+			"excerpt": "A wooden swing with marigold ropes, yellow cloth above and bowls of petals beside it.",
+			"meta": {
+				"scene": "haldi",
+				"wall": "#fff0b8",
+				"cloth": "turmeric",
+				"flowers": "marigold",
+				"price": 18000,
+				"hours": 4,
+				"size": "14 ft x 10 ft",
+				"included": "Wooden swing with seat cloth\nMarigold ropes and strings\nYellow cloth canopy\nTwo brass bowls with petals\nThree painted pots\nLow stools for turmeric"
+			}
+		},
+		{
+			"slug": "jasmine-haldi",
+			"title": "Jasmine Haldi Corner",
+			"function": "haldi",
+			"excerpt": "A lighter version for a home terrace, with white jasmine and cream cloth.",
+			"meta": {
+				"scene": "haldi",
+				"wall": "#ffe28a",
+				"cloth": "cream-white",
+				"flowers": "jasmine",
+				"price": 14000,
+				"hours": 4,
+				"size": "10 ft x 8 ft",
+				"included": "Wooden swing with seat cloth\nJasmine strings\nCream cloth canopy\nTwo brass bowls with petals\nThree painted pots"
+			}
+		},
+		{
+			"slug": "bangle-seemantham",
+			"title": "Bangle Ring Seemantham",
+			"function": "seemantham",
+			"excerpt": "A flower ring hung with glass bangles that guests can take home after the function.",
+			"meta": {
+				"scene": "ring",
+				"wall": "#ffd3df",
+				"cloth": "rani-pink",
+				"flowers": "mixed",
+				"price": 16000,
+				"hours": 4,
+				"size": "12 ft x 10 ft",
+				"included": "Flower ring on stand\nOne hundred glass bangles\nLotus shape on the back wall\nCushioned seat\nTwo fruit plates\nTwo flower stands"
+			}
+		},
+		{
+			"slug": "lotus-seemantham",
+			"title": "Lotus Green Seemantham",
+			"function": "seemantham",
+			"excerpt": "Leaf green cloth, jasmine and a large lotus above a wide seat with back support.",
+			"meta": {
+				"scene": "ring",
+				"wall": "#d9f0d0",
+				"cloth": "leaf-green",
+				"flowers": "jasmine",
+				"price": 19500,
+				"hours": 4,
+				"size": "12 ft x 10 ft",
+				"included": "Jasmine ring on stand\nOne hundred glass bangles\nLotus shape on the back wall\nCushioned seat with back support\nTwo fruit plates\nTwo flower stands"
+			}
+		},
+		{
+			"slug": "cradle-flowers",
+			"title": "Uyyala Cradle Flowers",
+			"function": "cradle",
+			"excerpt": "A wooden cradle with flower ropes and small cloth birds. We check the ropes and frame before we leave.",
+			"meta": {
+				"scene": "cradle",
+				"wall": "#cfeaf5",
+				"cloth": "turmeric",
+				"flowers": "rose",
+				"price": 11000,
+				"hours": 3,
+				"size": "8 ft x 6 ft",
+				"included": "Wooden cradle and stand\nFlower ropes\nCloth birds\nCloth canopy\nPair of tall lamps\nFloor flowers"
+			}
+		},
+		{
+			"slug": "first-birthday",
+			"title": "First Birthday Balloon Arch",
+			"function": "cradle",
+			"excerpt": "A round board, a balloon arch and a cake table in your colours.",
+			"meta": {
+				"scene": "balloon",
+				"wall": "#fff0b8",
+				"cloth": "rani-pink",
+				"flowers": "mixed",
+				"price": 6500,
+				"hours": 3,
+				"size": "10 ft x 8 ft",
+				"included": "Balloon arch, about 120 balloons\nRound board with number\nCake table with cloth\nFloor balloons\nName in Telugu or English"
+			}
+		},
+		{
+			"slug": "peacock-birthday",
+			"title": "Peacock Blue Birthday",
+			"function": "cradle",
+			"excerpt": "Deep blue and marigold orange, bright enough for an outdoor evening.",
+			"meta": {
+				"scene": "balloon",
+				"wall": "#d3ecf7",
+				"cloth": "peacock-blue",
+				"flowers": "marigold",
+				"price": 7500,
+				"hours": 3,
+				"size": "10 ft x 8 ft",
+				"included": "Balloon arch, about 140 balloons\nRound board with number\nCake table with cloth\nFloor balloons\nName in Telugu or English"
+			}
+		},
+		{
+			"slug": "rose-car",
+			"title": "Rose Wedding Car",
+			"function": "car",
+			"excerpt": "Rose ropes on the bonnet, roof and doors. Tied with soft thread, so the paint stays safe.",
+			"meta": {
+				"scene": "car",
+				"wall": "#ffd9e2",
+				"cloth": "rani-pink",
+				"flowers": "rose",
+				"price": 5500,
+				"hours": 2,
+				"size": "Any car",
+				"included": "Rose ropes on all sides\nBonnet bunch\nTwo ribbons\nName board for the back\nRemoval after the function"
+			}
+		},
+		{
+			"slug": "marigold-car",
+			"title": "Marigold Wedding Car",
+			"function": "car",
+			"excerpt": "Bright, simple and strong enough for a long drive to the hall.",
+			"meta": {
+				"scene": "car",
+				"wall": "#cdeaf6",
+				"cloth": "leaf-green",
+				"flowers": "marigold",
+				"price": 4200,
+				"hours": 2,
+				"size": "Any car",
+				"included": "Marigold ropes on all sides\nBonnet bunch\nTwo ribbons\nRemoval after the function"
+			}
+		},
+		{
+			"slug": "gruhapravesam-door",
+			"title": "Gruhapravesam Door Set",
+			"function": "home",
+			"excerpt": "Everything the main door needs before the milk boils over.",
+			"meta": {
+				"scene": "gate",
+				"wall": "#ffe6a8",
+				"cloth": "leaf-green",
+				"flowers": "marigold",
+				"price": 7500,
+				"hours": 2,
+				"size": "One main door",
+				"included": "Fresh mango leaf thoranam\nMarigold ropes on both sides\nPair of banana trees\nTwo brass kalasams\nChalk muggu\nFour clay lamps"
+			}
+		},
+		{
+			"slug": "muggu-diya",
+			"title": "Flower Muggu and Lamps",
+			"function": "home",
+			"excerpt": "A round flower muggu with eight clay lamps, made by hand on your floor.",
+			"meta": {
+				"scene": "muggu",
+				"wall": "#7d0a3d",
+				"cloth": "rani-pink",
+				"flowers": "marigold",
+				"price": 5200,
+				"hours": 3,
+				"size": "8 ft round",
+				"included": "Flower muggu, 8 ft round\nEight clay lamps\nPair of tall lamps\nTwo corner designs\nFloor sheet, so nothing stains"
+			}
+		}
+	],
+	"tips": [
+		{
+			"slug": "order-flowers",
+			"title": "When to order flowers for a wedding",
+			"excerpt": "Two weeks before is safe. In a busy month, ask even earlier.",
+			"body": [
+				"Marigold and jasmine come to the market fresh every morning, but large orders need a few days of notice. Tell your decorator the colour and the rough quantity two weeks before.",
+				"Ask what will be used if a flower is not available that day. Agree on the second choice now, so nobody has to decide at five in the morning.",
+				"Keep the mandapam flowers out of direct sun until the function starts. A light spray of water every two hours helps in summer."
+			],
+			"scene": "gate"
+		},
+		{
+			"slug": "hall-questions",
+			"title": "Seven things to ask the hall before you book decoration",
+			"excerpt": "A short call now saves an argument at the gate later.",
+			"body": [
+				"Ask what time decorators can enter and when everything must be removed. Then ask if outside decorators are allowed and whether there is a fee.",
+				"Measure the stage and the ceiling height. Check the power supply, the number of plug points and who switches on the generator.",
+				"Last, ask about the fire. Many halls allow a homam only in one marked place, so the mandapam has to stand there."
+			],
+			"scene": "mandap"
+		},
+		{
+			"slug": "telugu-gummam",
+			"title": "గుమ్మానికి మామిడి తోరణం ఎలా కట్టాలి?",
+			"excerpt": "పది నిమిషాల పని. ముందు రోజు రాత్రే సిద్ధం చేసుకోవచ్చు.",
+			"body": [
+				"ఒకే సైజు ఉన్న లేత మామిడి ఆకులు ఇరవై వరకు తీసుకుని, నీళ్లతో కడిగి ఆరనివ్వండి. గుమ్మం వెడల్పు కంటే ఒక అడుగు ఎక్కువ దారం కత్తిరించండి.",
+				"ఆకు కాడను దారం మీదకు మడిచి, చిన్న పుల్లతో గుచ్చండి. ప్రతి రెండు ఆకుల మధ్య ఒక బంతి పువ్వు పెడితే నిండుగా కనిపిస్తుంది.",
+				"కట్టిన తోరణాన్ని తడి గుడ్డలో చుట్టి చల్లని చోట ఉంచండి. ఉదయం గుమ్మానికి కట్టేటప్పుడు కుర్చీ గట్టిగా ఉందో లేదో చూసుకోండి."
+			],
+			"scene": "muggu"
+		}
+	],
+	"pages": {
+		"home": [
+			"Home",
+			"",
+			""
+		],
+		"my-list": [
+			"My list",
+			"",
+			"Check your choices, then send us the date."
+		],
+		"how": [
+			"How it works",
+			"<!-- wp:vegam-events/faq {\"more\":\"What if it rains? | For open grounds we bring a cover. If the place cannot be used, we move the set-up indoors with you.\\nWho cleans up? | We do. Everything we bring goes back with us, and flowers are cleared from the floor.\",\"soft\":\"\"} /-->",
+			"Three steps, no account needed."
+		],
+		"tips": [
+			"Tips",
+			"",
+			"Small things that make the day easier."
+		],
+		"contact": [
+			"Contact us",
+			"<!-- wp:vegam-events/contact /-->",
+			"Tell us the function and the date. We will tell you what is possible."
+		],
+		"about": [
+			"About us",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Tell your own story here: who started the business, which towns you serve and what you are known for.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What we care about</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We arrive before the guests, we use fresh flowers and we leave the place clean. If something goes wrong, one person answers the phone until it is fixed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Work with us</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Halls, caterers and photographers can write to us through the contact page.</p>\n<!-- /wp:paragraph -->",
+			"A family team that has tied a lot of marigold."
+		],
+		"refund": [
+			"Refund policy",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Replace it with your own rules before you take bookings.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">If you cancel</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>More than 15 days before: the full advance comes back.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>7 to 15 days before: half the advance comes back.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Less than 7 days before: the advance is not returned, because flowers are already ordered.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">If you change the date</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>You can move the date once at no cost, if we are free on the new day.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">If we cannot come</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We return the full amount and help you find another team.</p>\n<!-- /wp:paragraph -->",
+			""
+		],
+		"terms": [
+			"Terms",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Replace it with terms that fit your business and local law.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Prices</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The price on the site is an estimate. The final price is the one we confirm in writing.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The place</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Please get permission from the hall and make sure there is power and a way in for our vehicle.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Things we bring</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Pillars, cloth, lamps and furniture stay ours. Damage beyond normal use is charged.</p>\n<!-- /wp:paragraph -->",
+			""
+		],
+		"privacy": [
+			"Privacy policy",
+			"<!-- wp:paragraph -->\n<p>This is sample text for the theme demo. Replace it with a policy that fits your site and local law.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Your list</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The designs you add are kept in your own browser until you send the message.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Your phone number</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Say here how you use the numbers people send and how long you keep them.</p>\n<!-- /wp:paragraph -->",
+			""
+		]
+	}
+}
