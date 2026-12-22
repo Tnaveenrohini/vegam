@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.17.0
+Stable tag: 0.18.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,12 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.18.0 =
+* Appearance > Vegam settings, the same in every Vegam template: your own logo, main colour, always light or always dark, outline style, social links, and smaller photos on upload.
+* Appearance > Speed check: shows page size, hosting speed, heavy pictures and plugins, and what to do about each. Nothing is sent to another site.
+* Faster: the emoji script is gone, the rupee sign has its own 3 KB font file, fewer Telugu font files.
+* Vegam Store: the home page is less than half the size, and shop scripts load only on the pay page.
 
 = 0.17.0 =
 * Appearance > Outline style: choose one of five outlines (box, pill, dashed, double line, raised) for links such as "Full menu" and for outline buttons, in every Vegam template. The old underlined look is there too.

@@ -86,7 +86,7 @@ function vegam_events_svg( $path ) {
 /* ---------- Header and footer ---------- */
 
 function vegam_events_logo() {
-	return '<a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . vegam_events_file( 'ui/logo' ) . '<span>' . esc_html( get_bloginfo( 'name' ) ) . '</span></a>';
+	return '<a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . vegam_logo( vegam_events_file( 'ui/logo' ), '<span>' . esc_html( get_bloginfo( 'name' ) ) . '</span>' ) . '</a>';
 }
 
 /** One menu link, or nothing if the page is missing. */

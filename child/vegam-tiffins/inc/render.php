@@ -92,7 +92,7 @@ function vegam_tiffins_svg( $path ) {
 /* ---------- Header and footer ---------- */
 
 function vegam_tiffins_logo() {
-	return '<a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . vegam_tiffins_file( '_logo' ) . esc_html( get_bloginfo( 'name' ) ) . '</a>';
+	return '<a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . vegam_logo( vegam_tiffins_file( '_logo' ), esc_html( get_bloginfo( 'name' ) ) ) . '</a>';
 }
 
 function vegam_tiffins_b_header() {

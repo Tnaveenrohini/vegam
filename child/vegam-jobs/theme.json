@@ -92,7 +92,7 @@
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/hind-guntur-telugu-500-normal.woff2"
+								"file:./assets/fonts/hind-guntur-telugu-400-normal.woff2"
 							],
 							"unicodeRange": "U+0951-0952, U+0964-0965, U+0C00-0C7F, U+200C-200D, U+25CC"
 						},
@@ -112,7 +112,7 @@
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/hind-guntur-telugu-600-normal.woff2"
+								"file:./assets/fonts/hind-guntur-telugu-700-normal.woff2"
 							],
 							"unicodeRange": "U+0951-0952, U+0964-0965, U+0C00-0C7F, U+200C-200D, U+25CC"
 						},

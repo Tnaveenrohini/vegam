@@ -64,7 +64,17 @@
 							"src": [
 								"file:./assets/fonts/bricolage-grotesque-latin-ext-wght-normal.woff2"
 							],
-							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+20A0-20C0"
+							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+20A0-20B8, U+20BA-20C0"
+						},
+						{
+							"fontFamily": "Bricolage Grotesque",
+							"fontWeight": "200 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/bricolage-grotesque-rupee-wght-normal.woff2"
+							],
+							"unicodeRange": "U+20B9"
 						}
 					]
 				}

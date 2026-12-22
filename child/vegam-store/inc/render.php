@@ -22,7 +22,7 @@ function vegam_store_shot( $id, $v ) {
 	$k   = vegam_store_get( $id, 'shot' );
 	if ( isset( $all[ $k ][ $v ] ) ) {
 		$s = $all[ $k ][ $v ];
-		return array( get_stylesheet_directory_uri() . '/assets/shots/' . $k . '-' . $v . '.webp', $s['W'], $s['H'], $s );
+		return array( get_stylesheet_directory_uri() . '/assets/shots/' . $k . '-' . $v . '-top.webp', $s['W'], $s['T'], $s );
 	}
 	$gallery = array_filter( array_map( 'absint', explode( ',', (string) get_post_meta( $id, '_product_image_gallery', true ) ) ) );
 	$pic     = 'm' === $v ? get_post_thumbnail_id( $id ) : reset( $gallery );
@@ -47,7 +47,17 @@ function vegam_store_frame( $id, $v, $live = false, $lazy = true ) {
 	$label = sprintf( __( '%1$s on a %2$s, scroll to see more', 'vegam-store' ), $name, 'm' === $v ? __( 'phone', 'vegam-store' ) : __( 'computer', 'vegam-store' ) );
 	/* translators: %s: template */
 	$alt = $live ? sprintf( __( '%s home page', 'vegam-store' ), $name ) : '';
-	return '<div class="fr ' . $v . '" style="--u:calc(100cqw/' . ( 'm' === $v ? 413.4 : 1295.4 ) . ')"><div class="scr"' . ( $live ? ' tabindex="0" role="region" aria-label="' . esc_attr( $label ) . '"' : '' ) . '><div class="in"><img src="' . esc_url( $s[0] ) . '" width="' . (int) $s[1] . '" height="' . (int) $s[2] . '" alt="' . esc_attr( $alt ) . '"' . ( $lazy ? ' loading="lazy"' : '' ) . '>' . $over . '</div></div></div>';
+	$first = ' width="' . (int) $s[1] . '" height="' . (int) $s[2] . '"';
+	$src   = $s[0];
+	$rest  = '';
+	if ( $s[3] && $live ) {
+		// The part under the first screen is its own file, so it does not slow down the first look.
+		$rest = '<img src="' . esc_url( str_replace( '-top.webp', '-rest.webp', $src ) ) . '" width="' . (int) $s[1] . '" height="' . (int) ( $s[3]['H'] - $s[3]['T'] ) . '" alt="" loading="lazy">';
+	} elseif ( $s[3] ) {
+		$src   = str_replace( '-top.webp', '-small.webp', $src );
+		$first = ' width="' . (int) $s[3]['w'] . '" height="' . (int) $s[3]['h2'] . '"';
+	}
+	return '<div class="fr ' . $v . '" style="--u:calc(100cqw/' . ( 'm' === $v ? 413.4 : 1295.4 ) . ')"><div class="scr"' . ( $live ? ' tabindex="0" role="region" aria-label="' . esc_attr( $label ) . '"' : '' ) . '><div class="in"><img src="' . esc_url( $src ) . '"' . $first . ' alt="' . esc_attr( $alt ) . '"' . ( $lazy ? ' loading="lazy"' : ( 'm' === $v ? ' fetchpriority="high"' : '' ) ) . '>' . $rest . $over . '</div></div></div>';
 }
 
 function vegam_store_tile( $p, $wide = false ) {
@@ -107,7 +117,7 @@ function vegam_store_nothing() {
 
 function vegam_store_logo() {
 	$svg = file_get_contents( get_stylesheet_directory() . '/assets/logo.svg' ); // phpcs:ignore WordPress.WP.AlternativeFunctions -- our own file.
-	return '<a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . trim( $svg ) . esc_html( get_bloginfo( 'name' ) ) . '</a>';
+	return '<a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . vegam_logo( trim( $svg ), esc_html( get_bloginfo( 'name' ) ) ) . '</a>';
 }
 
 function vegam_store_b_header() {
@@ -166,13 +176,13 @@ function vegam_store_b_hero( $a ) {
 		$id    = $p->get_id();
 		$kind  = vegam_store_get( $id, 'business' );
 		$btn  .= '<button type="button" data-k="' . $id . '" aria-pressed="' . ( $id === $first ? 'true' : 'false' ) . '">' . esc_html( $kind ? $kind : $p->get_name() ) . '</button>';
-		$duo  .= '<template data-duo="' . $id . '">' . vegam_store_frame( $id, 'd', false, false ) . vegam_store_frame( $id, 'm', true, false ) . '</template>';
+		$duo  .= '<template data-duo="' . $id . '">' . vegam_store_frame( $id, 'd' ) . vegam_store_frame( $id, 'm', true, false ) . '</template>';
 		/* translators: %s: price */
 		$data[ $id ] = array( 'css' => vegam_store_colours( $id ), 'url' => get_permalink( $id ), 'demo' => vegam_store_get( $id, 'demo' ), 'get' => sprintf( __( 'Get this one, %s', 'vegam-store' ), vegam_store_price( $p ) ) );
 	}
 	$d = $data[ $first ];
 	return '<section class="hero" data-hero="' . esc_attr( wp_json_encode( $data ) ) . '" style="' . $d['css'] . '"><div class="w"><div class="l"><h1>' . nl2br( esc_html( $a['title'] ) ) . '</h1>' . ( $a['small'] ? '<p class="te">' . esc_html( $a['small'] ) . '</p>' : '' ) . vegam_store_name_box( __( 'Your shop name', 'vegam-store' ), $a['example'] )
-		. '<div class="biz" role="group" aria-label="' . esc_attr__( 'Your business', 'vegam-store' ) . '">' . $btn . '</div><div class="go"><a class="btn" data-get href="' . esc_url( $d['url'] ) . '">' . esc_html( $d['get'] ) . '</a><a class="btn o" data-demo href="' . esc_url( $d['demo'] ) . '"' . ( $d['demo'] ? '' : ' hidden' ) . '>' . esc_html__( 'Try the live demo', 'vegam-store' ) . '</a></div></div><div class="duo">' . vegam_store_frame( $first, 'd', false, false ) . vegam_store_frame( $first, 'm', true, false ) . '</div></div>' . $duo . '</section>';
+		. '<div class="biz" role="group" aria-label="' . esc_attr__( 'Your business', 'vegam-store' ) . '">' . $btn . '</div><div class="go"><a class="btn" data-get href="' . esc_url( $d['url'] ) . '">' . esc_html( $d['get'] ) . '</a><a class="btn o" data-demo href="' . esc_url( $d['demo'] ) . '"' . ( $d['demo'] ? '' : ' hidden' ) . '>' . esc_html__( 'Try the live demo', 'vegam-store' ) . '</a></div></div><div class="duo">' . vegam_store_frame( $first, 'd' ) . vegam_store_frame( $first, 'm', true, false ) . '</div></div>' . $duo . '</section>';
 }
 
 function vegam_store_b_templates( $a ) {

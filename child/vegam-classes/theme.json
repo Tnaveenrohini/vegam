@@ -79,7 +79,17 @@
 							"src": [
 								"file:./assets/fonts/andika-latin-ext-400-normal.woff2"
 							],
-							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20B8, U+20BA-20C0"
+						},
+						{
+							"fontFamily": "Andika",
+							"fontWeight": "400",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/andika-rupee-400-normal.woff2"
+							],
+							"unicodeRange": "U+20B9"
 						},
 						{
 							"fontFamily": "Noto Sans Telugu",
@@ -109,7 +119,17 @@
 							"src": [
 								"file:./assets/fonts/andika-latin-ext-700-normal.woff2"
 							],
-							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20B8, U+20BA-20C0"
+						},
+						{
+							"fontFamily": "Andika",
+							"fontWeight": "700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/andika-rupee-700-normal.woff2"
+							],
+							"unicodeRange": "U+20B9"
 						},
 						{
 							"fontFamily": "Noto Sans Telugu",

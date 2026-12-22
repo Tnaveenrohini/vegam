@@ -79,7 +79,17 @@
 							"src": [
 								"file:./assets/fonts/hind-guntur-latin-ext-400-normal.woff2"
 							],
-							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20B8, U+20BA-20C0"
+						},
+						{
+							"fontFamily": "Hind Guntur",
+							"fontWeight": "400",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/hind-guntur-rupee-400-normal.woff2"
+							],
+							"unicodeRange": "U+20B9"
 						},
 						{
 							"fontFamily": "Hind Guntur",
@@ -109,7 +119,7 @@
 							"src": [
 								"file:./assets/fonts/hind-guntur-latin-ext-500-normal.woff2"
 							],
-							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20B8, U+20BA-20C0"
 						},
 						{
 							"fontFamily": "Hind Guntur",
@@ -117,7 +127,17 @@
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/hind-guntur-telugu-500-normal.woff2"
+								"file:./assets/fonts/hind-guntur-rupee-500-normal.woff2"
+							],
+							"unicodeRange": "U+20B9"
+						},
+						{
+							"fontFamily": "Hind Guntur",
+							"fontWeight": "500",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/hind-guntur-telugu-400-normal.woff2"
 							],
 							"unicodeRange": "U+0951-0952, U+0964-0965, U+0C00-0C7F, U+200C-200D, U+25CC"
 						},
@@ -139,7 +159,7 @@
 							"src": [
 								"file:./assets/fonts/hind-guntur-latin-ext-600-normal.woff2"
 							],
-							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20B8, U+20BA-20C0"
 						},
 						{
 							"fontFamily": "Hind Guntur",
@@ -147,7 +167,17 @@
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/hind-guntur-telugu-600-normal.woff2"
+								"file:./assets/fonts/hind-guntur-rupee-600-normal.woff2"
+							],
+							"unicodeRange": "U+20B9"
+						},
+						{
+							"fontFamily": "Hind Guntur",
+							"fontWeight": "600",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/hind-guntur-telugu-700-normal.woff2"
 							],
 							"unicodeRange": "U+0951-0952, U+0964-0965, U+0C00-0C7F, U+200C-200D, U+25CC"
 						},
@@ -169,7 +199,17 @@
 							"src": [
 								"file:./assets/fonts/hind-guntur-latin-ext-700-normal.woff2"
 							],
-							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+							"unicodeRange": "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20B8, U+20BA-20C0"
+						},
+						{
+							"fontFamily": "Hind Guntur",
+							"fontWeight": "700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/hind-guntur-rupee-700-normal.woff2"
+							],
+							"unicodeRange": "U+20B9"
 						},
 						{
 							"fontFamily": "Hind Guntur",

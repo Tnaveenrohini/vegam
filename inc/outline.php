@@ -1,7 +1,7 @@
 <?php
 /**
  * Outline style for "See all" links and outline buttons, the same choice in every Vegam template.
- * Appearance > Outline style.
+ * Chosen in Appearance > Vegam settings (inc/settings.php).
  *
  * @package Vegam
  */
@@ -47,47 +47,3 @@ add_action(
 	},
 	20
 );
-
-add_action(
-	'admin_init',
-	function () {
-		register_setting(
-			'vegam_outline',
-			'vegam_outline',
-			array(
-				'type'              => 'string',
-				'default'           => 'box',
-				'sanitize_callback' => function ( $v ) {
-					return array_key_exists( (string) $v, vegam_outline_styles() ) ? (string) $v : 'box';
-				},
-			)
-		);
-	}
-);
-
-add_action(
-	'admin_menu',
-	function () {
-		add_theme_page( __( 'Outline style', 'vegam' ), __( 'Outline style', 'vegam' ), 'edit_theme_options', 'vegam-outline', 'vegam_outline_page' );
-	}
-);
-add_filter(
-	'option_page_capability_vegam_outline',
-	function () {
-		return 'edit_theme_options';
-	}
-);
-
-function vegam_outline_page() {
-	echo '<div class="wrap"><h1>' . esc_html__( 'Outline style', 'vegam' ) . '</h1><p style="font-size:15px">' . esc_html__( 'Choose how links such as “Full menu” and outline buttons such as “Add” look on your site.', 'vegam' ) . '</p>';
-	settings_errors( 'general' );
-	echo '<style>#vo-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;max-width:760px;margin:20px 0}#vo-l label{display:grid;gap:16px;justify-items:start;background:#fff;border:2px solid #c3c4c7;border-radius:10px;padding:16px;font-size:15px}#vo-l label:has(:checked){border-color:#2271b1;box-shadow:0 0 0 1px #2271b1}#vo-l span span{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:6px 18px;font-size:16px;font-weight:600;color:#7a3512}</style><form method="post" action="options.php">';
-	settings_fields( 'vegam_outline' );
-	echo '<div id="vo-l">';
-	foreach ( vegam_outline_styles() as $k => $s ) {
-		echo '<label><b><input type="radio" name="vegam_outline" value="' . esc_attr( $k ) . '"' . checked( vegam_outline(), $k, false ) . '> ' . esc_html( $s[0] ) . '</b><span aria-hidden="true"><span style="' . esc_attr( $s[1] ? $s[1] : 'text-decoration:underline;padding-inline:0' ) . '">' . esc_html__( 'Full menu', 'vegam' ) . '</span></span></label>';
-	}
-	echo '</div>';
-	submit_button();
-	echo '</form><p><a href="' . esc_url( home_url( '/' ) ) . '">' . esc_html__( 'See your site', 'vegam' ) . '</a></p></div>';
-}

@@ -88,7 +88,7 @@ function vegam_tech_svg( $path ) {
 /* ---------- Header and footer ---------- */
 
 function vegam_tech_logo() {
-	return '<a class="logo" href="' . esc_url( home_url( '/' ) ) . '"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#ff5a36"/><path d="M7 9h6l4.500 11L22 9h5.500L20 26h-5.500z" fill="#111416"/></svg>' . esc_html( get_bloginfo( 'name' ) ) . '</a>';
+	return '<a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . vegam_logo( '<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#ff5a36"/><path d="M7 9h6l4.500 11L22 9h5.500L20 26h-5.500z" fill="#111416"/></svg>', esc_html( get_bloginfo( 'name' ) ) ) . '</a>';
 }
 
 function vegam_tech_b_header() {

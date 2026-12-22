@@ -165,3 +165,18 @@ add_filter(
 		return $c;
 	}
 );
+
+/** WooCommerce's scripts and jQuery are only needed on its own pages. Buying here is a plain link. */
+add_action(
+	'wp_enqueue_scripts',
+	function () {
+		if ( ! vegam_store_has_woo() || is_checkout() || is_account_page() ) {
+			return;
+		}
+		foreach ( array( 'woocommerce', 'wc-add-to-cart', 'wc-single-product', 'wc-cart-fragments', 'wc-jquery-blockui', 'jquery-blockui' ) as $h ) {
+			wp_dequeue_script( $h );
+		}
+		wp_dequeue_style( 'wc-blocks-style' );
+	},
+	99
+);

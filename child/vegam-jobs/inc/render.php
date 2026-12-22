@@ -107,7 +107,7 @@ function vegam_jobs_b_header() {
 	}
 	$saved = get_page_by_path( 'saved' );
 	return ( $note ? '<p class="note">' . esc_html( $note ) . '</p>' : '' )
-		. '<div class="vj-top"><div class="w"><a class="logo" href="' . esc_url( home_url( '/' ) ) . '"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="#fff" stroke="#d9517c" stroke-width="3"/><path d="M7 9.500l6 0 4.500 10L22 9.500h5L20 25h-5.500z" fill="#2434a6"/></svg>' . esc_html( get_bloginfo( 'name' ) ) . '</a>'
+		. '<div class="vj-top"><div class="w"><a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . vegam_logo( '<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="#fff" stroke="#d9517c" stroke-width="3"/><path d="M7 9.500l6 0 4.500 10L22 9.500h5L20 25h-5.500z" fill="#2434a6"/></svg>', esc_html( get_bloginfo( 'name' ) ) ) . '</a>'
 		. '<nav class="vj-nav" aria-label="' . esc_attr__( 'Main', 'vegam-jobs' ) . '">' . $menu . '</nav>'
 		. '<button class="ib" type="button" data-vj="find" aria-label="' . esc_attr__( 'Search', 'vegam-jobs' ) . '" aria-expanded="false">' . vegam_jobs_svg( '<circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/>' ) . '</button>'
 		. ( $saved ? '<a class="ib" href="' . esc_url( get_permalink( $saved ) ) . '" aria-label="' . esc_attr__( 'Saved jobs', 'vegam-jobs' ) . '">' . vegam_jobs_svg( '<path d="M6 3h12v18l-6-5-6 5z"/>' ) . '<b class="vj-cnt" hidden></b></a>' : '' )
@@ -142,7 +142,7 @@ function vegam_jobs_b_footer() {
 			$pages[] = array( $p->post_title, get_permalink( $p ) );
 		}
 	}
-	return '<div class="w g"><div><a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . esc_html( get_bloginfo( 'name' ) ) . '</a><p class="tl">' . esc_html( get_bloginfo( 'description' ) ) . '</p></div>'
+	return '<div class="w g"><div><a class="logo" href="' . esc_url( home_url( '/' ) ) . '">' . vegam_logo( '', esc_html( get_bloginfo( 'name' ) ) ) . '</a><p class="tl">' . esc_html( get_bloginfo( 'description' ) ) . '</p></div>'
 		. $li( __( 'Browse', 'vegam-jobs' ), $browse ) . $li( __( 'By study', 'vegam-jobs' ), $study ) . $li( __( 'Site', 'vegam-jobs' ), $pages )
 		. '</div><div class="end">© ' . esc_html( wp_date( 'Y' ) . ' ' . get_bloginfo( 'name' ) ) . '. ' . esc_html__( 'Built with the Vegam theme.', 'vegam-jobs' ) . '</div>';
 }
