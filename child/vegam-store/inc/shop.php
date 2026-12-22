@@ -20,6 +20,11 @@ add_action(
 			wp_safe_redirect( vegam_store_order_url() );
 			exit;
 		}
+		// WooCommerce's first, empty shop page, after another page became the shop.
+		if ( is_page( 'shop' ) && ! is_shop() && '' === trim( get_queried_object()->post_content ) ) {
+			wp_safe_redirect( vegam_store_shop_url(), 301 );
+			exit;
+		}
 		if ( ! isset( $_GET['buy'] ) || ! is_scalar( $_GET['buy'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- like WooCommerce's own add-to-cart links.
 			return;
 		}

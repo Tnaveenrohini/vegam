@@ -140,13 +140,14 @@ function vegam_store_b_footer() {
 		$u      = vegam_store_page_url( $slug );
 		$store .= $u ? '<a href="' . esc_url( $u ) . '">' . esc_html( get_the_title( get_page_by_path( $slug ) ) ) . '</a>' : '';
 	}
+	$phone = vegam_store_opt( 'phone' );
+	$email = vegam_store_opt( 'email' );
 	/* translators: %s: phone number */
-	$phone = vegam_store_opt( 'phone' ) ? sprintf( __( 'WhatsApp %s', 'vegam-store' ), vegam_store_opt( 'phone' ) ) : '';
-	$talk  = implode( '<br>', array_map( 'esc_html', array_filter( array( $phone, vegam_store_opt( 'email' ) ) ) ) );
+	$talk  = ( $phone ? '<a href="' . esc_url( vegam_store_wa( __( 'Hi, I have a question about the templates.', 'vegam-store' ) ) ) . '">' . esc_html( sprintf( __( 'WhatsApp %s', 'vegam-store' ), $phone ) ) . '</a>' : '' ) . ( $email ? '<a href="' . esc_url( 'mailto:' . $email ) . '">' . esc_html( $email ) . '</a>' : '' );
 	return '<div class="w g"><div>' . vegam_store_logo() . '<p class="tl2">' . esc_html( get_bloginfo( 'description' ) ) . '</p></div>'
 		. ( $tpl ? '<div><h2>' . esc_html__( 'Templates', 'vegam-store' ) . '</h2>' . $tpl . '</div>' : '' )
 		. ( $store ? '<div><h2>' . esc_html__( 'Store', 'vegam-store' ) . '</h2>' . $store . '</div>' : '' )
-		. ( $talk ? '<div><h2>' . esc_html__( 'Talk to us', 'vegam-store' ) . '</h2><p>' . $talk . '</p></div>' : '' )
+		. ( $talk ? '<div><h2>' . esc_html__( 'Talk to us', 'vegam-store' ) . '</h2>' . $talk . '</div>' : '' )
 		. '</div><div class="end">© ' . esc_html( wp_date( 'Y' ) . ' ' . get_bloginfo( 'name' ) ) . '</div>';
 }
 
@@ -343,7 +344,7 @@ function vegam_store_b_guide() {
 	foreach ( $all as $p ) {
 		$pic = $pic ? $pic : vegam_store_frame( $p->get_id(), 'm', true, false );
 	}
-	return '<div class="su"><div class="stk">' . $pic . '</div><div>' . vegam_store_steps( 'steps' ) . ( $two ? '<h2 class="te2">తెలుగులో</h2>' . $two : '' ) . '<p style="margin-top:20px">' . esc_html__( 'Stuck on a step? Send a screenshot on WhatsApp and we will reply with what to press.', 'vegam-store' ) . '</p><p style="margin-top:18px"><a class="btn" href="' . esc_url( vegam_store_wa() ) . '">' . esc_html__( 'Ask on WhatsApp', 'vegam-store' ) . '</a></p></div></div>';
+	return '<div class="su"><div class="stk">' . $pic . '</div><div>' . vegam_store_steps( 'steps' ) . ( $two ? '<h2 class="te2">తెలుగులో</h2>' . $two : '' ) . '<p style="margin-top:20px">' . esc_html__( 'Stuck on a step? Send a screenshot on WhatsApp and we will reply with what to press.', 'vegam-store' ) . '</p><p style="margin-top:18px"><a class="btn" href="' . esc_url( vegam_store_wa( __( 'Hi, I need help with setup.', 'vegam-store' ) ) ) . '">' . esc_html__( 'Ask on WhatsApp', 'vegam-store' ) . '</a></p></div></div>';
 }
 
 function vegam_store_b_help() {

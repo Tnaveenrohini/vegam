@@ -90,6 +90,9 @@ foreach ( $vo_all['pages'] as $vo_slug => $vo_pg ) {
 }
 update_option( 'show_on_front', 'page' );
 update_option( 'page_on_front', $vo_ids['home'] );
+if ( $vo_ids['privacy'] && 'publish' !== get_post_status( (int) get_option( 'wp_page_for_privacy_policy' ) ) ) {
+	update_option( 'wp_page_for_privacy_policy', $vo_ids['privacy'] ); // The pay page links to it. WordPress's own is an unpublished draft.
+}
 if ( $vo_ids['templates'] && ! $vo_old ) {
 	update_option( 'woocommerce_shop_page_id', $vo_ids['templates'] );
 }

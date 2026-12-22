@@ -105,6 +105,7 @@ function vegam_events_tips_url() {
 }
 
 function vegam_events_wa( $text = '' ) {
+	$text = $text ? $text : __( 'Hi', 'vegam-events' ); // Without a number or a text, WhatsApp shows an error page.
 	return 'https://wa.me/' . vegam_events_opt( 'whatsapp' ) . ( $text ? '?text=' . rawurlencode( $text ) : '' );
 }
 

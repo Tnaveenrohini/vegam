@@ -301,3 +301,7 @@ div.woocommerce .woocommerce-error::before,div.woocommerce .woocommerce-info::be
 div.woocommerce ul.order_details::before,div.woocommerce ul.order_details::after{display:none}
 div.woocommerce{max-width:none}
 @media(prefers-color-scheme:dark){div.woocommerce form .form-row :is(.required,.checkout-inline-error-message),div.woocommerce form .form-row.woocommerce-invalid label{color:#ff9b8c!important}div.woocommerce form .form-row.woocommerce-invalid .input-text{border-color:#ff9b8c!important}}
+div.woocommerce .wc-block-components-notice-banner{background:var(--soft);color:var(--ink);border:0;border-radius:14px;padding:14px 18px;margin:0 0 20px;font-size:17px;align-items:center}
+div.woocommerce .wc-block-components-notice-banner.is-error{box-shadow:inset 0 0 0 2px #c62f1c;align-items:flex-start}
+div.woocommerce .wc-block-components-notice-banner a{color:inherit;font-weight:650}
+div.woocommerce :is(form.checkout_coupon,form.login){border:1px solid var(--line);border-radius:14px}

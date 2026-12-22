@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.16.0
+Stable tag: 0.16.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,10 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.16.1 =
+* Vegam Store: the old empty shop page now leads to the templates, the pay page links to the published privacy page, notices follow dark mode, and the phone number and email can be tapped.
+* Events, Tiffins, Classes: WhatsApp buttons work before a number is added.
 
 = 0.16.0 =
 * New Vegam Store child theme (child/vegam-store in the repository, not in this zip): a WooCommerce store for selling templates. Visitors type their shop name and see it on each template, choose a plan, pay and download. Its demo opens with blueprint-store.json.

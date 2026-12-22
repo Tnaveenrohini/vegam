@@ -184,6 +184,7 @@ function vegam_classes_notes_url() {
 }
 
 function vegam_classes_wa( $text = '' ) {
+	$text = $text ? $text : __( 'Hi', 'vegam-classes' ); // Without a number or a text, WhatsApp shows an error page.
 	return 'https://wa.me/' . vegam_classes_opt( 'whatsapp' ) . ( $text ? '?text=' . rawurlencode( $text ) : '' );
 }
 
