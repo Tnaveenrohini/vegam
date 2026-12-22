@@ -16,8 +16,8 @@ jobs:
         run: |
           mkdir -p dist/vegam
           cp -r $(ls -A | grep -v -e '^\.' -e '^dist$' -e '^blueprint.*\.json$' -e '^demo$' -e '^pro$' -e '^child$') dist/vegam/
-          for c in vegam-sports vegam-jobs vegam-tech vegam-events vegam-tiffins vegam-classes; do cp -r child/$c dist/$c; done
-          cd dist && for t in vegam vegam-sports vegam-jobs vegam-tech vegam-events vegam-tiffins vegam-classes; do zip -r $t.zip $t; done
+          for c in vegam-sports vegam-jobs vegam-tech vegam-events vegam-tiffins vegam-classes vegam-store; do cp -r child/$c dist/$c; done
+          cd dist && for t in vegam vegam-sports vegam-jobs vegam-tech vegam-events vegam-tiffins vegam-classes vegam-store; do zip -r $t.zip $t; done
       - uses: actions/upload-artifact@v4
         with:
           name: vegam-zip
@@ -46,3 +46,7 @@ jobs:
         with:
           name: vegam-classes-zip
           path: dist/vegam-classes.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vegam-store-zip
+          path: dist/vegam-store.zip

@@ -1,0 +1,171 @@
+{
+	"templates": [
+		{
+			"slug": "vegam-events",
+			"title": "Vegam Events",
+			"price": 500,
+			"excerpt": "For decorators, flower shops and function halls.",
+			"meta": {
+				"shot": "events",
+				"business": "Event decoration",
+				"field": "#ffc021",
+				"ink": "#2b0817",
+				"tool": "Change the cloth and flowers of a mandapam and watch the price move.",
+				"demo": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Tnaveenrohini/vegam/main/blueprint-events.json",
+				"inside": "Home with the mandapam tool\nDesigns by function: wedding, haldi, seemantham and more\nA page for each design with colours, size and extras\nA list that turns into a WhatsApp booking message\nTips, questions, contact, refund and terms pages",
+				"change": "Cloth and flower colours\nSizes, extras and their prices\nAdvance percentage and earliest date\nYour own photos in place of the drawings"
+			}
+		},
+		{
+			"slug": "vegam-tiffins",
+			"title": "Vegam Tiffins",
+			"price": 500,
+			"excerpt": "For tiffin centres, messes, cafes and home kitchens.",
+			"meta": {
+				"shot": "tiffins",
+				"business": "Tiffin centre",
+				"field": "#236b2b",
+				"ink": "#ffffff",
+				"tool": "Serve food on a banana leaf, see the total and order on WhatsApp.",
+				"demo": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Tnaveenrohini/vegam/main/blueprint-tiffins.json",
+				"inside": "Home that changes with the time of day\nMenu by kind, with Telugu names\nA price board like the one on your wall\nFunction orders by number of guests\nOrder for parcel, delivery or a table",
+				"change": "Dishes, prices and photos\nOpening times and the special for each day\nExtras such as ghee and podi\nDelivery charge"
+			}
+		},
+		{
+			"slug": "vegam-classes",
+			"title": "Vegam Classes",
+			"price": 500,
+			"excerpt": "For coaching centres, tuitions and schools.",
+			"meta": {
+				"shot": "classes",
+				"business": "Coaching centre",
+				"field": "#0d4f54",
+				"ink": "#ffffff",
+				"tool": "Pick a course and a batch and see the whole week and the fee.",
+				"demo": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Tnaveenrohini/vegam/main/blueprint-classes.json",
+				"inside": "Home with the timetable tool\nCourses with fees, seats and next batch\nPractice tests that explain each answer\nA new question every day\nAdmission form that writes the WhatsApp message",
+				"change": "Subjects and their colours\nClass times for morning and evening\nPractice questions\nTeachers and marks"
+			}
+		},
+		{
+			"slug": "vegam-jobs",
+			"title": "Vegam Jobs",
+			"price": 500,
+			"excerpt": "For job blogs and career pages.",
+			"meta": {
+				"shot": "jobs",
+				"business": "Job notifications",
+				"field": "#2333a8",
+				"ink": "#ffffff",
+				"tool": "Fill an answer sheet with age and study, and see only the jobs that fit.",
+				"demo": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Tnaveenrohini/vegam/main/blueprint-jobs.json",
+				"inside": "Home with the answer sheet filter\nJob pages with dates, age limits and links\nAdmit cards, results and syllabus\nAn age check on every job\nSaved jobs",
+				"change": "Job details in one simple form\nDates and links\nCategories\nMenu and colours"
+			}
+		},
+		{
+			"slug": "vegam-tech",
+			"title": "Vegam Tech",
+			"price": 500,
+			"excerpt": "For gadget reviewers and tech news blogs.",
+			"meta": {
+				"shot": "tech",
+				"business": "Tech reviews",
+				"field": "#ffb199",
+				"ink": "#17171c",
+				"tool": "Put two phones side by side and see which number is better.",
+				"demo": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Tnaveenrohini/vegam/main/blueprint-tech.json",
+				"inside": "Reviews with scores, likes and dislikes\nCompare two phones\nBest phones by budget\nNews and how-to guides\nA battery chart made from your own tests",
+				"change": "Scores and product colours\nShop links\nPhone details\nWhatsApp and Telegram channel links"
+			}
+		},
+		{
+			"slug": "vegam-sports",
+			"title": "Vegam Sports",
+			"price": 500,
+			"excerpt": "For sports news sites and local league pages.",
+			"meta": {
+				"shot": "sports",
+				"business": "Sports news",
+				"field": "#d4221c",
+				"ink": "#ffffff",
+				"tool": "Follow scores along the top and read the news below.",
+				"demo": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Tnaveenrohini/vegam/main/blueprint.json",
+				"inside": "Score strip\nLatest news and sections for each sport\nWeb stories\nSearch and comments\nAbout, contact and policy pages",
+				"change": "Scores\nSections and menu\nColours\nPictures"
+			}
+		}
+	],
+	"plans": [
+		{
+			"slug": "all-templates",
+			"title": "All six templates",
+			"price": 1999,
+			"excerpt": "For people who build sites for others.",
+			"best": true,
+			"meta": {
+				"points": "Every template on this site\nNew templates for one year\nUpdates for one year\nWhatsApp help for 90 days",
+				"ask": ""
+			}
+		},
+		{
+			"slug": "we-set-it-up",
+			"title": "We set it up",
+			"price": 2999,
+			"excerpt": "For owners who have no time.",
+			"best": false,
+			"meta": {
+				"points": "One template, installed on your hosting\nYour name, number, prices and 20 items filled in\nReady in five working days\nWhatsApp help for 90 days",
+				"ask": "1"
+			}
+		}
+	],
+	"pages": {
+		"home": [
+			"Home",
+			"",
+			""
+		],
+		"templates": [
+			"Templates",
+			"",
+			"Pictures are from the real demos. Your shop name shows on them if you typed one."
+		],
+		"prices": [
+			"Prices",
+			"",
+			"Pay once. No monthly fee."
+		],
+		"setup": [
+			"Setup",
+			"",
+			"Six steps, all from your phone."
+		],
+		"help": [
+			"Help",
+			"",
+			"Short answers. For anything else, send a message."
+		],
+		"order": [
+			"Your order",
+			"",
+			"Choose a plan. The download links come to your email as soon as you pay."
+		],
+		"licence": [
+			"Licence",
+			"<!-- wp:paragraph -->\n<p>Vegam and its templates are released under the GNU General Public License, version 2 or later, like WordPress itself. You may use them on any site, change them and share them.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What your payment covers</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The download, updates for the time in your plan, and help on WhatsApp. When the time ends, the template stays yours and keeps working.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Fonts and drawings</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Fonts are under the SIL Open Font License. The drawings in the demos are our own work.</p>\n<!-- /wp:paragraph -->",
+			""
+		],
+		"refund": [
+			"Refund policy",
+			"<!-- wp:paragraph -->\n<p>This is sample text. Decide your own rules before you open the store.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Seven days</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>If the template does not work on your site and we cannot fix it, ask within seven days and the full amount comes back.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Setup work</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For “We set it up”, the amount comes back until the work begins.</p>\n<!-- /wp:paragraph -->",
+			""
+		],
+		"privacy": [
+			"Privacy policy",
+			"<!-- wp:paragraph -->\n<p>This is sample text. Replace it with a policy that fits your store and local law.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Your shop name</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The name you type on the home page stays on your own screen. It is not sent to us.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Orders</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Say here which details you keep about an order, which payment company you use and how long you keep records.</p>\n<!-- /wp:paragraph -->",
+			""
+		]
+	}
+}

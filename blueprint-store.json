@@ -1,0 +1,64 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.2",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/Tnaveenrohini/vegam",
+				"ref": "main",
+				"path": "/"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "vegam"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; require get_template_directory() . '/demo/import.php';"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "woocommerce"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "mkdir",
+			"path": "/wordpress/wp-content/mu-plugins"
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/mu-plugins/vegam-store-demo.php",
+			"data": "<?php\n// Demo only: a test order counts as paid, so the download link shows.\nadd_filter( 'woocommerce_cod_process_payment_order_status', function ( $status, $order ) { return $order->has_downloadable_item() ? 'completed' : 'processing'; }, 10, 2 );\n"
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/Tnaveenrohini/vegam",
+				"ref": "main",
+				"path": "child/vegam-store"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "vegam-store"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; require get_stylesheet_directory() . '/demo/import.php';"
+		}
+	],
+	"login": true
+}

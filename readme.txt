@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.15.0
+Stable tag: 0.16.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,9 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.16.0 =
+* New Vegam Store child theme (child/vegam-store in the repository, not in this zip): a WooCommerce store for selling templates. Visitors type their shop name and see it on each template, choose a plan, pay and download. Its demo opens with blueprint-store.json.
 
 = 0.15.0 =
 * All six child themes (1.1.0): new screen Appearance > Demo content. One button fills a site with the sample items, another removes them and keeps what the owner changed. The samples are now inside each child theme zip, with a theme picture.
