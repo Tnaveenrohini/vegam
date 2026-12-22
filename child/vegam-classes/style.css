@@ -257,3 +257,7 @@ main .f textarea{min-height:104px}
 .pg .current{background:var(--btn);color:var(--bt)}
 .f .trap{position:absolute;left:-9999px}
 .f .msg{background:var(--soft);border-radius:4px;padding:12px 16px}
+
+/* Small phones: the logo keeps its size, a long name goes on two lines. */
+.logo svg,.logo img{flex:none}
+@media(max-width:420px){.logo{white-space:normal;line-height:1.05}}

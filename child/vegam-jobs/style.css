@@ -260,3 +260,8 @@ main :is(.f, .comment-form) textarea { height: 130px; min-height: 130px; }
 .wp-element-button:hover { background: var(--deep); color: #fff; }
 .f .trap { position: absolute; left: -9999px; }
 .f .note { width: 100%; text-align: left; font-size: 16px; }
+
+/* Small phones: the logo keeps its size, a long name goes on two lines. */
+.logo svg,.logo img{flex:none}
+@media(max-width:420px){.logo{white-space:normal;line-height:1.05}}
+:root{--outline-pad:7px 18px 5px}

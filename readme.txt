@@ -3,7 +3,7 @@ Contributors: (your-wordpress-org-username)
 Requires at least: 6.5
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.16.1
+Stable tag: 0.17.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,6 +20,10 @@ WhatsApp buttons, and service or menu cards.
 Vegam does not collect any user data.
 
 == Changelog ==
+
+= 0.17.0 =
+* Appearance > Outline style: choose one of five outlines (box, pill, dashed, double line, raised) for links such as "Full menu" and for outline buttons, in every Vegam template. The old underlined look is there too.
+* The logo no longer shrinks on small phones, and a long site name goes on two lines.
 
 = 0.16.1 =
 * Vegam Store: the old empty shop page now leads to the templates, the pay page links to the published privacy page, notices follow dark mode, and the phone number and email can be tapped.

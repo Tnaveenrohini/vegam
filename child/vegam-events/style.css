@@ -251,3 +251,9 @@ html{scroll-padding-top:90px}
 .ve-top .ve-find input{background:#fff;color:#3a0a20}
 main .bar select{width:auto}
 main .f textarea{min-height:110px}
+
+/* Small phones: the logo keeps its size, a long name goes on two lines. */
+.logo svg,.logo img{flex:none}
+@media(max-width:420px){.logo{white-space:normal;line-height:1.05}}
+@media(max-width:385px){.ve-top .logo{font-size:20px}}
+:root{--outline-pad:9px 18px 4px}
